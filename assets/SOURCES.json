@@ -79,13 +79,14 @@
     "CC6_MIGRATION_GEO_R00_20261215T140307Z_bbafb3e0.json.gz": "fb1d3a04aab4b399664ba875f00917e375e5e6bf2f76764525e57aa52a0c7575",
     "CC6_SOURCE_AUDIT_R00_20261215T143814Z_9f99fc5c.json.gz": "1da3542cb28dc8bf81538fd3a339cbd4b84e7cade82cb45d047fa9b2fad82cb9",
     "CC6_GDAL_DIAG_R01_20261215T151719Z_805bd161.json.gz": "d1fcd5679ac19f4905d613745237efe46f2185988f532355072cf4e4b0e0c518",
-    "CC6_GDAL_VALIDATION_R01_20261215T155556Z_5a25ccbf.json.gz": "c2c10ced174cb13b5ae37afa7fa2c4c4b88d12ffca6b53aa7897c1f84f9264f3"
+    "CC6_GDAL_VALIDATION_R01_20261215T155556Z_5a25ccbf.json.gz": "c2c10ced174cb13b5ae37afa7fa2c4c4b88d12ffca6b53aa7897c1f84f9264f3",
+    "CC6_REGION_R01_20261215T161943Z_c9b91b25.json.gz": "e2f5674855453ee2501311261cdf14ac85ec6a93549a56cba2476f63e58a1554"
   },
   "region_r01": {
-    "status": "CANDIDATE",
+    "status": "RASTER_PILOT_PASS",
     "config": "config/region_r01.json",
     "tool": "tools/region_r01.py",
-    "native": "NOT_RUN",
+    "native": "PASS",
     "working_pixel_m": 0.25,
     "source_pixel_m": 0.05,
     "central_blocks_planned": 196,
@@ -128,6 +129,64 @@
       "syntax": "PASS"
     },
     "full_processing": "NOT_RUN",
-    "license": "INCONCLUSIVE"
+    "license": "INCONCLUSIVE",
+    "resume": "NOT_RUN",
+    "evidence": "drive:CC6/evidence/CC6_REGION_R01_20261215T161943Z_c9b91b25.json.gz",
+    "report_sha256": "e2f5674855453ee2501311261cdf14ac85ec6a93549a56cba2476f63e58a1554",
+    "git_ref": "57ec6c57442d68ed2fcd80699c3efbd5508dbd69",
+    "script_sha256": "785a720982e453a8f5371abd1ebfe67427a18ac0fb7badd5294f621cdf28d3b9",
+    "config_sha256": "4aa24fe121754fa70869431cf3f917abcc9f65f48bc0bcceb53ebce017ea73eb",
+    "independent_backup_decode": "PASS",
+    "free_bytes": 58943418368,
+    "outputs": [
+      {
+        "kind": "RGB",
+        "bytes": 9804382,
+        "sha256": "1f4ac8154f698a1029dc5c06ed6a76d6fa6ea07f3aecf7816acfee842c4c3634",
+        "checksums": [
+          41784,
+          16128,
+          48269
+        ],
+        "seconds": 1.645,
+        "drive_id": "1bboE5rv6XwprRh4xx7AXjGA-K73lMe7o",
+        "path": "derived/geodata/R01_4aa24fe121754fa7_785a720982e453a8/RGB.tif"
+      },
+      {
+        "kind": "CIR",
+        "bytes": 10145455,
+        "sha256": "2f75660596a3298d68b2699f09a59297d1531130186e57eea1951db433e25021",
+        "checksums": [
+          39168,
+          48549,
+          9279
+        ],
+        "seconds": 2.574,
+        "drive_id": "1gzu8HnfKJFbDyl2HvAkzvAyf4G4YNB_f",
+        "path": "derived/geodata/R01_4aa24fe121754fa7_785a720982e453a8/CIR.tif"
+      }
+    ]
+  },
+  "ahn_probe_r01": {
+    "status": "CANDIDATE",
+    "tool": "tools/ahn_probe_r01.py",
+    "source_version": "AHN5",
+    "source_reference": "https://www.ahn.nl/dataroom",
+    "source_attribution": "Actueel Hoogtebestand Nederland (AHN)",
+    "dtm": "https://api.ellipsis-drive.com/v3/ogc/wcs/51e11c02-1065-463d-a0b0-263d80293b16",
+    "dsm": "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+    "bbox_rd": [
+      116487,
+      484087,
+      116987,
+      484587
+    ],
+    "pixel_m": 0.5,
+    "local_fixture_assertions": "7/7 PASS",
+    "syntax": "PASS",
+    "source_network_chat": "ENV_BLOCKED",
+    "native": "NOT_RUN",
+    "production": "NOT_RUN",
+    "ahn6_local_coverage": "INCONCLUSIVE"
   }
 }
