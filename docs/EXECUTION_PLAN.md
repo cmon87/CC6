@@ -29,3 +29,5 @@ Status is leidend voor feiten; AGENTS.md is leidend voor werkwijze. Dit plan ope
 - AHN terrein R01: offline opvolgvalidator en begrensde reconstructie uitgevoerd (zie STATUS/SOURCES). Hergebruik de drie afgeleide kaarten; geen nieuwe AHN download. Water-/gebouwmaskers en grotere hiaten open, PDOK container DNS geblokkeerd. Eerst gerichte pilotextractie via native netwerk, vervolgens waterbewuste reconstructie en eerste terreinpreview; niet opschalen voordat de pilot aantoonbaar werkt.
 
 - R02 offline geografische mesh gereed als kandidaat; eerst lokale onafhankelijke GPU-proef en zichtbare daglichtdiagnose (geen Babylon runtime), bewijs lezen, dan Babylon-compatibiliteit en gebouwvolumes. Geen opschaling zonder pilotacceptatie.
+
+- R02 onafhankelijke native GPU/terreinproef PASS, niet herhalen. R03 Babylon 9.40.0 kandidaat en geografische enveloppen voorbereid; native compatibiliteitsproef op beide backends eerst, daarna pilotacceptatie en blokgewijze centrale wereld. Zie STATUS en SOURCES.
