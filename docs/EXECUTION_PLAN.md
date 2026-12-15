@@ -35,3 +35,5 @@ Status is leidend voor feiten; AGENTS.md is leidend voor werkwijze. Dit plan ope
 - R03 WebGL2 Babylon zichtbaar frame PASS; R03B voegt gebruikersfeedback en serverafhandeling toe, lokale tests PASS. Native WebGPU Babylon en feedbackbewijs eerst, daarna regionale opschaling. Patches via Git, tijdelijke transportbestanden na gecontroleerde afronding verwijderen conform AGENTS.
 
 - Browser Update Manager R01 als gerichte reductie van native handelingen: eenmaal bootstrap, expliciete browserupdates voor compatibele UI/serverreleases, health + rollback. Native installatiebewijs eerst; geen nieuwe rendererproef zonder gerichte WebGPU-diagnose. Zie STATUS en SOURCES.
+
+- R03D native beide Babylon backends zichtbaar PASS, WebGPU readback PASS, updater PASS. Sluit GPU basisfase; hergebruik bewijs. R04 start 49 km2 regionale bronbasis met 1 m RGB en 0,5 m AHN5 DTM op 49 kmtegels, 98 lagen; eerdere detailpilot blijft. Verwerking vanuit browser, native bronbewijs en herstel eerst; vervolgens DSM/BGT, maskers, halo/reconstructie, LOD/mesh, daarna cinematografie. Volledige CIR en bronrechten/verticale CRS blijven afzonderlijke gates.

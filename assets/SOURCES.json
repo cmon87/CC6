@@ -713,7 +713,7 @@
     }
   },
   "browser_update_r01": {
-    "status": "PASS_NATIVE_INSTALL_ONLY",
+    "status": "PASS_NATIVE_INSTALL_AND_UPDATE",
     "parent_git_ref": "6b67b4b3c8b1cc57c84de21f5925d028dde55d61",
     "manager": "tools/browser_update/manager.py",
     "manifest": "config/browser_release.json",
@@ -726,7 +726,7 @@
     "initial_release": "R03C",
     "port": 8790,
     "local_tests": "5/5 PASS; actual local Git and fixture HTTP subprocesses; Python and Node syntax PASS",
-    "native": "PASS_INSTALL_HEALTH",
+    "native": "PASS_INSTALL_UPDATE_HEALTH",
     "live_github_phone": "PASS_INSTALL",
     "live_drive": "PASS_INSTALL_REPORT",
     "scope": "Four allowlisted UI/server files, same existing assets. No arbitrary commands or manager self-update.",
@@ -738,10 +738,18 @@
       "port": 38675,
       "rollback": "NOT_RUN",
       "scope": "install/health, not full UI acceptance"
+    },
+    "update_evidence": {
+      "drive_id": "1u7lkrF3ce-LNWd3gKS9A-F8XIvGxJrvp",
+      "sha256": "b6bd987e6038307486b8f85c78b319c406ece611b6b531444f16a228b740535f",
+      "installed_ref": "e59a3ee015b3703faabf8d77b4c8a096e3193817",
+      "previous_ref": "8e32e24ce71feb7392cff667e7de3555c9ced904",
+      "status": "PASS",
+      "rollback_native": "NOT_RUN"
     }
   },
   "babylon_geo_r03d": {
-    "status": "CANDIDATE_NATIVE_NOT_RUN",
+    "status": "PASS_NATIVE_VISIBLE_LOAD_BOTH_BACKENDS",
     "parent_git_ref": "8e32e24ce71feb7392cff667e7de3555c9ced904",
     "path": "labs/babylon_geo_r03d",
     "sha256": {
@@ -760,8 +768,123 @@
     ],
     "criteria": "primitive and complete world canvas opaque variation; readback independently recorded; exact hashes and mesh counts; screenshot same JS turn as submitted frame; manual save; WebGL2 regression",
     "tests": "6/6 PASS actual JS suite executed in V8 with mocked DOM/Babylon/Node modules; JS parse PASS; Python server revision/port string changes only, Python re-run NOT_RUN",
-    "native": "NOT_RUN",
+    "native": "PASS_VISIBLE_LOAD_AND_WEBGPU_READBACK",
     "delivery": "browser_release pointer R03D",
-    "assets": "unchanged"
+    "assets": "unchanged",
+    "native_evidence": {
+      "install": {
+        "drive_id": "1u7lkrF3ce-LNWd3gKS9A-F8XIvGxJrvp",
+        "sha256": "b6bd987e6038307486b8f85c78b319c406ece611b6b531444f16a228b740535f",
+        "installed_ref": "e59a3ee015b3703faabf8d77b4c8a096e3193817",
+        "previous_ref": "8e32e24ce71feb7392cff667e7de3555c9ced904",
+        "status": "PASS",
+        "rollback_native": "NOT_RUN"
+      },
+      "webgpu": {
+        "drive_id": "1VChW3_quTnLvaPlDFjkApjmezB-g_678",
+        "sha256": "ffaa94def203ecf453838b3b6c1763697720e12bfcfe5147a198561092fb0e3a",
+        "image_id": "1MXL91zj9Py6CxEzc6PS2Xpu4TcCrlw0L",
+        "image_sha256": "09030d9713449f039372adb823ae736c58b4a802b2210ba117a2e16cd2dd464e",
+        "primitive": "PASS_CANVAS_AND_READBACK",
+        "world": "PASS_CANVAS_AND_READBACK",
+        "different": 20056,
+        "opaque": 40320,
+        "transparent": 0,
+        "errors": []
+      },
+      "webgl2": {
+        "drive_id": "1rXbyivYAKamcUwaIgRuy5FQ6B29ZhaPG",
+        "sha256": "2cbdc73dd7752bc332501406c3ee48d8850e392f912073c424b01a2a742e65d1",
+        "image_id": "15wo2B_MInDGu538lGPJW5xX7SOG4QdQc",
+        "image_sha256": "cf19a3c96dee0664d82038bc6ffce3aeaecd66c30081a9c84d90a1c7a21d33c3",
+        "different": 20054,
+        "opaque": 40320,
+        "transparent": 0,
+        "errors": [],
+        "image_matches_r03c": true
+      },
+      "independent_png_decode_and_sample_check": "2/2 PASS",
+      "code_asset_hashes": "2/2 PASS",
+      "triangles": [
+        125000,
+        5740,
+        2828
+      ],
+      "resolution": [
+        384,
+        420
+      ],
+      "scope": "visible diagnostic frame and readback only; not full visual quality, performance, VR or regional geo acceptance"
+    }
+  },
+  "regional_base_r04": {
+    "status": "CANDIDATE_PREPARATION_NATIVE_NOT_RUN",
+    "parent_git_ref": "e59a3ee015b3703faabf8d77b4c8a096e3193817",
+    "path": "labs/babylon_geo_r04",
+    "sha256": {
+      "app.js": "a8c64fa68f49aaa739c7fd4a2ea6b1bbb2132f6350e0f6d386089d9e15f38f79",
+      "index.html": "f2924d4a88d1451f878aeb2d0a844d3507de820f1b09ee69ada9bd71628e83f3",
+      "style.css": "6673c591e41d85376d517ed402e6872a955cb9aae7a6db939f35591248bd97de",
+      "serve.py": "2e798f5b2c404434798a81f986071a7eba7a68d8db6855c3046aaf29708c6384",
+      "test_ui.cjs": "cdac31eb5fc5cdd6dea29d8c25facf72076303880f62506d75a616d0b50773f6",
+      "test_feedback.py": "435d9c41772337771ae85de0dd23455e783e79b48491dfefd3417cf2148481cc",
+      "test_region.py": "46bea3641bde8c56f64bb7eb5e065a624d3f574f3f6040fc8feb8d695cba557f"
+    },
+    "bbox_rd": [
+      113000,
+      481000,
+      120000,
+      488000
+    ],
+    "rd_origin": [
+      116736.927,
+      484336.787
+    ],
+    "tile_m": 1000,
+    "tiles": 49,
+    "layers": 98,
+    "rgb": {
+      "source_index_report": "CC6_MIGRATION_GEO_R00_20261215T140307Z_bbafb3e0.json.gz",
+      "source_index_drive_id": "1tFrNrxig0WAYe9U8USdfkfkyyHJCadW8",
+      "source_index_sha256": "fb1d3a04aab4b399664ba875f00917e375e5e6bf2f76764525e57aa52a0c7575",
+      "source_files": 49,
+      "source_bytes": 4380732656,
+      "source_pixel_m": 0.05,
+      "working_pixel_m": 1,
+      "resampling": "average, no overviews",
+      "source_reused": "local originals, hash-verified before processing"
+    },
+    "dtm": {
+      "source": "AHN5 WCS",
+      "endpoint": "https://api.ellipsis-drive.com/v3/ogc/wcs/51e11c02-1065-463d-a0b0-263d80293b16",
+      "coverage": "41eaf86f-fa84-48f7-a949-355044ed0e4e",
+      "pixel_m": 0.5,
+      "request_limit_bytes": 67108864,
+      "attribution": "Actueel Hoogtebestand Nederland (AHN)",
+      "source_rights_reference": "https://www.ahn.nl/heel-westelijk-nederland-gereed",
+      "ahn6_amsterdam_coverage": "INCONCLUSIVE",
+      "vertical_crs": "INCONCLUSIVE",
+      "on_dtm_error": "stop further AHN requests; complete local RGB independently",
+      "gaps": "preserved; no interpolation"
+    },
+    "storage": {
+      "local": "derived/geodata/R04_BASE",
+      "drive": "drive:CC6/backup/derived/geodata/R04_BASE",
+      "reserve_bytes": 30000000000,
+      "max_extra_bytes": 3899374592,
+      "backup": "incremental immutable; compare per-file MD5 and byte count; verified receipts and TIFFs only"
+    },
+    "local_tests": {
+      "python_fragment": "6/6 PASS",
+      "actual_pilot_mask": "PASS 721190 finite and 278810 missing; exact expected mask",
+      "js_mocked": "7/7 PASS",
+      "python_fragment_syntax": "PASS",
+      "integrated_server_python_http": "NOT_RUN",
+      "actual_native_gdal_wcs": "NOT_RUN"
+    },
+    "native": "NOT_RUN",
+    "delivery": "browser_release pointer R04",
+    "geographic_output": "NOT_RUN",
+    "scope": "regional source preparation only; full 49 km2 retained; no reconstruction, DSM/BGT expansion, mesh, CIR or facade changes"
   }
 }
