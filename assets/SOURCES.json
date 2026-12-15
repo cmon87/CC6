@@ -815,6 +815,31 @@
         420
       ],
       "scope": "visible diagnostic frame and readback only; not full visual quality, performance, VR or regional geo acceptance"
+    },
+    "additional_native_reports": {
+      "status": "4/4 PASS reported; actual report JSON decoded and script hashes checked; new PNG files not independently read, screenshot hashes reported identical to earlier verified frames",
+      "reports": [
+        {
+          "drive_id": "1wSMxwer_vSnclqSmsg2hppswwKim518w",
+          "sha256": "b8e41629876a6e28cc318c32d3f547dfc49d6476afb658c462978fd542fa7728",
+          "backend": "webgl2"
+        },
+        {
+          "drive_id": "14P_ZdtkHaI6vpSdqxm0e0iirYN2wImsY",
+          "sha256": "275bb3d2e64349ab923b8e32812c50f5449bb4c860383bdf9967867515401fb4",
+          "backend": "webgpu"
+        },
+        {
+          "drive_id": "16mx3lL1nQhkUMtrqYTHtXiU_ygNU_PGy",
+          "sha256": "a7c2b3a702499f1ed4037bb40a92d03620dad06666536644b937403354a50245",
+          "backend": "webgl2"
+        },
+        {
+          "drive_id": "16ifS-jiBklSOe7mO97-_1K25dwdm3v78",
+          "sha256": "64f1a4f06681ad8689d02551b01708ba29483bcfe422c6689e02a7fd7596dad0",
+          "backend": "webgpu"
+        }
+      ]
     }
   },
   "regional_base_r04": {
@@ -892,5 +917,50 @@
       "cause": "JS replacement-string interpreted regex dollar-apostrophe in Python source; literal callback replacement",
       "native": "NOT_RUN"
     }
+  },
+  "regional_ui_r04a": {
+    "status": "CANDIDATE_NATIVE_NOT_RUN",
+    "parent_git_ref": "a3150f705253a987f12db10232b66eb42c084eef",
+    "path": "labs/babylon_geo_r04a",
+    "sha256": {
+      "app.js": "a638d5649060d93da5dcaf92d74fe0b1e0c5e141cc2e28eb82f810a4001a90aa",
+      "index.html": "03fd5887a7896018f8f623d9e925fb966d11aa611243213fd6829310c24c8239",
+      "style.css": "8b9af6f81811f9f180a81cb186c733c1f99fb5ceb6d9e292e7a295f6f4511e02",
+      "serve.py": "a57eef805b1848c883eb08902c01038e56064f115513da1cecb5dda3df0119c8",
+      "test_ui.cjs": "da99363ef69e5e4da46a1d03b597295ef76e9e7fd7cba72d7758b29a510ca1f0"
+    },
+    "defaults": {
+      "backend": "WebGPU, WebGL2 automatic preview fallback",
+      "layers": [
+        "terrain",
+        "buildings",
+        "water"
+      ],
+      "quality": "high",
+      "max_dpr": 3,
+      "max_render_pixels": 2500000,
+      "antialias": true,
+      "max_anisotropy": 16,
+      "live_stats": true,
+      "preview_auto_load": true,
+      "automatic_diagnostic_upload": false,
+      "regional_processing": "explicit start only",
+      "diagnostics": "on demand"
+    },
+    "ui": "world-first dark responsive layout; persistent backend/quality/region/evidence state; collapsible GPU controls; focus mode; zoom and all layers reset; link to updater",
+    "safety": "unknown region status disables conflicting operations; no automatic download; regional worker exact source match to R04; storage and data paths unchanged",
+    "tests": {
+      "mock_js": "11/11 PASS in V8 with mocked DOM/Babylon/Node modules",
+      "js_parse": "PASS",
+      "html_ids": "51 unique; static references present",
+      "regional_worker_identity": "PASS",
+      "python_integration": "NOT_RUN",
+      "actual_browser_layout": "NOT_RUN",
+      "native_high_quality": "NOT_RUN",
+      "native_region": "NOT_RUN"
+    },
+    "delivery": "browser_release pointer R04A",
+    "assets": "unchanged",
+    "visual_scope": "500 m daytime diagnostic world; high preview preset not accepted film quality"
   }
 }
