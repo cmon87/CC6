@@ -825,7 +825,7 @@
       "app.js": "a8c64fa68f49aaa739c7fd4a2ea6b1bbb2132f6350e0f6d386089d9e15f38f79",
       "index.html": "f2924d4a88d1451f878aeb2d0a844d3507de820f1b09ee69ada9bd71628e83f3",
       "style.css": "6673c591e41d85376d517ed402e6872a955cb9aae7a6db939f35591248bd97de",
-      "serve.py": "2e798f5b2c404434798a81f986071a7eba7a68d8db6855c3046aaf29708c6384",
+      "serve.py": "d11e47dbc9e0e0b4cbc2a7db2b3a75fc53e5839413d2898db8b2568167a5f623",
       "test_ui.cjs": "cdac31eb5fc5cdd6dea29d8c25facf72076303880f62506d75a616d0b50773f6",
       "test_feedback.py": "435d9c41772337771ae85de0dd23455e783e79b48491dfefd3417cf2148481cc",
       "test_region.py": "46bea3641bde8c56f64bb7eb5e065a624d3f574f3f6040fc8feb8d695cba557f"
@@ -871,7 +871,7 @@
       "local": "derived/geodata/R04_BASE",
       "drive": "drive:CC6/backup/derived/geodata/R04_BASE",
       "reserve_bytes": 30000000000,
-      "max_extra_bytes": 3899374592,
+      "max_extra_bytes": 3899376128,
       "backup": "incremental immutable; compare per-file MD5 and byte count; verified receipts and TIFFs only"
     },
     "local_tests": {
@@ -880,11 +880,17 @@
       "js_mocked": "7/7 PASS",
       "python_fragment_syntax": "PASS",
       "integrated_server_python_http": "NOT_RUN",
-      "actual_native_gdal_wcs": "NOT_RUN"
+      "actual_native_gdal_wcs": "NOT_RUN",
+      "literal_fragment_assembly": "PASS"
     },
     "native": "NOT_RUN",
     "delivery": "browser_release pointer R04",
     "geographic_output": "NOT_RUN",
-    "scope": "regional source preparation only; full 49 km2 retained; no reconstruction, DSM/BGT expansion, mesh, CIR or facade changes"
+    "scope": "regional source preparation only; full 49 km2 retained; no reconstruction, DSM/BGT expansion, mesh, CIR or facade changes",
+    "assembly_correction": {
+      "invalid_intermediate": "445dd71253811c538602e2c7e662e6663d2cd825",
+      "cause": "JS replacement-string interpreted regex dollar-apostrophe in Python source; literal callback replacement",
+      "native": "NOT_RUN"
+    }
   }
 }

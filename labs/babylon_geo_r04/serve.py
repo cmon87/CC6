@@ -170,159 +170,10 @@ def reg_meta(p,x,y,step,n,kind,full=False):
     return {'size':[n,n],'geotransform':gt,'epsg':28992,'bands':[{'type':b['type'],'checksum':b.get('checksum'),'nodata':str(b.get('noDataValue'))} for b in bands]}
 
 def reg_validate_mask(raw,header,n):
-    h=header.read_text();need(re.search(r'(?im)^\s*interleave\s*=\s*bsq\s*
-    def __init__(self,*a,**kw):super().__init__(*a,directory=str(ROOT),**kw)
-    def end_headers(self):
-        self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'")
-        self.send_header('Cache-Control','no-store');super().end_headers()
-    def translate_path(self,path):
-        if path=='/RADION_terrain_preview.glb':return str(TERRAIN)
-        if path in ('/buildings.glb','/water.glb') or path.startswith('/vendor/'):return str(ASSET_ROOT/path.lstrip('/'))
-        return super().translate_path(path)
-    def do_GET(self):
-        if self.path=='/region/status':
-            if self.headers.get('Host')!=f'127.0.0.1:{self.server.server_port}':self.reply(403,{'error':'Host geweigerd'});return
-            self.reply(200,reg_snapshot());return
-        if self.path=='/health':
-            self.reply(200,{'revision':REVISION,'code_sha256':code_hashes(),'port':self.server.server_port});return
-        allowed={'/','/index.html','/style.css','/app.js','/RADION_terrain_preview.glb','/buildings.glb','/water.glb'}|{'/vendor/'+k for k in VENDOR}
-        if self.path not in allowed:self.send_error(404);return
-        if self.path=='/':self.path='/index.html'
-        super().do_GET()
-    def reply(self,status,data):
-        raw=json.dumps(data).encode();self.send_response(status);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
-    def do_POST(self):
-        if self.path=='/region/start':
-            try:
-                origin=f'http://127.0.0.1:{self.server.server_port}'
-                need(self.headers.get('Host')==origin[7:] and self.headers.get('Origin')==origin,'Herkomst geweigerd')
-                need(self.headers.get('Content-Type')=='application/json' and self.headers.get('Content-Length')=='2' and self.rfile.read(2)==b'{}','Geen parameters toegestaan')
-                reg_start();self.reply(202,{'accepted':True})
-            except Exception as e:self.reply(400,{'error':str(e)})
-            return
-        try:
-            need(self.path in ('/evidence','/retry') and self.headers.get('Origin') in (f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'),'Invalid origin');n=int(self.headers.get('Content-Length','0'));need(0<n<=20_000_000,'Invalid body length');data=json.loads(self.rfile.read(n));
-            if self.path=='/retry':
-                self.reply(200,{'file':data['file'],'backup':retry_feedback(data['file'])});return
-            r=data['report'];need(r['schema']==1 and r['stage']=='CC6 Babylon native R03' and r['backend'] in ('webgpu','webgl2'),'Invalid report');validate_feedback(r.get('feedback'));need(r.get('feedback') is None or (r.get('status')=='PASS' and data.get('screenshot')),'Feedback requires visible successful scene and screenshot');EVIDENCE.mkdir(exist_ok=True);need(shutil.disk_usage(EVIDENCE).free>=30_100_000_000,'Insufficient reserve')
-            stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'_'+uuid.uuid4().hex[:8];p=EVIDENCE/('CC6_BABYLON_R04_'+('FEEDBACK_' if r.get('feedback') is not None else '')+r['backend']+'_'+stamp+'.json.gz');r['asset_sha256']={**FILES,'terrain':sha(TERRAIN)};r['vendor']=LOCK;r['code_sha256']=code_hashes();r['ui_revision']=REVISION;files=[]
-            if data.get('screenshot'):
-                s=data['screenshot'];need(s.startswith('data:image/png;base64,'),'Bad screenshot');raw=base64.b64decode(s.split(',',1)[1],validate=True);need(raw.startswith(b'\x89PNG\r\n\x1a\n'),'Bad PNG');png=p.with_name(p.name[:-8]+'.png');png.write_bytes(raw);r['screenshot_sha256']=sha(png);files.append(png)
-            with gzip.open(p,'xt',encoding='utf-8') as f:json.dump(r,f,ensure_ascii=False,allow_nan=False)
-            files.append(p);backup=backup_files(files)
-            self.reply(200,{'file':p.name,'backup':backup})
-        except Exception as e:self.reply(400,{'error':str(e)})
-
-if __name__=='__main__':
-    try:
-        preflight();server,port=open_server()
-        url=f'http://127.0.0.1:{port}/';print('CC6 Babylon R04: '+url,flush=True)
-        if shutil.which('termux-open-url'):subprocess.Popen(['termux-open-url',url])
-        if server is not None:server.serve_forever()
-    except Exception as e:
-        print('HOLD:',e,file=sys.stderr,flush=True)
-        try:
-            EVIDENCE.mkdir(exist_ok=True);p=EVIDENCE/('CC6_BABYLON_R04_PREFLIGHT_'+uuid.uuid4().hex[:8]+'.json.gz')
-            with gzip.open(p,'xt',encoding='utf-8') as f:json.dump({'stage':'R03 local dependency/server preflight','status':'INCONCLUSIVE','version':VERSION,'error':str(e),'vendor':LOCK,'script_sha256':sha(__file__)},f)
-            rc('copyto',str(p),'drive:CC6/evidence/'+p.name,'--immutable');print('Preflight evidence:',p,flush=True)
-        except Exception as e2:print('Evidence backup failed:',e2,file=sys.stderr,flush=True)
-        sys.exit(1)
-,h),'ENVI interleave wijkt af')
+    h=header.read_text();need(re.search(r'(?im)^\s*interleave\s*=\s*bsq\s*$',h),'ENVI interleave wijkt af')
     for key,expected in [('samples',n),('lines',n),('bands',2),('data type',4),('header offset',0)]:
-        m=re.search(r'(?im)^\s*'+key+r'\s*=\s*(\d+)\s*
-    def __init__(self,*a,**kw):super().__init__(*a,directory=str(ROOT),**kw)
-    def end_headers(self):
-        self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'")
-        self.send_header('Cache-Control','no-store');super().end_headers()
-    def translate_path(self,path):
-        if path=='/RADION_terrain_preview.glb':return str(TERRAIN)
-        if path in ('/buildings.glb','/water.glb') or path.startswith('/vendor/'):return str(ASSET_ROOT/path.lstrip('/'))
-        return super().translate_path(path)
-    def do_GET(self):
-        if self.path=='/health':
-            self.reply(200,{'revision':REVISION,'code_sha256':code_hashes(),'port':self.server.server_port});return
-        allowed={'/','/index.html','/style.css','/app.js','/RADION_terrain_preview.glb','/buildings.glb','/water.glb'}|{'/vendor/'+k for k in VENDOR}
-        if self.path not in allowed:self.send_error(404);return
-        if self.path=='/':self.path='/index.html'
-        super().do_GET()
-    def reply(self,status,data):
-        raw=json.dumps(data).encode();self.send_response(status);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
-    def do_POST(self):
-        try:
-            need(self.path in ('/evidence','/retry') and self.headers.get('Origin') in (f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'),'Invalid origin');n=int(self.headers.get('Content-Length','0'));need(0<n<=20_000_000,'Invalid body length');data=json.loads(self.rfile.read(n));
-            if self.path=='/retry':
-                self.reply(200,{'file':data['file'],'backup':retry_feedback(data['file'])});return
-            r=data['report'];need(r['schema']==1 and r['stage']=='CC6 Babylon native R03' and r['backend'] in ('webgpu','webgl2'),'Invalid report');validate_feedback(r.get('feedback'));need(r.get('feedback') is None or (r.get('status')=='PASS' and data.get('screenshot')),'Feedback requires visible successful scene and screenshot');EVIDENCE.mkdir(exist_ok=True);need(shutil.disk_usage(EVIDENCE).free>=30_100_000_000,'Insufficient reserve')
-            stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'_'+uuid.uuid4().hex[:8];p=EVIDENCE/('CC6_BABYLON_R04_'+('FEEDBACK_' if r.get('feedback') is not None else '')+r['backend']+'_'+stamp+'.json.gz');r['asset_sha256']={**FILES,'terrain':sha(TERRAIN)};r['vendor']=LOCK;r['code_sha256']=code_hashes();r['ui_revision']=REVISION;files=[]
-            if data.get('screenshot'):
-                s=data['screenshot'];need(s.startswith('data:image/png;base64,'),'Bad screenshot');raw=base64.b64decode(s.split(',',1)[1],validate=True);need(raw.startswith(b'\x89PNG\r\n\x1a\n'),'Bad PNG');png=p.with_name(p.name[:-8]+'.png');png.write_bytes(raw);r['screenshot_sha256']=sha(png);files.append(png)
-            with gzip.open(p,'xt',encoding='utf-8') as f:json.dump(r,f,ensure_ascii=False,allow_nan=False)
-            files.append(p);backup=backup_files(files)
-            self.reply(200,{'file':p.name,'backup':backup})
-        except Exception as e:self.reply(400,{'error':str(e)})
-
-if __name__=='__main__':
-    try:
-        preflight();server,port=open_server()
-        url=f'http://127.0.0.1:{port}/';print('CC6 Babylon R04: '+url,flush=True)
-        if shutil.which('termux-open-url'):subprocess.Popen(['termux-open-url',url])
-        if server is not None:server.serve_forever()
-    except Exception as e:
-        print('HOLD:',e,file=sys.stderr,flush=True)
-        try:
-            EVIDENCE.mkdir(exist_ok=True);p=EVIDENCE/('CC6_BABYLON_R04_PREFLIGHT_'+uuid.uuid4().hex[:8]+'.json.gz')
-            with gzip.open(p,'xt',encoding='utf-8') as f:json.dump({'stage':'R03 local dependency/server preflight','status':'INCONCLUSIVE','version':VERSION,'error':str(e),'vendor':LOCK,'script_sha256':sha(__file__)},f)
-            rc('copyto',str(p),'drive:CC6/evidence/'+p.name,'--immutable');print('Preflight evidence:',p,flush=True)
-        except Exception as e2:print('Evidence backup failed:',e2,file=sys.stderr,flush=True)
-        sys.exit(1)
-,h);need(m and int(m[1])==expected,'ENVI '+key+' wijkt af')
-    m=re.search(r'(?im)^\s*byte order\s*=\s*([01])\s*
-    def __init__(self,*a,**kw):super().__init__(*a,directory=str(ROOT),**kw)
-    def end_headers(self):
-        self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'")
-        self.send_header('Cache-Control','no-store');super().end_headers()
-    def translate_path(self,path):
-        if path=='/RADION_terrain_preview.glb':return str(TERRAIN)
-        if path in ('/buildings.glb','/water.glb') or path.startswith('/vendor/'):return str(ASSET_ROOT/path.lstrip('/'))
-        return super().translate_path(path)
-    def do_GET(self):
-        if self.path=='/health':
-            self.reply(200,{'revision':REVISION,'code_sha256':code_hashes(),'port':self.server.server_port});return
-        allowed={'/','/index.html','/style.css','/app.js','/RADION_terrain_preview.glb','/buildings.glb','/water.glb'}|{'/vendor/'+k for k in VENDOR}
-        if self.path not in allowed:self.send_error(404);return
-        if self.path=='/':self.path='/index.html'
-        super().do_GET()
-    def reply(self,status,data):
-        raw=json.dumps(data).encode();self.send_response(status);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
-    def do_POST(self):
-        try:
-            need(self.path in ('/evidence','/retry') and self.headers.get('Origin') in (f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'),'Invalid origin');n=int(self.headers.get('Content-Length','0'));need(0<n<=20_000_000,'Invalid body length');data=json.loads(self.rfile.read(n));
-            if self.path=='/retry':
-                self.reply(200,{'file':data['file'],'backup':retry_feedback(data['file'])});return
-            r=data['report'];need(r['schema']==1 and r['stage']=='CC6 Babylon native R03' and r['backend'] in ('webgpu','webgl2'),'Invalid report');validate_feedback(r.get('feedback'));need(r.get('feedback') is None or (r.get('status')=='PASS' and data.get('screenshot')),'Feedback requires visible successful scene and screenshot');EVIDENCE.mkdir(exist_ok=True);need(shutil.disk_usage(EVIDENCE).free>=30_100_000_000,'Insufficient reserve')
-            stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'_'+uuid.uuid4().hex[:8];p=EVIDENCE/('CC6_BABYLON_R04_'+('FEEDBACK_' if r.get('feedback') is not None else '')+r['backend']+'_'+stamp+'.json.gz');r['asset_sha256']={**FILES,'terrain':sha(TERRAIN)};r['vendor']=LOCK;r['code_sha256']=code_hashes();r['ui_revision']=REVISION;files=[]
-            if data.get('screenshot'):
-                s=data['screenshot'];need(s.startswith('data:image/png;base64,'),'Bad screenshot');raw=base64.b64decode(s.split(',',1)[1],validate=True);need(raw.startswith(b'\x89PNG\r\n\x1a\n'),'Bad PNG');png=p.with_name(p.name[:-8]+'.png');png.write_bytes(raw);r['screenshot_sha256']=sha(png);files.append(png)
-            with gzip.open(p,'xt',encoding='utf-8') as f:json.dump(r,f,ensure_ascii=False,allow_nan=False)
-            files.append(p);backup=backup_files(files)
-            self.reply(200,{'file':p.name,'backup':backup})
-        except Exception as e:self.reply(400,{'error':str(e)})
-
-if __name__=='__main__':
-    try:
-        preflight();server,port=open_server()
-        url=f'http://127.0.0.1:{port}/';print('CC6 Babylon R04: '+url,flush=True)
-        if shutil.which('termux-open-url'):subprocess.Popen(['termux-open-url',url])
-        if server is not None:server.serve_forever()
-    except Exception as e:
-        print('HOLD:',e,file=sys.stderr,flush=True)
-        try:
-            EVIDENCE.mkdir(exist_ok=True);p=EVIDENCE/('CC6_BABYLON_R04_PREFLIGHT_'+uuid.uuid4().hex[:8]+'.json.gz')
-            with gzip.open(p,'xt',encoding='utf-8') as f:json.dump({'stage':'R03 local dependency/server preflight','status':'INCONCLUSIVE','version':VERSION,'error':str(e),'vendor':LOCK,'script_sha256':sha(__file__)},f)
-            rc('copyto',str(p),'drive:CC6/evidence/'+p.name,'--immutable');print('Preflight evidence:',p,flush=True)
-        except Exception as e2:print('Evidence backup failed:',e2,file=sys.stderr,flush=True)
-        sys.exit(1)
-,h);need(m,'ENVI byte order ontbreekt');swap=(m[1]=='0')!=(sys.byteorder=='little')
+        m=re.search(r'(?im)^\s*'+key+r'\s*=\s*(\d+)\s*$',h);need(m and int(m[1])==expected,'ENVI '+key+' wijkt af')
+    m=re.search(r'(?im)^\s*byte order\s*=\s*([01])\s*$',h);need(m,'ENVI byte order ontbreekt');swap=(m[1]=='0')!=(sys.byteorder=='little')
     cells=n*n;need(raw.stat().st_size==cells*8,'ENVI omvang wijkt af');valid=0;lo=float('inf');hi=-lo
     with raw.open('rb') as a,raw.open('rb') as b:
         b.seek(cells*4)
@@ -443,6 +294,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if path in ('/buildings.glb','/water.glb') or path.startswith('/vendor/'):return str(ASSET_ROOT/path.lstrip('/'))
         return super().translate_path(path)
     def do_GET(self):
+        if self.path=='/region/status':
+            if self.headers.get('Host')!=f'127.0.0.1:{self.server.server_port}':self.reply(403,{'error':'Host geweigerd'});return
+            self.reply(200,reg_snapshot());return
         if self.path=='/health':
             self.reply(200,{'revision':REVISION,'code_sha256':code_hashes(),'port':self.server.server_port});return
         allowed={'/','/index.html','/style.css','/app.js','/RADION_terrain_preview.glb','/buildings.glb','/water.glb'}|{'/vendor/'+k for k in VENDOR}
@@ -452,6 +306,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def reply(self,status,data):
         raw=json.dumps(data).encode();self.send_response(status);self.send_header('Content-Type','application/json');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
     def do_POST(self):
+        if self.path=='/region/start':
+            try:
+                origin=f'http://127.0.0.1:{self.server.server_port}'
+                need(self.headers.get('Host')==origin[7:] and self.headers.get('Origin')==origin,'Herkomst geweigerd')
+                need(self.headers.get('Content-Type')=='application/json' and self.headers.get('Content-Length')=='2' and self.rfile.read(2)==b'{}','Geen parameters toegestaan')
+                reg_start();self.reply(202,{'accepted':True})
+            except Exception as e:self.reply(400,{'error':str(e)})
+            return
         try:
             need(self.path in ('/evidence','/retry') and self.headers.get('Origin') in (f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'),'Invalid origin');n=int(self.headers.get('Content-Length','0'));need(0<n<=20_000_000,'Invalid body length');data=json.loads(self.rfile.read(n));
             if self.path=='/retry':
