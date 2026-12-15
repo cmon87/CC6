@@ -1,8 +1,8 @@
 # CC6 status R00
 - Audit: 12/12 afgerond 2026-12-15. Productkeuzes docs/DECISIONS.md; regels AGENTS.md.
-- Fase: migratie-inventarisatie. Geen geaccepteerde renderer, film of native test. Geen CC5.1-bestanden gewijzigd/verplaatst/verwijderd.
-- CC5.1 referentie: cmon87/CC5 branch CC5.1 commit 31adfd94c91cfa845e84c31d5ac4f09c08b3981f eerder gecontroleerd 2026-12-15; herverifiëren vóór imports. Geen oude code geïmporteerd.
-- RGB/CIR: assets/SOURCES.json bevat historische 4 × 4 km detailbbox en archiefrapport, niet definitieve 7 × 7 km grens. Lokale aanwezigheid, 7 × 7 km coverage, ontbrekende CIR-tegel, pixeldecodering NOT_RUN. Drive MD5 volgens gebruikersrapport, geen nieuwe verificatie.
-- Volgende batch: voer read-only inventaris op telefoon uit, vergelijk met Drive en Git. Selecteer benodigde bronversies per categorie, bepaal dekking en SHA256; nog geen migratie.
-- Blockers: lokale telefoonopslag niet direct toegankelijk vanuit chat; rapport vereist. Native GPU en VR-speler NOT_RUN. D2-overdracht NOT_RUN.
-- Kandidaat candidate/migration-r00; main blijft bestaande beleidsbasis tot acceptatie. Geen automatische promotie.
+- Git: candidate/migration-r00, main ongewijzigd. CC5.1 referentie cmon87/CC5 branch CC5.1 commit 31adfd94c91cfa845e84c31d5ac4f09c08b3981f eerder gecontroleerd. Geen oude code geïmporteerd.
+- Inventarisrapport drive:CC6/evidence/CC6_INVENTORY_R00_20261215T135708Z_50f7f311.json.gz (Drive ID 18Vk8rYR3-FKGCng_MSv5QIrOzsWdzgHy): 960 lokale bestanden, 10.993.244.347 bytes, 69.941.116.928 vrije bytes, 0 scanfouten binnen beperkte scope. Drive CC5 106 bestanden. ~/CC5 en ~/CC5.1 ontbreken; Documents/CC5.1 bestaat. Volledige assetinventaris INCONCLUSIVE.
+- Bronmanifest drive:CC5/BRONDATA/PDOK_2026_ORIGINEEL/MANIFEST/RADION_ORTHO_ARCHIEF_R01_20261215T110747796494Z.json; SHA256 060d3ac4e101340979e518bcba78172deb71a4ffa199d4465ff3b1334c98b6cb. RD-gebied [113000,481000,120000,488000], 49 RGB + 48 CIR = 8.509.563.029 bytes; 5 RGB buiten gebied. CIR 118000/481000 nul bytes lokaal, geen geldige archieftegel. Volledige pixeldecodering NOT_RUN.
+- Drive-brede bronnen gevonden: CC5.1/CC5_werk (cc5, backup, data, labs, uit), CC_ARCHIEF/CC5, CC_ARCHIEF/D2_R36_CC51_HANDOFF (R36 bewijs, manifest, hybride bake, R03), Modellen/Earth, Modellen/Natuur, Modellen (RADION GLB's), SFX, VFX, TEXTURES. Selectie en inhoudelijke validatie nog open.
+- Eerstvolgende batch tools/migrate_geo.py: check gepind manifest, actuele Drive-MD5 en lokale SHA256, kopieer 97 tegels naar Documents/CC6/geodata/PDOK_2026_ORIGINEEL, controleer bestemmings-SHA256, hergebruik bestaande Drive-back-up, behoud originele lokale bronbestanden tot acceptatie. Ook gerichte Drive-metadata-inventaris. Script voorbereid; native uitvoering NOT_RUN. Geen bronwijziging/verwijdering uitgevoerd.
+- Blockers: ontbrekende CIR-tegel; volledige inventaris, herstelproef, renderer/native GPU/VR-speler/D2-overdracht NOT_RUN. Geen automatische promotie of opschoning.
