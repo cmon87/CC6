@@ -28,3 +28,6 @@ Basis: kandidaatcommit 8946a2282c13b9ab6631b33c395db4f933e0d47a, AGENTS, DECISIO
 2. Oorzaakgericht GDAL herstel of vergelijk geïsoleerde PC/Termux uitvoering op ruimte, tooling, kosten en tijd. Raster/vectorproef + één pilotbron, dan 500m verwerking.
 3. Onafhankelijke native browser/GPU-probe en vastleggen actuele stabiele Babylon-versie na compatibiliteit; daarna pilot in renderer. Geen renderpoging in chat. VR180/decoder/audio miniproef en centrale tijdlijn in dezelfde vroege fase.
 4. Schaal uit na pilotacceptatie; verdere bronverzameling per tekort, licenties vóór distributie, volledige 98-tegeldecode vóór geoacceptatie, backups en herstelpad vóór opruiming. Alle oorspronkelijke keuzes behouden.
+
+## Verduidelijking na audit
+Simon levert later zelf een nieuw D2-model. A07 blijft een technische compatibiliteitsgate na ontvangst, geen opdracht om nu een vervangend D2-model te zoeken of bouwen. Geen blokkerende afhankelijkheid voor het geografische fundament.

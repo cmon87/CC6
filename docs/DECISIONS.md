@@ -28,3 +28,6 @@ Main geaccepteerd, één integratiekandidaat; AGENTS gezaghebbend; project- en m
 
 ## Uitwerking door REGIE
 Git-werkmap privé Termux naast publieke Documents/CC6 assetroot; pad configureerbaar. VR180 vooraf gerenderd; 3D-realtime alleen preview/inspectie. D2-compatibiliteit expliciet testen; geen automatische overname oude mesh. 30 GB is ondergrens naast voorspelde tijdelijke ruimte. Nog te valideren: exacte 7 × 7 km begrenzing en dekking, Babylon-versie, exports/fps/resolutie, VR-speler, native backends. Geen betaalde dienst gekozen.
+
+## Aanvullend besluit Simon — D2
+Simon levert later zelf het nieuwe D2-model. De nieuwe mesh hoeft nu niet geselecteerd, gebouwd of gezocht te worden. De bestaande R36-fysica en VFX-referenties blijven bewaard; pas na ontvangst van het model wordt compatibiliteit getoetst. Dit wijzigt niet de eerdere D2-kwaliteitsdoelen of de rest van de modelkeuzes.

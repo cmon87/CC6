@@ -11,3 +11,5 @@ Norm: AGENTS.md. Product: docs/DECISIONS.md. Eerstvolgende fase: docs/EXECUTION_
 - Historische uitvoeringsnotities: docs/history/STATUS_BEFORE_REGIE_20261215.md; verouderde statussen daarin niet als actuele waarheid gebruiken.
 
 - Consistentieaudit R01: alle negen Drive-rapporten lokaal gedecodeerd en SHA256 in SOURCES opgenomen; 8 document-/implementatieverschillen en 10 ontwerpafhankelijkheden vastgelegd in docs/CONSISTENCY_AUDIT_R01.md. AGENTS, bronmatrix, uitvoeringsplan, ignore-regels en diagnoseprovenance bijgewerkt. DECISIONS ongewijzigd. Geen nieuwe native test, geen nieuwe GDAL-diagnose aangetroffen op Drive. Geen installatie of verwijdering uitgevoerd. Huidige eerstvolgende handeling: diagnose_gdal.py (read-only, NOT_RUN). Volledige wereld en renderer nog niet gebouwd.
+
+- Simon levert later het nieuwe D2-model. D2-modelkeuze en retargeting NOT_RUN, afhankelijk van modellevering; geen blokkade voor GDAL, RADION-pilot, renderer, tijdlijn, VR- of audioproef. Oude D2-bron alleen referentie.
