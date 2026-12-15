@@ -60,10 +60,13 @@
   "gdal": {
     "cli_start": "PASS",
     "version": "3.13.4",
-    "functional_environment": "NOT_RUN",
+    "functional_environment": "PASS",
     "full_decode": "NOT_RUN",
     "evidence": "drive:CC6/evidence/TERMUX_UPGRADE_R02.log",
-    "previous_install_blocker_resolved": true
+    "previous_install_blocker_resolved": true,
+    "pilot_decode": "PASS",
+    "pilot_tiles": 2,
+    "pilot_evidence": "drive:CC6/evidence/CC6_GDAL_VALIDATION_R01_20261215T155556Z_5a25ccbf.json.gz"
   },
   "report_sha256": {
     "CC6_BGT_CURRENT_R03_20261215T150139Z_af4d0654.json.gz": "f32d7e7c7267336e2235ea39d7a35f76864ddf1d885cf5b44d1e1163224093ea",
@@ -75,6 +78,55 @@
     "CC6_MIGRATION_ASSETS_R00_20261215T141322Z_c7164556.json.gz": "eb0c3112552fc6465bdfc34f3d0cdf4b7a2ae030ac332c6d7ca742f13f4ad275",
     "CC6_MIGRATION_GEO_R00_20261215T140307Z_bbafb3e0.json.gz": "fb1d3a04aab4b399664ba875f00917e375e5e6bf2f76764525e57aa52a0c7575",
     "CC6_SOURCE_AUDIT_R00_20261215T143814Z_9f99fc5c.json.gz": "1da3542cb28dc8bf81538fd3a339cbd4b84e7cade82cb45d047fa9b2fad82cb9",
-    "CC6_GDAL_DIAG_R01_20261215T151719Z_805bd161.json.gz": "d1fcd5679ac19f4905d613745237efe46f2185988f532355072cf4e4b0e0c518"
+    "CC6_GDAL_DIAG_R01_20261215T151719Z_805bd161.json.gz": "d1fcd5679ac19f4905d613745237efe46f2185988f532355072cf4e4b0e0c518",
+    "CC6_GDAL_VALIDATION_R01_20261215T155556Z_5a25ccbf.json.gz": "c2c10ced174cb13b5ae37afa7fa2c4c4b88d12ffca6b53aa7897c1f84f9264f3"
+  },
+  "region_r01": {
+    "status": "CANDIDATE",
+    "config": "config/region_r01.json",
+    "tool": "tools/region_r01.py",
+    "native": "NOT_RUN",
+    "working_pixel_m": 0.25,
+    "source_pixel_m": 0.05,
+    "central_blocks_planned": 196,
+    "pilot_bbox": [
+      116487,
+      484087,
+      116987,
+      484587
+    ],
+    "rd_origin": [
+      116736.927,
+      484336.787
+    ],
+    "rd_origin_reference": {
+      "repository": "cmon87/CC5",
+      "commit": "31adfd94c91cfa845e84c31d5ac4f09c08b3981f",
+      "path": "labs/world/native_geo_r24.py",
+      "git_blob": "f1382a09bf413decf70fdb4b725a40782da4746d"
+    },
+    "route_reference": {
+      "repository": "cmon87/CC5",
+      "commit": "31adfd94c91cfa845e84c31d5ac4f09c08b3981f",
+      "path": "labs/world/r25/web/rit_c_v39.json",
+      "git_blob": "2d0d6f240af2ac144ce6dd035095315aabf3331c",
+      "positions": 3526,
+      "local_xz_bbox": [
+        -2032.78,
+        -1203.49,
+        4304.56,
+        2401.99
+      ],
+      "east_outside_central_m": 1041.487,
+      "role": "reference_only",
+      "vertical_datum": "INCONCLUSIVE"
+    },
+    "local_checks": {
+      "grid": "4/4 PASS",
+      "evidence_gate": "2/2 PASS",
+      "syntax": "PASS"
+    },
+    "full_processing": "NOT_RUN",
+    "license": "INCONCLUSIVE"
   }
 }

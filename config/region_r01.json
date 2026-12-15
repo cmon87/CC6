@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "asset_root": "/storage/emulated/0/Documents/CC6",
+  "epsg": 28992,
+  "rd_origin": [116736.927, 484336.787],
+  "central_bbox": [113000, 481000, 120000, 488000],
+  "pilot_bbox": [116487, 484087, 116987, 484587],
+  "source_pixel_m": 0.05,
+  "working_pixel_m": 0.25,
+  "max_block_m": 500,
+  "reserve_bytes": 30000000000,
+  "pilot_evidence": "CC6_GDAL_VALIDATION_R01_20261215T155556Z_5a25ccbf.json.gz",
+  "pilot_evidence_sha256": "c2c10ced174cb13b5ae37afa7fa2c4c4b88d12ffca6b53aa7897c1f84f9264f3",
+  "source_ref": "a591d04aeb870aaa50a00f0077b9778e149458dd",
+  "source_script_sha256": "7556a778765326dffd66386bfddabb24e39e4848890303d3174ac64e5a779ba0"
+}
