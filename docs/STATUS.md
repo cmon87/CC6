@@ -13,3 +13,5 @@ Norm: AGENTS.md. Product: docs/DECISIONS.md. Eerstvolgende fase: docs/EXECUTION_
 - Consistentieaudit R01: alle negen Drive-rapporten lokaal gedecodeerd en SHA256 in SOURCES opgenomen; 8 document-/implementatieverschillen en 10 ontwerpafhankelijkheden vastgelegd in docs/CONSISTENCY_AUDIT_R01.md. AGENTS, bronmatrix, uitvoeringsplan, ignore-regels en diagnoseprovenance bijgewerkt. DECISIONS ongewijzigd. Dit was de auditstatus vóór de latere GDAL-installatie en ondersteunde Termux-upgrade. Volledige wereld en renderer nog niet gebouwd.
 
 - Simon levert later het nieuwe D2-model. D2-modelkeuze en retargeting NOT_RUN, afhankelijk van modellevering; geen blokkade voor GDAL, RADION-pilot, renderer, tijdlijn, VR- of audioproef. Oude D2-bron alleen referentie.
+
+- Chatoverdracht gereed: docs/HANDOFF.md; huidige branch/Drive opnieuw gecontroleerd, tien gzip-rapporten daadwerkelijk gedecodeerd en hashes vergeleken met bronindex (GDAL diagnosehash toegevoegd). Geen GDAL R01 pilotrapport aangetroffen. Uitvoeringsplan geactualiseerd naar functionele proef; geen nieuwe native test of wijziging aan runtime.
