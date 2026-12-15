@@ -548,6 +548,19 @@
     "native_webgl2": "NOT_RUN",
     "native_webgpu": "NOT_RUN",
     "visual": "NOT_RUN",
-    "license": "INCONCLUSIVE"
+    "license": "INCONCLUSIVE",
+    "preflight_r03a": {
+      "original_status": "PROJECT_FAIL",
+      "error": "module 'os' has no attribute 'link'",
+      "report_drive_id": "1gzxLw7NjzMCzZhlL9mFobp2HYgiVL934",
+      "report_sha256": "e69c9796aea59dcc02d6ec27039dc6ba53ab712f1db9d4958b5970426a7752ec",
+      "replacement_drive_id": "1YwOJEOjX09i9yuLxCMVJZwYALpyW6YC2",
+      "replacement_sha256": "c4bb10608f7ded25095843495893dfffe10ee90c96cb7ce2089ca4c286087b3f",
+      "replacement_blob": "28e547423aaf34454148c96c81bc445a5717a287",
+      "syntax": "PASS",
+      "fixture_missing_os_link": "PASS",
+      "preserve_existing": "PASS",
+      "native_retest": "NOT_RUN"
+    }
   }
 }

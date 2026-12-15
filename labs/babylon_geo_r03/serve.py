@@ -17,6 +17,14 @@ def sha(p):return hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
 def rc(*args):
     p=subprocess.run(['rclone',*args,'--contimeout','15s','--timeout','45s','--retries','1'],check=True,capture_output=True,timeout=180);return p.stdout
 
+def publish_new(source,target):
+    # Termux Python may omit os.link. Exclusive create preserves existing files.
+    expected=sha(source)
+    with source.open('rb') as inp, target.open('xb') as out:
+        shutil.copyfileobj(inp,out,1024*1024)
+        out.flush();os.fsync(out.fileno())
+    need(sha(target)==expected,'Published dependency hash mismatch; preserve for diagnosis')
+
 def get_terrain():
     p=pathlib.Path.home()/'CC6_PREVIEW_R02'/'RADION_terrain_preview.glb'
     if p.exists():need(sha(p)==TERRAIN_HASH,'Existing R02 terrain hash conflict');return p
@@ -53,7 +61,7 @@ def preflight():
             p=pathlib.Path(tmp)
             with p.open('rb') as f:first=f.read(64)
             need(n>100 and (first.startswith(b'\x00asm') if name.endswith('.wasm') else not first.lstrip().startswith(b'<')),'Invalid dependency payload')
-            os.link(tmp,target);LOCK['files'][name]={'url':url,'bytes':n,'sha256':sha(target)}
+            publish_new(p,target);LOCK['files'][name]={'url':url,'bytes':n,'sha256':sha(target)}
             fd,receipt=tempfile.mkstemp(prefix='.manifest.',dir=d)
             try:
                 with os.fdopen(fd,'w') as f:json.dump(LOCK,f,indent=2)
