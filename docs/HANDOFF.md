@@ -2,6 +2,9 @@
 
 Lees eerst AGENTS.md (enige normatieve werkwijze), docs/DECISIONS.md (12 productbesluiten plus D2), docs/STATUS.md (actuele feiten), docs/EXECUTION_PLAN.md (kritiek pad), assets/SOURCES.json (bronindex). docs/CONSISTENCY_AUDIT_R01.md voor bekende ontwerpafhankelijkheden. Deze handoff is een beknopte startwijzer, geen extra beleidsdocument. Verifieer actuele kandidaatbranch en nieuwe bewijsrapporten; de geschiedenis hoeft niet opnieuw gelezen.
 
+## Startcontrole (verplicht volgens AGENTS.md)
+Bevestig kort actuele branch/HEAD, relevante nieuwe Drive-bewijzen, huidige fase, eerstvolgend acceptatiecriterium en eventuele blokkades. Lees daadwerkelijk de aangewezen bronnen. Geen nieuwe installatie of bronronde zonder aangetoonde noodzaak. Meld betekenisvolle afwijkingen vooraf; productbesluiten alleen wijzigen na expliciete instemming. Start niet opnieuw bij de audit of migratie. Oude auditnotities zijn geschiedenis, geen opdrachten.
+
 ## Waar verder
 - Repo cmon87/CC6, branch candidate/migration-r00. Main blijft ongewijzigd: fb5f2b905734a648c7d51f488f7b86fd9460eaa4. Basis van deze overdracht a591d04aeb870aaa50a00f0077b9778e149458dd. Laatste code voor GDAL pilot: tools/validate_geodata_r01.py op die commit (geen installatie).
 - Drive map CC6/evidence; lokale assetroot /storage/emulated/0/Documents/CC6; Git bij voorkeur ~/CC6. Bronarchief CC5/CC5.1 read-only; 97 orthofoto-herstelpaden verwijzen nog naar CC5 Drive en moeten beschermd blijven.
