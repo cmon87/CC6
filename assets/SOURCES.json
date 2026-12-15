@@ -58,9 +58,12 @@
     "source_coverage": "INCONCLUSIVE"
   },
   "gdal": {
-    "environment": "ENV_BLOCKED",
-    "evidence": "drive:CC6/evidence/CC6_GDAL_VALIDATION_R00_20261215T150803Z_4bce5687.json.gz",
-    "full_decode": "NOT_RUN"
+    "cli_start": "PASS",
+    "version": "3.13.4",
+    "functional_environment": "NOT_RUN",
+    "full_decode": "NOT_RUN",
+    "evidence": "drive:CC6/evidence/TERMUX_UPGRADE_R02.log",
+    "previous_install_blocker_resolved": true
   },
   "report_sha256": {
     "CC6_BGT_CURRENT_R03_20261215T150139Z_af4d0654.json.gz": "f32d7e7c7267336e2235ea39d7a35f76864ddf1d885cf5b44d1e1163224093ea",
