@@ -1,5 +1,5 @@
 # CC6 REGIE-herstelplan — 2026-12-15
-Status is leidend voor feiten; AGENTS.md is leidend voor werkwijze. Dit plan operationaliseert de 12 geaccepteerde keuzes; geen nieuwe esthetische keuzes of runtime geaccepteerd.
+Status is leidend voor feiten; AGENTS.md is leidend voor werkwijze. Dit plan operationaliseert de 12 geaccepteerde keuzes; aanvullende routebesluiten staan in DECISIONS.md; STORYBOARD_R01.md is de werkindeling, geen geaccepteerde runtime.
 
 ## Kritiek pad en stopregels
 1. GDAL: functionele pilot R01 PASS (zie STATUS/SOURCES); niet herhalen. Region R01 rastervoorbewerking is eerstvolgende native handeling, tools/region_r01.py --config config/region_r01.json --mode pilot-run (CC6_SCRIPT_REF vastgepind). Accepteer alleen 2 uitgelijnde 2000x2000 GeoTIFFs, checksums/bronmetadata, geverifieerde Drive-kopie en 30 GB reserve. Voorlopig 25 cm werkresolutie; 5 cm originele bron behouden. Volledige 98-tegeldecode later als acceptatiegate; geen monolithisch mosaic. Centrale modus is planning, geen volledige verwerking.
@@ -21,3 +21,5 @@ Status is leidend voor feiten; AGENTS.md is leidend voor werkwijze. Dit plan ope
 - Geen nieuw algemeen bronverzamelscript vóór diagnose/pilot; werk per bewezen behoefte, maak gedeelde ingestmodule. Geen nieuwe model/VR/UI-architectuur als bewezen acceptatie claimen. Oorspronkelijke productbesluiten blijven leidend.
 
 - D2: wacht op het door Simon later te leveren nieuwe model. Geen zoekactie of modelbouw voor D2 nu; behoud oude R36-referenties. Geen D2-afhankelijkheid op het kritieke pad van de pilot. Compatibiliteit en VFX pas na ontvangst, met desgewenst neutrale tijdelijke geometrie voor onafhankelijke tijdlijnproeven (geen productieasset).
+
+- Routegebonden geografische prioriteit na besluit Simon: pilot bij RADION onafhankelijk voortzetten. Vóór grootschalige detaillering het nieuwe steile routeprofiel, afremzone, cirkelzone, zichtafstand en D2-crashzone toetsen; geen V39-stadsomweg of daarop gebaseerde oostelijke uitbreiding als default. 49 km² centraal blijft. Vroege choreografieproef op neutrale geometrie is onafhankelijk van de volledige wereld; twee of drie near misses en leesbare inhaalacties, hero-roll en camera apart, wolkenzicht en VR-comfort toetsen. Zie DECISIONS en STORYBOARD_R01.

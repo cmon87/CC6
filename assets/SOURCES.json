@@ -118,8 +118,9 @@
         2401.99
       ],
       "east_outside_central_m": 1041.487,
-      "role": "reference_only",
-      "vertical_datum": "INCONCLUSIVE"
+      "role": "historical_reference_only_superseded_route_geometry",
+      "vertical_datum": "INCONCLUSIVE",
+      "coverage_note": "Oostelijk tekort geldt V39, niet de nieuwe steile CC6-route; herbeoordelen na route- en zichtafstandtoets. Geen uitbreiding op basis van V39 alleen."
     },
     "local_checks": {
       "grid": "4/4 PASS",
