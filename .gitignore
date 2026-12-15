@@ -18,3 +18,11 @@ local-assets/
 *.wav
 *.ktx2
 *.blend
+
+*.mp3
+*.json.gz
+/generated/
+/exports/
+/cache/
+/evidence/
+/geodata/

@@ -27,7 +27,7 @@ def main():
     e=ROOT/"evidence";e.mkdir(exist_ok=True)
     print("Alleen-lezen GDAL-diagnose; geen installatie of upgrade.",flush=True)
     probes=[["uname","-m"],["getprop","ro.build.version.release"],["dpkg","--audit"],["apt-cache","policy","gdal","libgdal"],["apt-get","-s","--no-remove","install","--no-install-recommends","gdal"],["gdalinfo","--version"],["ogrinfo","--version"]]
-    report={"schema":1,"stage":"gdal-install-diagnosis","status":"INCONCLUSIVE","prefix":str(PREFIX),"free_bytes":shutil.disk_usage(ROOT).free,"commands":[],"logs":[]}
+    report={"schema":2,"stage":"gdal-install-diagnosis","script_sha256":hashlib.sha256(pathlib.Path(__file__).read_bytes()).hexdigest(),"git_ref":os.environ.get("CC6_SCRIPT_REF"),"private_free_bytes":shutil.disk_usage(pathlib.Path.home()).free,"status":"INCONCLUSIVE","prefix":str(PREFIX),"free_bytes":shutil.disk_usage(ROOT).free,"commands":[],"logs":[]}
     for a in probes:
         print("Controle:", " ".join(a),flush=True);report["commands"].append(cmd(a,90))
     for n in ("var/log/apt/term.log","var/log/apt/history.log","var/log/dpkg.log"):

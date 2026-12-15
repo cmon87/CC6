@@ -5,3 +5,5 @@ Cinematografische winternacht boven Amsterdam Nieuw-West, één doorlopend third
 - [Status](docs/STATUS.md)
 - [Migratie](docs/MIGRATION.md)
 R00 bevat beleid en inventarisatiegereedschap, nog geen geaccepteerde runtime. Actieve grote bestanden: Documents/CC6; Drive als fallback; code in Git.
+- [Uitvoeringsplan](docs/EXECUTION_PLAN.md)
+- [Consistentieaudit](docs/CONSISTENCY_AUDIT_R01.md)
