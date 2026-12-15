@@ -477,13 +477,21 @@
     }
   },
   "babylon_geo_r03": {
-    "status": "CANDIDATE_NATIVE_NOT_RUN",
+    "status": "CANDIDATE_WEBGL2_VISIBLE_PASS_WEBGPU_NOT_RUN",
     "parent_git_ref": "e70f15c9c05e305868a53489ca4c7f6b29347011",
     "version": "9.40.0",
     "release": "https://github.com/BabylonJS/Babylon.js/releases/tag/9.40.0",
     "published": "2026-12-14T17:03:54Z",
     "dependency_base": "https://cdn.babylonjs.com/v9.40.0/",
-    "vendor_hashes": "NOT_RUN; recorded per file in native preflight, versioned HTTPS; no independently known upstream hashes",
+    "vendor_hashes": {
+      "status": "OBSERVED_NATIVE",
+      "babylon_js": "d252dd1d16e568d1194273179c227341c602e5be3536eb84e118b160d72883a0",
+      "loaders": "54569c5373c3834e8d94c62a25d0390d2d513266101b7b41c07b60944ccba88c",
+      "glslang_js": "c3a3c2a47284b16b60293fa08a5842fbe8689ac617edc857ab6cb8134a590db4",
+      "glslang_wasm": "d79453e0803ebcdf3753c6b1d8d51543b52fed96f7f0d4aec94acd847e225169",
+      "twgsl_js": "b4f1f66263b801210f955f74aa71f1939be647ce0fd80ea5befd12a78499d5ff",
+      "twgsl_wasm": "a434c2decdbb38caadf5f486d806384a1543554828c983c77922b2d92579914c"
+    },
     "vendor_download_container": "ENV_BLOCKED DNS",
     "bbox_rd": [
       116487,
@@ -545,7 +553,7 @@
     },
     "syntax": "PASS",
     "http": "7/7 PASS",
-    "native_webgl2": "NOT_RUN",
+    "native_webgl2": "PASS_VISIBLE_LOAD",
     "native_webgpu": "NOT_RUN",
     "visual": "NOT_RUN",
     "license": "INCONCLUSIVE",
@@ -561,6 +569,55 @@
       "fixture_missing_os_link": "PASS",
       "preserve_existing": "PASS",
       "native_retest": "NOT_RUN"
+    },
+    "native_evidence": {
+      "report_drive_id": "1JuRBmPsijYylAf7eDCPUfsOOmJFr9Yeu",
+      "report_sha256": "f7e1c1099f3d72fb849fdc22207f9fcb9383b8314d1e6aa7231ffee1a5b9afab",
+      "image_drive_id": "1In-jBu_nUqjtyxwyBLVQ0rceRydTDtFL",
+      "image_sha256": "f8b0472912a3c3a2e000c933fe66ebf9b9b4797ee6211146e0d205ff4c2d678e",
+      "chrome": "159",
+      "renderer": "ANGLE Qualcomm Adreno 830",
+      "mesh_triangles": [
+        125000,
+        5740,
+        2828
+      ],
+      "different_pixels": 24039,
+      "load_ms": [
+        128,
+        7.600000023841858,
+        3.599999964237213
+      ],
+      "scope": "Visible load only; server script identity inconclusive: old reporter hashes ROOT/serve.py, not necessarily running script",
+      "port_conflict_report": {
+        "drive_id": "1POoTfalRNRM-bjwd2hn-HaumR-jYNAVP",
+        "sha256": "4a621de20f9d60c4143d1ece9b680570fe8526862699fae948ecce704cdb7db3",
+        "status": "ENV_BLOCKED",
+        "error": "Address already in use"
+      }
     }
+  },
+  "babylon_geo_r03b": {
+    "status": "CANDIDATE_UI_NATIVE_NOT_RUN",
+    "parent_git_ref": "967c298974932ddde997f1db3e6fc8bbfff4f151",
+    "path": "labs/babylon_geo_r03b",
+    "reuses": "R03 assets and local vendor manifest; no changes to meshes or renderer version",
+    "sha256": {
+      "app.js": "b238019ed14df099eb919b1d0e92600c998057cd2789511b7d049e6de07671f7",
+      "index.html": "19ed0697a80d48e66fba4475b1ffa26d21f6f2c2c3c4ee21d7f3279cb0ea923a",
+      "style.css": "52160081e7a49f0e06b630313f4994e53ef6c862182b370e38e2effdc21583e8",
+      "serve.py": "3d44a53ff3cbc99388ce7d958f86aba31bbef47393ac7819a596753a5435fd13",
+      "test_feedback.py": "435d9c41772337771ae85de0dd23455e783e79b48491dfefd3417cf2148481cc"
+    },
+    "local_tests": "4/4 PASS; Python syntax and Node syntax PASS; simulated Drive only",
+    "native_ui": "NOT_RUN",
+    "native_webgpu": "NOT_RUN",
+    "backup_live": "NOT_RUN",
+    "delivery": "Git only, no temporary archive required on phone",
+    "cleanup": "temporary transfer only after Git exact content verification; older proof and recovery assets retained",
+    "port_range": [
+      8768,
+      8775
+    ]
   }
 }

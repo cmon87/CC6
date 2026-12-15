@@ -31,3 +31,5 @@ Status is leidend voor feiten; AGENTS.md is leidend voor werkwijze. Dit plan ope
 - R02 offline geografische mesh gereed als kandidaat; eerst lokale onafhankelijke GPU-proef en zichtbare daglichtdiagnose (geen Babylon runtime), bewijs lezen, dan Babylon-compatibiliteit en gebouwvolumes. Geen opschaling zonder pilotacceptatie.
 
 - R02 onafhankelijke native GPU/terreinproef PASS, niet herhalen. R03 Babylon 9.40.0 kandidaat en geografische enveloppen voorbereid; native compatibiliteitsproef op beide backends eerst, daarna pilotacceptatie en blokgewijze centrale wereld. Zie STATUS en SOURCES.
+
+- R03 WebGL2 Babylon zichtbaar frame PASS; R03B voegt gebruikersfeedback en serverafhandeling toe, lokale tests PASS. Native WebGPU Babylon en feedbackbewijs eerst, daarna regionale opschaling. Patches via Git, tijdelijke transportbestanden na gecontroleerde afronding verwijderen conform AGENTS.
