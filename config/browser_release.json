@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": "R03C",
+  "path": "labs/babylon_geo_r03c",
+  "files": {
+    "app.js": "ea0136df9229a466915cebb6e129bbb8dc2ad2a59787a1f43c29f1b517e3750c",
+    "index.html": "a654b1a01abe9913bdfddd1cd1ba64703dfb0eb5647a1fed9c5dc128f0d644fa",
+    "style.css": "d86d7a025ac683d41d81e74af06695ae10f829fe93b8118a238dd4b3446c3979",
+    "serve.py": "2c88175c46167b9e3ff0d7090458209966a26f1697153588d53794b69f2dece5"
+  }
+}

@@ -30,3 +30,6 @@ Zie actuele STATUS en SOURCES. R03 WebGL2 zichtbaar frame PASS, WebGPU Babylon N
 
 ## R03C overdracht
 Interactiefeedback verduidelijkt door Simon: zichtbare respons per knop en werkelijke uitvoerstatus. R03C in labs/babylon_geo_r03c, 5/5 Node mockflows en 4/4 Python PASS; native UI NOT_RUN. R03B WebGL2 2x PASS, WebGPU 2x uniforme readback INCONCLUSIVE; oorzaak afzonderlijk onderzoeken, niet blind opnieuw testen. Start uit gepinde Git commit, gebruik WebGL2 om UI te toetsen. Geen wijzigingen aan geodata, vendor of projectdoel. Zie STATUS/SOURCES.
+
+## Browser Update Manager R01
+Nieuwe vaste beheerlaag tools/browser_update/manager.py, releasepointer config/browser_release.json op R03C. Lokale Git/HTTP tests 5/5 PASS, native NOT_RUN. Eenmalige Git bootstrap via Termux; daarna beheerpagina http://127.0.0.1:8790/ en wereld in aparte tab. Check/install/rollback via browser; updatepointer bij iedere compatibele patch actualiseren. Alleen vier bestaande UI/serverbestanden; geen automatische nieuwe assets, eigen managerupdate of promotie. Bestaande R03C en geodata ongewijzigd. Eerst native managerinstallatiebewijs lezen, daarna gerichte WebGPU-diagnose en geografische opschaling volgens eerdere planning.

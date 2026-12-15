@@ -674,5 +674,24 @@
     ],
     "delivery": "Git",
     "assets": "unchanged"
+  },
+  "browser_update_r01": {
+    "status": "CANDIDATE_NATIVE_NOT_RUN",
+    "parent_git_ref": "6b67b4b3c8b1cc57c84de21f5925d028dde55d61",
+    "manager": "tools/browser_update/manager.py",
+    "manifest": "config/browser_release.json",
+    "test": "tools/browser_update/test_manager.py",
+    "sha256": {
+      "manager.py": "29e00f6a7d6a1255b3a505ae8a4e3538c422c1b9963b1386e7a1f22bb1ce6a8d",
+      "test_manager.py": "102734826d7ba074b85b5f68cd1f3085a76cec1f35da022c67e94ba1e1bff624",
+      "browser_release.json": "3a836ae402201a9639666c263a4b63d3fc114e9a56a5ab837e3677ea33ff62aa"
+    },
+    "initial_release": "R03C",
+    "port": 8790,
+    "local_tests": "5/5 PASS; actual local Git and fixture HTTP subprocesses; Python and Node syntax PASS",
+    "native": "NOT_RUN",
+    "live_github_phone": "NOT_RUN",
+    "live_drive": "NOT_RUN",
+    "scope": "Four allowlisted UI/server files, same existing assets. No arbitrary commands or manager self-update."
   }
 }
