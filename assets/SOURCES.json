@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "cc5_reference": {"repository":"cmon87/CC5","branch":"CC5.1","commit":"31adfd94c91cfa845e84c31d5ac4f09c08b3981f","role":"read_only_reference"},
+  "orthophoto": {"source":"Beeldmateriaal Nederland, orthofotomozaiek 2026 RGB/CIR HR","remote":"drive:CC5/BRONDATA/PDOK_2026_ORIGINEEL","epsg":28992,"bbox":[114750,482348,118750,486348],"pixel_m":0.05,"rgb_files":54,"cir_files":48,"bytes":8962276430,"evidence":"RADION_ORTHO_ARCHIEF_R01.json","validation":"DRIVE_MD5_VERIFIED per gebruikersrapport; volledige pixeldecodering NOT_RUN","role":"reference_only","license":"raadpleeg bronlicentie voor verwerking en verspreiding"}
+}

@@ -1,0 +1,24 @@
+# CC6 — uniforme projectregels R00
+
+Dit bestand is de enige normatieve bron voor werkwijze, Git, validatie en acceptatie. README en statusdocumenten zijn beschrijvend en mogen geen afwijkende regels introduceren. Wijzig regels uitsluitend expliciet in dit bestand, met een besluit in Git. Bij onduidelijkheid geldt HOLD op promotie; veilige analyse kan doorgaan.
+
+## Doel en regie
+- CC6 is een cinematografische film/VR-ervaring; exacte film- en VR-specificatie wordt in de migratie bevestigd. Beeldkwaliteit is leidend bij definitieve rendering; preview is afzonderlijk. Geen nieuwe functies zonder doel en toetsbare meerwaarde.
+- REGIE: verifieer bron, branch, commit, assetmanifest, status en bewijs; voer de grootste veilige samenhangende batch uit. Behoud geaccepteerd gedrag; heroverweeg na twee onvoldoende verbeterpogingen. Vraag alleen bij essentiële informatie, wezenlijke voorkeuren of ingrijpend risico.
+- Werk Nederlands, compact, met één duidelijke uitvoeractie en feitelijke voortgang. Kies de doelmatigste omgeving; geen dubbele tests, downloads of parallelle wijzigingen in dezelfde component.
+
+## Git en opslag
+- Nieuwe repository cmon87/CC6, private. `main` bevat uitsluitend geaccepteerde bron of de expliciet gemarkeerde lege startbasis. Eén actieve kandidaatbranch `candidate/<onderdeel>-rNN`; andere taken mogen alleen onafhankelijk werken binnen expliciet afgebakende scope. Geen permanente integration-branch. Geen force push, geen hergeschiedenis, geen automatische promotie. Promotie pas met aantoonbare acceptatie, review en rollback via exact SHA.
+- CC5/CC5.1 en oudere projecten zijn read-only referenties. Geen fork, bulkimport, oude Git-historie of kopie van labs. Iedere import heeft broncommit/pad of asset-ID, hash, licentie, reden, afhankelijkheden, acceptatiebewijs en rollback. Bewezen code hergebruiken in plaats van herschrijven; niet bewezen is kandidaat, niet productie.
+- Git: code, kleine configuraties, tests, lockfiles, manifesten en compacte documentatie. Drive: originele grote brondata, modellen, VFX en bewijs. Lokaal: noodzakelijke bronwerkset en afgeleide renderbestanden/cache. Geen secrets, caches, volledige renders, grote binaries of losse testarchieven in Git. Geen dubbele brondata kopiëren tussen projectmappen; verwijs naar immutable bron met hash. Verwijder niets zonder geverifieerde bestemming en expliciete opruimscope.
+- Pin noodzakelijke dependencies; lokaal bundelen waar doelmatig. Geen runtime-afhankelijkheid van Drive of publieke CDN voor filmrendering. Geen wijziging van dependency zonder relevante compatibiliteitscontrole.
+
+## Validatie en acceptatie
+- Definieer vooraf meetbare functionele, visuele, UX-, compatibiliteits- en performancecriteria passend bij de wijziging. Registreer exacte commit, assets, instellingen, toolversies, platform, backend, relevante logs en bewijs. Statussen: PASS, PROJECT_FAIL, ENV_BLOCKED, INCONCLUSIVE, NOT_RUN. PASS alleen bij aantoonbaar criterium; omgevingsfout is geen projectfout. Hergebruik ongewijzigd bewijs; hertest alleen bij relevante wijziging of criteria.
+- Rendergates in volgorde: (1) onafhankelijke minimale omgevingsproef (browser, GPU, backend, hardwareversnelling, netwerk/sandbox/CSP/CORS waar relevant); (2) bron, assets, shaders en paden; (3) functionele tests; (4) visuele kwaliteit/regressies met vaste camera/instellingen; (5) native doelapparaat; (6) acceptatie/rollback. Bij reeds bekende blokkade zonder gewijzigde omgeving geen herhaalde renderpogingen; registreer ENV_BLOCKED en gebruik passende offline tests. Software/CI is nooit bewijs van native GPU-kwaliteit of -performance.
+- Primair Samsung Galaxy S25 Ultra, reguliere Chrome/Termux. WebGL2 en WebGPU afzonderlijk toetsen; bestaande bewezen backend behouden tot parity en relevante meerwaarde aangetoond. Backendkeuze voor CC6 nog niet geaccepteerd. Definitieve filmframes deterministisch, preview los; VR-prestaties afzonderlijk als scope bevestigd.
+- Eén compact bewijs per betekenisvolle mijlpaal. Leg status en besluiten kort vast in docs/STATUS.md en Git. Geen cloud CI-dispatch zonder nut en budget; lokale goedkope checks eerst. Geen nieuwe test uitsluitend voor documentatie of verpakking wanneer rendercode ongewijzigd is.
+
+## Uitvoering en overdracht
+- Gebruikersscripts tonen directe startmelding, feitelijke voortgang, begrensde wachttijden, actiegerichte fouten, eindstatus en outputlocatie. Geen verzonnen percentages/ETA. Idempotent en veilig hervatbaar. Eén Termux-commando waar mogelijk; script via Drive ophalen, integriteit controleren en alleen na succes opruimen. Bij fouten bron, script en diagnostiek behouden. Nooit automatisch originele assets verwijderen.
+- Elke chat start met huidige AGENTS.md, exacte commit, docs/STATUS.md en relevante manifests. Overdracht bevat alleen doel, scope, geverifieerde status, relevante besluiten, afhankelijkheden, tests en eerstvolgende stap. Geen parallelle waarheid in prompts, docs of oude chats.
