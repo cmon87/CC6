@@ -42,3 +42,6 @@ R03D native WebGPU primitief + volledige RADION canvas/readback en WebGL2 PASS; 
 
 ## R04A overdracht
 R04A vernieuwt bediening en standaardpreview, WebGPU automatisch met WebGL2 terugval, alle lagen aan, hoge previewkwaliteit (2,5M pixels, DPR max 3, aniso max 16), live statussen, compacte donkere layout, beeldmodus, zoom. Regionale worker R04 byte-identiek, bestaande 49 km2 scope behouden. 11/11 gesimuleerde JS flows PASS; native hoge kwaliteit en regionale verwerking NOT_RUN. Via manager 127.0.0.1:8790 controleren/installeren R04A, wereld openen (automatisch laden); Regio en Bronverwerking starten/hervatten. Geen andere updates tijdens verwerking. Alleen handmatig bewijs opslaan indien nodig. Geen nieuwe Termux patchhandeling zolang manager actief. Zie STATUS en SOURCES.
+
+## Parallelle REGIE R01
+Lees docs/PARALLEL_WORK_R01.md. R04A WebGPU hoge preview en feedback PASS; wateroverlap statisch PROJECT_FAIL, tijdsflikkering/peil open. Neutrale choreografiefixture 8/8 PASS. Beide onafhankelijke proeven in labs/water_r01 en labs/choreography_r01; geen runtime/releasewijzigingen. Regionaal eindbewijs ontbreekt, start/hervat R04A bronverwerking via browser. Gevels aparte repo; overige werkstromen uitsluitend afgebakend en niet automatisch gestart. Houd één centrale integratie en geen gelijktijdige zware jobs op telefoon.

@@ -1,0 +1,214 @@
+{
+  "status": "PASS_FIXTURE_ONLY",
+  "config": {
+    "duration_s": 120.0,
+    "start_y_m": 6000.0,
+    "orbit_y_m": 450.0,
+    "start_radius_m": 650.0,
+    "orbit_radius_m": 500.0,
+    "descent_end": 0.75,
+    "turn_start": 0.55,
+    "turn_ramp_end": 0.78,
+    "orbit_speed_rad_s": 0.09
+  },
+  "checks": {
+    "finite": true,
+    "descending": true,
+    "steep_fixture": true,
+    "central_ground_track": true,
+    "orbit_radius": true,
+    "orbit_height": true,
+    "join_velocity_continuous": true,
+    "nonzero_transition_speed": true
+  },
+  "horizontal_descent_path_m": 599.8111920588809,
+  "vertical_descent_m": 5550.0,
+  "horizontal_vertical_ratio": 0.10807408865925783,
+  "join_velocity_difference_m_s": [
+    0.0004503794715896538,
+    0.0004746323865918648,
+    0.0004860003096325305
+  ],
+  "coordinate_system": "RH X east, Y up, Z south, RD origin; relative fixture Y, not established NAP",
+  "open": [
+    "camera framing",
+    "ship clearance",
+    "dropship choreography",
+    "music timing",
+    "cloud visibility",
+    "D2 placement",
+    "horizon coverage",
+    "VR comfort",
+    "native render"
+  ],
+  "samples": [
+    {
+      "t_normalized": 0.0,
+      "position_m": [
+        650.0,
+        6000.0,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.05,
+      "position_m": [
+        649.5988148148148,
+        5985.1561481481485,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.1,
+      "position_m": [
+        647.1176296296296,
+        5893.352296296296,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.15,
+      "position_m": [
+        641.312,
+        5678.544,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.2,
+      "position_m": [
+        631.7197037037037,
+        5323.629037037037,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.25,
+      "position_m": [
+        618.5185185185185,
+        4835.185185185185,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.3,
+      "position_m": [
+        602.384,
+        4238.2080000000005,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.35,
+      "position_m": [
+        584.3472592592593,
+        3570.848592592593,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.4,
+      "position_m": [
+        565.6527407407408,
+        2879.151407407408,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.45,
+      "position_m": [
+        547.616,
+        2211.7920000000004,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.5,
+      "position_m": [
+        531.4814814814815,
+        1614.8148148148157,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.55,
+      "position_m": [
+        518.2802962962962,
+        1126.370962962962,
+        0.0
+      ]
+    },
+    {
+      "t_normalized": 0.6,
+      "position_m": [
+        508.6598864658132,
+        771.4559999999965,
+        5.348013143761581
+      ]
+    },
+    {
+      "t_normalized": 0.65,
+      "position_m": [
+        499.08857408686646,
+        556.6477037037057,
+        61.654469791417284
+      ]
+    },
+    {
+      "t_normalized": 0.7,
+      "position_m": [
+        453.72396671591594,
+        464.8438518518542,
+        211.03532444193416
+      ]
+    },
+    {
+      "t_normalized": 0.75,
+      "position_m": [
+        303.09765865278115,
+        450.0,
+        397.6579048871054
+      ]
+    },
+    {
+      "t_normalized": 0.8,
+      "position_m": [
+        56.2786470411247,
+        450.0,
+        496.8226181316834
+      ]
+    },
+    {
+      "t_normalized": 0.85,
+      "position_m": [
+        -207.16370530624545,
+        450.0,
+        455.0639506748333
+      ]
+    },
+    {
+      "t_normalized": 0.9,
+      "position_m": [
+        -411.6508640504526,
+        450.0,
+        283.8019840073635
+      ]
+    },
+    {
+      "t_normalized": 0.95,
+      "position_m": [
+        -498.9893342677393,
+        450.0,
+        31.77490026795298
+      ]
+    },
+    {
+      "t_normalized": 1.0,
+      "position_m": [
+        -444.3241037683378,
+        450.0,
+        -229.2947683887781
+      ]
+    }
+  ]
+}

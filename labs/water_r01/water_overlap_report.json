@@ -1,0 +1,40 @@
+{
+  "scope": "Static geometry only, not a temporal flicker or material test",
+  "asset_sha256": {
+    "terrain": "5206bc5f5bcbbbbce9fa43ed3d0169ef09b5e43805f2d0809c9c9bcdd645d0e4",
+    "water": "a9556e9c8f6508e155c4152464ffe467bea3bb192885de6cfebb24f17ddb10ff"
+  },
+  "raster_sha256": {
+    "water_mask": "72a97c0c9c7d16c2c16dac3207f6a742d981493c2a87398c36deed4737db30df",
+    "water_preview_proxy": "5f9b6c1a9b3d9a54f22de2cbba8e2258f96effc27e0c3ffd8360b4623942e587"
+  },
+  "water_mask_cells": 59946,
+  "water_area_m2": 14986.500428348772,
+  "center_samples": {
+    "terrain_above_water": 9133,
+    "terrain_below_water": 50813,
+    "within_1cm": 1416,
+    "within_5cm": 54342,
+    "difference_m_quantiles": [
+      -0.10354507580017858,
+      -0.02499999999999991,
+      -0.02499999999999991,
+      0.11812294758468156,
+      1.1476358417502033
+    ]
+  },
+  "water_vertices": {
+    "terrain_above": 6804,
+    "within_1cm": 131,
+    "difference_m_quantiles": [
+      -0.11925387382507324,
+      -0.02500009536743164,
+      0.11592359840869904,
+      0.5178223848342896,
+      1.4207304182973814
+    ]
+  },
+  "mixed_sign_water_faces_at_vertices": 1000,
+  "status": "PROJECT_FAIL",
+  "limitations": "Positive differences indicate terrain occlusion at sampled water centers. Mixed signs indicate surface crossings; temporal z-fighting, water level truth and visual acceptance remain untested. Water proxy is not measured level."
+}

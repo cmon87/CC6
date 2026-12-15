@@ -919,7 +919,7 @@
     }
   },
   "regional_ui_r04a": {
-    "status": "CANDIDATE_NATIVE_NOT_RUN",
+    "status": "PASS_NATIVE_WEBGPU_VISIBLE_PREVIEW_AND_FEEDBACK",
     "parent_git_ref": "a3150f705253a987f12db10232b66eb42c084eef",
     "path": "labs/babylon_geo_r04a",
     "sha256": {
@@ -956,11 +956,66 @@
       "regional_worker_identity": "PASS",
       "python_integration": "NOT_RUN",
       "actual_browser_layout": "NOT_RUN",
-      "native_high_quality": "NOT_RUN",
+      "native_high_quality": "PASS_VISIBLE_LOAD_AND_MANUAL_CAPTURE",
       "native_region": "NOT_RUN"
     },
     "delivery": "browser_release pointer R04A",
     "assets": "unchanged",
-    "visual_scope": "500 m daytime diagnostic world; high preview preset not accepted film quality"
+    "visual_scope": "500 m daytime diagnostic world; high preview preset not accepted film quality",
+    "native_evidence": {
+      "install": {
+        "drive_id": "1pHMTxFRJZ7JikhojrVEchBORM-nkHlve",
+        "sha256": "db2563d8e8a23e2bae79573ea7d67f6fd994831a57758b235d80d5af8723f481",
+        "status": "PASS",
+        "ref": "2cf134792629f659feee9b37184d19ef5169d5b0"
+      },
+      "preview": {
+        "drive_id": "1cprm9FuogKJddyJynjc3pf6o-55EI6lM",
+        "sha256": "ffe89718b48bbb3b9000f3a4f03349f8877798088a7f0d92c86c5bd2476f54a4",
+        "png_id": "1ttIItC_8BGazkYEWPLrZ8DNk2dKMeWNE",
+        "png_sha256": "09fd9d0cd8df5bc9c383eee5d995416c0f782dddb9a53a0ba6e5a239929e2409"
+      },
+      "feedback": {
+        "drive_id": "1XWn3sZJoMoSXS2p-nZ7jXPrMwBg4iZg5",
+        "sha256": "f4cd757b2a692bf49a36afec1a34d02f8dd517dbcebb32379dc408dba09e7192",
+        "png_id": "1jjgbtC-T6uo4kbdJK4Uzqodi3j_mfFFg",
+        "png_sha256": "e305d13761735266121a01149c8d17589fe0208235feca982e4b311f27b73150",
+        "category": "water",
+        "score": 1,
+        "comment": "Het water flikkert en heeft geen golfslag if weerspiegeling lijkt"
+      },
+      "resolution": [
+        1152,
+        1200
+      ],
+      "triangles": 133568,
+      "errors": [],
+      "scope": "native WebGPU preview and feedback; no full UI acceptance, frame performance or new WebGL2 test"
+    }
+  },
+  "water_overlap_r01": {
+    "status": "PROJECT_FAIL_STATIC_TERRAIN_WATER_OVERLAP",
+    "path": "labs/water_r01",
+    "script_sha256": "3c4a9479f0768f50a1d7553718c558928643da8ef4d06bfba2c56903fb63dca5",
+    "report_sha256": "c727f33e783c3f6ecc88a40bec18f71f92b4e688cfba766d1914be405c3cb6ca",
+    "water_cells": 59946,
+    "terrain_above_water": 9133,
+    "within_5cm": 54342,
+    "mixed_sign_faces": 1000,
+    "source_assets": "R02 and R03 exact mesh hashes verified",
+    "native_temporal": "NOT_RUN",
+    "water_level": "INCONCLUSIVE",
+    "repair": "NOT_RUN"
+  },
+  "choreography_r01": {
+    "status": "PASS_NUMERICAL_FIXTURE_ONLY",
+    "path": "labs/choreography_r01",
+    "script_sha256": "d2355d4e71772bdead9264bf5f34f5b4b33da1c5b98563fa453fbce457105c2c",
+    "report_sha256": "46664e9b1bb199798ca339c32a7170c61062de2dd0d5bf80e9859b411022c119",
+    "checks": "8/8 PASS",
+    "horizontal_vertical_ratio": 0.10807408865925783,
+    "max_join_velocity_difference_m_s": 0.0004860003096325305,
+    "scope": "hypothetical neutral geometry only, not accepted route or music timing",
+    "render": "NOT_RUN"
   }
 }
