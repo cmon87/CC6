@@ -1,5 +1,63 @@
 {
-  "schema": 1,
-  "cc5_reference": {"repository":"cmon87/CC5","branch":"CC5.1","commit":"31adfd94c91cfa845e84c31d5ac4f09c08b3981f","role":"read_only_reference"},
-  "orthophoto": {"source":"Beeldmateriaal Nederland, orthofotomozaiek 2026 RGB/CIR HR","remote":"drive:CC5/BRONDATA/PDOK_2026_ORIGINEEL","epsg":28992,"bbox":[114750,482348,118750,486348],"pixel_m":0.05,"rgb_files":54,"cir_files":48,"bytes":8962276430,"evidence":"RADION_ORTHO_ARCHIEF_R01.json","validation":"DRIVE_MD5_VERIFIED per gebruikersrapport; volledige pixeldecodering NOT_RUN","role":"reference_only","license":"raadpleeg bronlicentie voor verwerking en verspreiding"}
+  "schema": 2,
+  "scope": "Actueel bronindex; per-bestand hashes via genoemde bewijsrapporten. Licenties en complete afhankelijkheden nog niet vastgesteld.",
+  "cc5_reference": {
+    "repository": "cmon87/CC5",
+    "branch": "CC5.1",
+    "commit": "31adfd94c91cfa845e84c31d5ac4f09c08b3981f",
+    "role": "read_only_reference"
+  },
+  "orthophoto": {
+    "source": "Beeldmateriaal Nederland, orthofotomozaiek 2026 RGB/CIR HR",
+    "epsg": 28992,
+    "bbox": [
+      113000,
+      481000,
+      120000,
+      488000
+    ],
+    "pixel_m": 0.05,
+    "rgb_files": 49,
+    "cir_files": 49,
+    "bytes": 8599654883,
+    "local": "geodata/PDOK_2026_ORIGINEEL",
+    "backup_sources": [
+      "drive:CC5/BRONDATA/PDOK_2026_ORIGINEEL",
+      "drive:CC6/backup/geodata/PDOK_2026_ORIGINEEL/CIR/2026_118000_481000_CIR_JPEG_hrl.tif"
+    ],
+    "evidence": [
+      "drive:CC6/evidence/CC6_MIGRATION_GEO_R00_20261215T140307Z_bbafb3e0.json.gz",
+      "drive:CC6/evidence/CC6_CIR_SUPPLEMENT_R00_20261215T142457Z_e7cc6e36.json.gz"
+    ],
+    "migration": "PASS",
+    "full_decode": "NOT_RUN",
+    "license": "INCONCLUSIVE"
+  },
+  "reference_assets": {
+    "count": 18,
+    "bytes": 325481273,
+    "evidence": "drive:CC6/evidence/CC6_MIGRATION_ASSETS_R00_20261215T141322Z_c7164556.json.gz",
+    "migration": "PASS",
+    "license": "INCONCLUSIVE",
+    "runtime": "NOT_RUN"
+  },
+  "lighting": {
+    "amsterdam_records": 5291,
+    "active_bgt_palen": 36449,
+    "active_bgt_straatmeubilair": 1220,
+    "active_bgt_lichtmasten": 35357,
+    "active_bgt_lichtpunten": 9,
+    "evidence": [
+      "drive:CC6/evidence/CC6_LAMPS_R01_20261215T144613Z_93788b6f.json.gz",
+      "drive:CC6/evidence/CC6_LIGHTING_FUSION_R02_20261215T145245Z_32204dcc.json.gz",
+      "drive:CC6/evidence/CC6_BGT_CURRENT_R03_20261215T150139Z_af4d0654.json.gz"
+    ],
+    "physical_completeness": "INCONCLUSIVE",
+    "license": "INCONCLUSIVE"
+  },
+  "gdal": {
+    "environment": "ENV_BLOCKED",
+    "evidence": "drive:CC6/evidence/CC6_GDAL_VALIDATION_R00_20261215T150803Z_4bce5687.json.gz",
+    "full_decode": "NOT_RUN"
+  }
 }
