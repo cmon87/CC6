@@ -80,7 +80,8 @@
     "CC6_SOURCE_AUDIT_R00_20261215T143814Z_9f99fc5c.json.gz": "1da3542cb28dc8bf81538fd3a339cbd4b84e7cade82cb45d047fa9b2fad82cb9",
     "CC6_GDAL_DIAG_R01_20261215T151719Z_805bd161.json.gz": "d1fcd5679ac19f4905d613745237efe46f2185988f532355072cf4e4b0e0c518",
     "CC6_GDAL_VALIDATION_R01_20261215T155556Z_5a25ccbf.json.gz": "c2c10ced174cb13b5ae37afa7fa2c4c4b88d12ffca6b53aa7897c1f84f9264f3",
-    "CC6_REGION_R01_20261215T161943Z_c9b91b25.json.gz": "e2f5674855453ee2501311261cdf14ac85ec6a93549a56cba2476f63e58a1554"
+    "CC6_REGION_R01_20261215T161943Z_c9b91b25.json.gz": "e2f5674855453ee2501311261cdf14ac85ec6a93549a56cba2476f63e58a1554",
+    "CC6_AHN_PROBE_R01_20261215T163546Z_f98cfe36.json.gz": "5674ef013602432f29453609e7c60b9cc92deec38f642860f4538debad30ffba"
   },
   "region_r01": {
     "status": "RASTER_PILOT_PASS",
@@ -168,7 +169,7 @@
     ]
   },
   "ahn_probe_r01": {
-    "status": "CANDIDATE",
+    "status": "SOURCE_ANALYSIS_PASS",
     "tool": "tools/ahn_probe_r01.py",
     "source_version": "AHN5",
     "source_reference": "https://www.ahn.nl/dataroom",
@@ -185,8 +186,82 @@
     "local_fixture_assertions": "7/7 PASS",
     "syntax": "PASS",
     "source_network_chat": "ENV_BLOCKED",
-    "native": "NOT_RUN",
+    "native": "INCONCLUSIVE",
     "production": "NOT_RUN",
-    "ahn6_local_coverage": "INCONCLUSIVE"
+    "ahn6_local_coverage": "INCONCLUSIVE",
+    "validator": "PROJECT_FAIL",
+    "validator_reason": "Expected 1 band; both actual sources contain 2 Float32 bands",
+    "report": "drive:CC6/evidence/CC6_AHN_PROBE_R01_20261215T163546Z_f98cfe36.json.gz",
+    "report_sha256": "5674ef013602432f29453609e7c60b9cc92deec38f642860f4538debad30ffba",
+    "git_ref": "9c42d94203ac3af3ee4260ba9f1ef6e736c256fd",
+    "script_sha256": "57da649dd3d42f4477f64c488d55ba6a0134bbe5559e42e5eb53fef537fa1755",
+    "diagnostic_backup": "drive:CC6/evidence/AHN_R01_DIAG",
+    "local": "geodata/AHN5_PILOT/20261215T163546Z_f98cfe36",
+    "independent_decode": {
+      "status": "PASS",
+      "environment": "rasterio 1.5.0 container",
+      "size": [
+        1000,
+        1000
+      ],
+      "epsg": 28992,
+      "geotransform": [
+        116487,
+        0.5,
+        0,
+        484587,
+        0,
+        -0.5
+      ],
+      "band_types": [
+        "Float32",
+        "Float32"
+      ],
+      "nodata": "NaN",
+      "band_2_observed_semantics": "exactly 1 on every finite height, NaN on every missing height; 0 mismatches in both rasters",
+      "formal_band_definition": "INCONCLUSIVE",
+      "vertical_crs": "NAP per AHN documentation; not encoded in returned horizontal CRS",
+      "scope": "Four actual Drive files read; XML hashes match native report; native report has no raster hashes; verify originals against diagnostic copy hashes before use"
+    },
+    "layers": {
+      "DTM": {
+        "file": "DTM.tif",
+        "bytes": 1899901,
+        "sha256": "b92d376e10c4be77698f5a4b8705e5ee296b7a919d951e719986be744785d4db",
+        "drive_id": "1zm5mqyVTEMCkL2TCouYNEytani8tp6TC",
+        "capabilities_sha256": "4b2803582b15a8211126175f8f3e71820c785a91dcce3f50f6336729244d2f72",
+        "capabilities_drive_id": "1Ivs6pW-bmsQaFufPvRY00-qYh8yGOsmE",
+        "coverage_id": "41eaf86f-fa84-48f7-a949-355044ed0e4e",
+        "valid_cells": 721190,
+        "missing_cells": 278810,
+        "min_m": -2.9045012,
+        "max_m": 3.3352273,
+        "checksums": [
+          53014,
+          43253
+        ]
+      },
+      "DSM": {
+        "file": "DSM.tif",
+        "bytes": 2444013,
+        "sha256": "b5c685ad8bcf325a4db0f9f9d91529233e8e27ef1ec5a738b63f81372645b792",
+        "drive_id": "1YaI9VZJbXlYk86w9RvQJnX8oQsCuWJ9d",
+        "capabilities_sha256": "d6e1b3875b479805b58ca4f89cb23164cffbd61ef1453bd8b0aa605bbea8f49d",
+        "capabilities_drive_id": "16NqGni70ibo3VPcQG5dJqqT1HKxq42sY",
+        "coverage_id": "fc9d369f-94ca-4373-8281-a6854edb67c9",
+        "valid_cells": 962337,
+        "missing_cells": 37663,
+        "min_m": -2.8924034,
+        "max_m": 44.41812,
+        "checksums": [
+          5844,
+          52431
+        ]
+      }
+    },
+    "free_bytes": 58916347904,
+    "terrain_reconstruction": "NOT_RUN",
+    "validator_repair": "NOT_RUN",
+    "license": "INCONCLUSIVE"
   }
 }
