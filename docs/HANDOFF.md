@@ -27,3 +27,6 @@ R02 onafhankelijke native GPU-proeven en WebGL2-terreinweergave PASS, bewijsinde
 
 ## R03B overdracht
 Zie actuele STATUS en SOURCES. R03 WebGL2 zichtbaar frame PASS, WebGPU Babylon NOT_RUN. Nieuwe feedbackinterface in labs/babylon_geo_r03b, lokale tests 4/4 PASS, native UI/Drive NOT_RUN. Hergebruik ~/CC6_BABYLON_R03 assets/vendor en ~/CC6_PREVIEW_R02 terrein. Start nieuwe UI uit gepinde Git kandidaat; kies WebGPU, open Feedback, sla één opmerking/score met screenshot op. Bij Drive-fout dezelfde receipt opnieuw proberen. Geen bestaande server stoppen. Werkelijke uitvoerende serverhash geregistreerd. Geen opschaling vóór native compatibiliteit en beoordeling. Patchlevering en opruiming volgens nieuw AGENTS-besluit.
+
+## R03C overdracht
+Interactiefeedback verduidelijkt door Simon: zichtbare respons per knop en werkelijke uitvoerstatus. R03C in labs/babylon_geo_r03c, 5/5 Node mockflows en 4/4 Python PASS; native UI NOT_RUN. R03B WebGL2 2x PASS, WebGPU 2x uniforme readback INCONCLUSIVE; oorzaak afzonderlijk onderzoeken, niet blind opnieuw testen. Start uit gepinde Git commit, gebruik WebGL2 om UI te toetsen. Geen wijzigingen aan geodata, vendor of projectdoel. Zie STATUS/SOURCES.

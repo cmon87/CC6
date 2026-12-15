@@ -610,14 +610,69 @@
       "test_feedback.py": "435d9c41772337771ae85de0dd23455e783e79b48491dfefd3417cf2148481cc"
     },
     "local_tests": "4/4 PASS; Python syntax and Node syntax PASS; simulated Drive only",
-    "native_ui": "NOT_RUN",
-    "native_webgpu": "NOT_RUN",
+    "native_ui": "INCONCLUSIVE_NO_FEEDBACK_RECEIPT",
+    "native_webgpu": "INCONCLUSIVE_UNIFORM_READBACK_TWICE",
     "backup_live": "NOT_RUN",
     "delivery": "Git only, no temporary archive required on phone",
     "cleanup": "temporary transfer only after Git exact content verification; older proof and recovery assets retained",
     "port_range": [
       8768,
       8775
-    ]
+    ],
+    "native_webgl2": "PASS_VISIBLE_LOAD",
+    "native_evidence": {
+      "webgl2": [
+        {
+          "drive_id": "1JfLAp4m5y0YMBEjGzXYFOdgfsi9AtfVO",
+          "sha256": "0d2cb1e61ea4d73585bf45078b7f423ade30e201065df677e04f94d0bc41a9de"
+        },
+        {
+          "drive_id": "1VTH2NIEx4HE7Xg1RpebVdlgQn5fEgz2j",
+          "sha256": "83e98b05028d8d3accc8c349171bb5e994da9f086bcea0ee352c530c80eb24db"
+        }
+      ],
+      "webgpu": [
+        {
+          "drive_id": "12R_7pjIvfaxp7_oerx7vniVCxFO_JRNO",
+          "sha256": "bb38644cdb316a9bb546571f3133b8ef1fd41f9bd8f217e6d538254287714a0a"
+        },
+        {
+          "drive_id": "1CfWGmaM7p_ZTAHrkUWNnkHDWq8R2KvpM",
+          "sha256": "2181ee27a73f8589eff81d7e0bbad27a78648a2533b4df157359e1b74b296d25"
+        }
+      ],
+      "code_and_asset_hashes": "4/4 reports match recorded R03B",
+      "webgl2_different_pixels": 24039,
+      "webgpu_different_pixels": 0,
+      "webgpu_nonuniform_pixels": 0,
+      "screenshot_hash_reported": "f8b0472912a3c3a2e000c933fe66ebf9b9b4797ee6211146e0d205ff4c2d678e",
+      "screenshot_files_reverified": "NOT_RUN in this batch"
+    }
+  },
+  "babylon_geo_r03c": {
+    "status": "CANDIDATE_INTERACTION_UI_NATIVE_NOT_RUN",
+    "parent_git_ref": "4967129a499aa2c275670b006f844363c6d3e047",
+    "path": "labs/babylon_geo_r03c",
+    "sha256": {
+      "app.js": "ea0136df9229a466915cebb6e129bbb8dc2ad2a59787a1f43c29f1b517e3750c",
+      "index.html": "a654b1a01abe9913bdfddd1cd1ba64703dfb0eb5647a1fed9c5dc128f0d644fa",
+      "style.css": "d86d7a025ac683d41d81e74af06695ae10f829fe93b8118a238dd4b3446c3979",
+      "serve.py": "2c88175c46167b9e3ff0d7090458209966a26f1697153588d53794b69f2dece5",
+      "test_feedback.py": "435d9c41772337771ae85de0dd23455e783e79b48491dfefd3417cf2148481cc",
+      "test_ui.cjs": "afdb596bee01df996c5f1510f840173e67ef9b2d05927ae0ca2a931e76371425"
+    },
+    "local_tests": {
+      "node_mocked_dom_babylon": "5/5 PASS",
+      "python_http": "4/4 PASS",
+      "syntax": "PASS"
+    },
+    "native_ui": "NOT_RUN",
+    "webgpu_cause": "INCONCLUSIVE; separate diagnostic required, no repeat for UI",
+    "port_range": [
+      8776,
+      8783
+    ],
+    "delivery": "Git",
+    "assets": "unchanged"
   }
 }
