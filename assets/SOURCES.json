@@ -666,17 +666,54 @@
       "python_http": "4/4 PASS",
       "syntax": "PASS"
     },
-    "native_ui": "NOT_RUN",
+    "native_ui": "INCONCLUSIVE; WebGL2 load and manual evidence PASS, all UX states not independently observed",
     "webgpu_cause": "INCONCLUSIVE; separate diagnostic required, no repeat for UI",
     "port_range": [
       8776,
       8783
     ],
     "delivery": "Git",
-    "assets": "unchanged"
+    "assets": "unchanged",
+    "native_webgl2": "PASS_VISIBLE_LOAD",
+    "native_webgpu": "INCONCLUSIVE_TRANSPARENT_CANVAS",
+    "native_evidence": {
+      "webgl2": [
+        {
+          "drive_id": "1_1JWn_etZ-3U58Q__OlK7WIcoczvM7Eb",
+          "sha256": "8304b5fc82bdb3c0127d572c509259548d5b616674e98a6e7c3069cc4a57352d",
+          "image_id": "12HE6e8pHIQhxQ9Sqi2eE1sPvZy_bb_B6"
+        },
+        {
+          "drive_id": "1FiAG_MbuVDeKBG166Fm8eJY28KzXuSpS",
+          "sha256": "8f340e2b7f3ca7a891d9c9e03501908452441cd773ef49ca72a094497736d524",
+          "image_id": "12m3lswfa_dO5GyBqbGT7Slnvg9yoJgIC",
+          "manual_view": true
+        }
+      ],
+      "webgl2_image_sha256": "cf19a3c96dee0664d82038bc6ffce3aeaecd66c30081a9c84d90a1c7a21d33c3",
+      "webgl2_different_pixels": 20054,
+      "webgpu": {
+        "drive_id": "1qaQbwy8HPQCcm3hYw3_yls_ctw2axIEE",
+        "sha256": "46afa87190a6fcedcd8eb90cf92ca2dcfbfdec13caae5b9990b16836f793b09c",
+        "image_id": "1rg3-cVpZurupiwh5jpY6Chpx2e8RwC22",
+        "image_sha256": "e293ed067c1cff36f7d7d1d980e1414d70e88ca970ab472568dec262a7788c64",
+        "all_rgba_zero": true
+      },
+      "asset_code_vendor": "3/3 manifest match",
+      "image_hashes": "3/3 PASS",
+      "resolution": [
+        384,
+        420
+      ],
+      "triangles": [
+        125000,
+        5740,
+        2828
+      ]
+    }
   },
   "browser_update_r01": {
-    "status": "CANDIDATE_NATIVE_NOT_RUN",
+    "status": "PASS_NATIVE_INSTALL_ONLY",
     "parent_git_ref": "6b67b4b3c8b1cc57c84de21f5925d028dde55d61",
     "manager": "tools/browser_update/manager.py",
     "manifest": "config/browser_release.json",
@@ -689,9 +726,42 @@
     "initial_release": "R03C",
     "port": 8790,
     "local_tests": "5/5 PASS; actual local Git and fixture HTTP subprocesses; Python and Node syntax PASS",
+    "native": "PASS_INSTALL_HEALTH",
+    "live_github_phone": "PASS_INSTALL",
+    "live_drive": "PASS_INSTALL_REPORT",
+    "scope": "Four allowlisted UI/server files, same existing assets. No arbitrary commands or manager self-update.",
+    "native_evidence": {
+      "drive_id": "1CfR8JsFDY8AeoGSWzcNCYemWzIInOYMR",
+      "sha256": "ba15deee08181409c57b8b6a2370a48562f65de9a7944a88c155c18bbac2c76d",
+      "installed_ref": "8e32e24ce71feb7392cff667e7de3555c9ced904",
+      "revision": "R03C",
+      "port": 38675,
+      "rollback": "NOT_RUN",
+      "scope": "install/health, not full UI acceptance"
+    }
+  },
+  "babylon_geo_r03d": {
+    "status": "CANDIDATE_NATIVE_NOT_RUN",
+    "parent_git_ref": "8e32e24ce71feb7392cff667e7de3555c9ced904",
+    "path": "labs/babylon_geo_r03d",
+    "sha256": {
+      "app.js": "60d8e52570f378f4d3eb8841f3df90a1bf704d5058dfa6ea3a21c0680ab0adac",
+      "index.html": "a7dca35cc16779aa79d0e69706cad39c28abcd75df187f5488cda8b9c7cfbccb",
+      "style.css": "d86d7a025ac683d41d81e74af06695ae10f829fe93b8118a238dd4b3446c3979",
+      "serve.py": "eb6e52846b79a95bffb738ecbcaacdc4f56afa5b3b6e15d463d6f4b3c4ebf49f",
+      "test_ui.cjs": "056bdd7762a32dc043e2e5e8168e5fa0e714ead73136d86670598139cf01b79e",
+      "test_feedback.py": "435d9c41772337771ae85de0dd23455e783e79b48491dfefd3417cf2148481cc"
+    },
+    "diagnosis": "manual scene.render omitted beginFrame/endFrame, likely cause, not confirmed natively",
+    "upstream": [
+      "https://github.com/BabylonJS/Babylon.js/blob/9.40.0/packages/dev/core/src/Engines/webgpuEngine.pure.ts",
+      "https://forum.babylonjs.com/t/babylon-webgpuengine-and-offscreencanvas-roadmap-for-support/47312/9",
+      "https://github.com/BabylonJS/Documentation/blob/master/content/setup/support/webGPU/webGPUBreakingChanges.md"
+    ],
+    "criteria": "primitive and complete world canvas opaque variation; readback independently recorded; exact hashes and mesh counts; screenshot same JS turn as submitted frame; manual save; WebGL2 regression",
+    "tests": "6/6 PASS actual JS suite executed in V8 with mocked DOM/Babylon/Node modules; JS parse PASS; Python server revision/port string changes only, Python re-run NOT_RUN",
     "native": "NOT_RUN",
-    "live_github_phone": "NOT_RUN",
-    "live_drive": "NOT_RUN",
-    "scope": "Four allowlisted UI/server files, same existing assets. No arbitrary commands or manager self-update."
+    "delivery": "browser_release pointer R03D",
+    "assets": "unchanged"
   }
 }

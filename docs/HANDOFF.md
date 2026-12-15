@@ -33,3 +33,6 @@ Interactiefeedback verduidelijkt door Simon: zichtbare respons per knop en werke
 
 ## Browser Update Manager R01
 Nieuwe vaste beheerlaag tools/browser_update/manager.py, releasepointer config/browser_release.json op R03C. Lokale Git/HTTP tests 5/5 PASS, native NOT_RUN. Eenmalige Git bootstrap via Termux; daarna beheerpagina http://127.0.0.1:8790/ en wereld in aparte tab. Check/install/rollback via browser; updatepointer bij iedere compatibele patch actualiseren. Alleen vier bestaande UI/serverbestanden; geen automatische nieuwe assets, eigen managerupdate of promotie. Bestaande R03C en geodata ongewijzigd. Eerst native managerinstallatiebewijs lezen, daarna gerichte WebGPU-diagnose en geografische opschaling volgens eerdere planning.
+
+## R03D overdracht
+Browser Update Manager native installatie PASS; R03C WebGL2 beeld PASS, WebGPU transparant canvas INCONCLUSIVE. Waarschijnlijk ontbrekende handmatige frameafhandeling, bevestigd als vereiste door Babylon 9.40.0 bron. R03D framed render, primitiefproef, synchrone PNG en gescheiden canvas/readback statistieken; 6/6 JS mockflows PASS, native NOT_RUN. Via bestaande manager 127.0.0.1:8790 controleren/installeren, wereld openen, beide backends éénmaal testen. Zie SOURCES/STATUS. Geen nieuw Termux-commando zolang manager draait. Geen wijzigingen in assetdata, Babylonversie of geografie.
