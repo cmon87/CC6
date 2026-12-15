@@ -1,3 +1,7 @@
 # CC6
-
-Schone start voor opvolger van CC5.1. R00 bevat uitsluitend projectbeleid en migratie-inventaris, geen geaccepteerde renderer of film. Zie AGENTS.md voor de enige normatieve werkregels en docs/STATUS.md voor de actuele status. De oude CC5.1-bron blijft ongewijzigd. Geografische basis: RADION, 4 × 4 km, originele RGB/CIR op 5 cm; de detailgrenzen zijn projectbrondata, geen reeds geïntegreerde runtime.
+Cinematografische winternacht boven Amsterdam Nieuw-West, één doorlopend third-personshot; reguliere film en stereoscopische VR180. Schone opvolger van CC5.1, geen bulkimport.
+- [Projectregels](AGENTS.md)
+- [Auditbesluiten](docs/DECISIONS.md)
+- [Status](docs/STATUS.md)
+- [Migratie](docs/MIGRATION.md)
+R00 bevat beleid en inventarisatiegereedschap, nog geen geaccepteerde runtime. Actieve grote bestanden: Documents/CC6; Drive als fallback; code in Git.

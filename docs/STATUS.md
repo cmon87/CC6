@@ -1,7 +1,8 @@
 # CC6 status R00
-
-- Fase: schone start en migratie-inventarisatie. Geen actieve runtime of geaccepteerde filmrender.
-- CC5.1 referentie: cmon87/CC5, branch CC5.1, commit 31adfd94c91cfa845e84c31d5ac4f09c08b3981f (GitHub gecontroleerd 2026-12-15). Tree: 816 entries, inclusief directories. Geen oude code geïmporteerd.
-- Bronarchief RGB/CIR: zie assets/SOURCES.json. Dekking detailgebied volgens gebruikersrapport volledig; bronarchief MD5 geverifieerd volgens rapport. Volledige pixeldecodering NOT_RUN. Geen runtime-integratie.
-- Eerstvolgende batch: exacte huidige film-/VR-runtime, camera/route, geaccepteerde assets, shader- en geografische afhankelijkheden bepalen. Verifieer scope en laatst geaccepteerd bewijs, maak importselectie met bronhashes. Alleen noodzakelijke modules importeren via afzonderlijke kandidaatbranch. Geen nieuwe download wanneer bron aanwezig is.
-- Besluit R00: private zelfstandige repo zonder oude historie; main = lege beleidsbasis tot eerste acceptatie; één actieve kandidaatbranch. Geen automatische promotie. Backend, film/VR-doel, afgeleide detailniveaus en migratielijst nog niet geaccepteerd.
+- Audit: 12/12 afgerond 2026-12-15. Productkeuzes docs/DECISIONS.md; regels AGENTS.md.
+- Fase: migratie-inventarisatie. Geen geaccepteerde renderer, film of native test. Geen CC5.1-bestanden gewijzigd/verplaatst/verwijderd.
+- CC5.1 referentie: cmon87/CC5 branch CC5.1 commit 31adfd94c91cfa845e84c31d5ac4f09c08b3981f eerder gecontroleerd 2026-12-15; herverifiëren vóór imports. Geen oude code geïmporteerd.
+- RGB/CIR: assets/SOURCES.json bevat historische 4 × 4 km detailbbox en archiefrapport, niet definitieve 7 × 7 km grens. Lokale aanwezigheid, 7 × 7 km coverage, ontbrekende CIR-tegel, pixeldecodering NOT_RUN. Drive MD5 volgens gebruikersrapport, geen nieuwe verificatie.
+- Volgende batch: voer read-only inventaris op telefoon uit, vergelijk met Drive en Git. Selecteer benodigde bronversies per categorie, bepaal dekking en SHA256; nog geen migratie.
+- Blockers: lokale telefoonopslag niet direct toegankelijk vanuit chat; rapport vereist. Native GPU en VR-speler NOT_RUN. D2-overdracht NOT_RUN.
+- Kandidaat candidate/migration-r00; main blijft bestaande beleidsbasis tot acceptatie. Geen automatische promotie.
