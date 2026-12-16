@@ -1496,6 +1496,82 @@
       "topology/CRS and boundary coverage; explicitly classify unresolved discrepancies",
       "no PASS on absent numberMatched alone; if authoritative comparison unavailable retain INCONCLUSIVE"
     ],
-    "implementation": "NOT_RUN"
+    "implementation": "internal audit and interobject overlap diagnostic PASS; external completeness INCONCLUSIVE",
+    "audit_base_ref": "57867b35b121250ce9319833e6ae8213773f18d4",
+    "bbox_rd": [
+      113000,
+      481000,
+      120000,
+      488000
+    ],
+    "analysis_environment": {
+      "python": "3.13.5",
+      "shapely": "2.1.2",
+      "geos": "3.13.1",
+      "numpy": "2.3.5"
+    },
+    "evidence": {
+      "drive_id": "1DSN6HJWVeyIKdFqzPs9D9H9OzasNaho0",
+      "path": "drive:CC6/evidence/CC6_BGT_AUDIT_R07_57867b3.zip",
+      "sha256": "28957ddb2c318b64e636d4ca2e98c39cc159fe59cd5ddaa68b31fc54b9624d06",
+      "bytes": 1327086,
+      "audit_sha256": "ff0f65b583c3b9157414d23fb356de8013e919391bd4a9d7473b14bf82f04ca8",
+      "topology_sha256": "fab2d8dfb1ed8fc74ac6f4931fc282b7540a37c2e84db29ae5c618da4860799f",
+      "drive_metadata": "SHA256 and size match",
+      "zip_crc": "PASS"
+    },
+    "scripts": {
+      "tools/bgt_audit_r07.py": {
+        "sha256": "49038c8ce3c7f9fac7bda13727c150f6927102b3bcd9b27a67abe5f94e2641e9",
+        "git_blob": "333abb13c878a9cfd4e2374d8b762f062ac21a15"
+      },
+      "tools/bgt_topology_r07.py": {
+        "sha256": "7014ecaedae1c1f2f25f91c846b9af9d2f4e1a21b7ed9f4fe1c1093b68ee919c",
+        "git_blob": "f5b57ddb38056b458bdc3cbf2789403b9f0b2b91"
+      },
+      "tools/bgt_reference_r07.py": {
+        "sha256": "4583fdb648e6bed02daaef3e1cd7d6acf746ce4ba99cf905fa2e6f1212a51b81",
+        "git_blob": "f29182ba457380a79e4f3a85b6588e906a0d4f87"
+      }
+    },
+    "counts": {
+      "verified_payloads": 98,
+      "payload_bytes": 77144105,
+      "separate_receipt_sample_equal": 4,
+      "unique_versions": 84114,
+      "unique_active_pand": 63022,
+      "unique_active_waterdeel": 2289,
+      "duplicate_version_occurrences": 2707,
+      "duplicate_active_occurrences": 1479,
+      "invalid_geometries": 0,
+      "version_conflicts": 0,
+      "multiple_current_versions": 0,
+      "missing_known_boundary_intersections": 0
+    },
+    "topology": {
+      "status": "PASS",
+      "threshold_m2": 0.01,
+      "intersecting_pairs_tested": 54826,
+      "unknown_relative_level": 0,
+      "same_level_overlaps_gt_threshold": 0,
+      "different_level_overlaps_gt_threshold": 307,
+      "scope": "diagnostic only; keep levels; no full surface coverage claim"
+    },
+    "external_reference": {
+      "status": "INCONCLUSIVE",
+      "container_dns": "ENV_BLOCKED",
+      "service": "https://api.pdok.nl/kadaster/bgt/download/v1_0",
+      "format": "gmllight",
+      "featuretypes": [
+        "pand",
+        "waterdeel"
+      ],
+      "snapshot_compatibility": "NOT_RUN",
+      "helper_fixtures": "7/7 PASS",
+      "live_http_drive_native": "NOT_RUN",
+      "download_cap_bytes": 536870912,
+      "reserve_bytes": 30000000000,
+      "production_r07": "NOT_RUN"
+    }
   }
 }
