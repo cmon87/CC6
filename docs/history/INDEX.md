@@ -22,3 +22,5 @@ Basis 8320ec1900e297a92575cbd8e8094954cdd63e80. Geconstateerd: oude parallelle G
 Voor R08 staan de vervangen [status, het plan en de overdracht](https://github.com/cmon87/CC6/tree/2ba1e1f08ad0b2465309097eb31a73b0782ff0da/docs) onder docs/STATUS.md, docs/EXECUTION_PLAN.md en docs/HANDOFF.md op oudercommit `2ba1e1f08ad0b2465309097eb31a73b0782ff0da`.
 
 Voor R08A staan de vervangen docs/STATUS.md, docs/EXECUTION_PLAN.md en docs/HANDOFF.md in [Git op de exacte oudercommit](https://github.com/cmon87/CC6/tree/2cc0fd42886c9411dee3a75b69a9349df96fa461/docs). Het eerdere bronregister staat in assets/SOURCES.json op dezelfde commit.
+
+Vóór beoordeling van het native R08A bewijs staan docs/STATUS.md, docs/EXECUTION_PLAN.md en docs/HANDOFF.md onder [docs op e5aae1af9532a86eadcb2a3b6ad4fec25d578f47](https://github.com/cmon87/CC6/tree/e5aae1af9532a86eadcb2a3b6ad4fec25d578f47/docs). Het bronregister staat op dezelfde commit onder assets/SOURCES.json.

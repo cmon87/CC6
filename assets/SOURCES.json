@@ -3324,7 +3324,45 @@
       "branch": "CC5.1"
     },
     "rights": "PDOK BGT CC0. Amsterdam OVL and CC5.1 asset provenance/redistribution INCONCLUSIVE. Private candidate only, no redistribution.",
-    "native": "NOT_RUN",
+    "native": {
+      "git": "e5aae1af9532a86eadcb2a3b6ad4fec25d578f47",
+      "drive_id": "1D7TIIlqJpHWb2qAduRD6FdrcWlt0hb-r",
+      "name": "CC6_R08A_NATIVE_20261216T192644Z_42730ecf.zip",
+      "bytes": 5478691,
+      "sha256": "92f482bbf9d7c2a8a5777d0e1c10126578301e6307ba9c8137be0cae54ff34bf",
+      "crc": "PASS",
+      "code_vendor_world_overlay": "PASS",
+      "chrome": 159,
+      "babylon": "9.40.0",
+      "backends": [
+        "webgpu",
+        "webgl2"
+      ],
+      "load_ms": [
+        1194.8,
+        1064.9
+      ],
+      "frame_interval_median_ms": [
+        16.6,
+        16.5
+      ],
+      "intervals_per_backend": 70,
+      "after_battery": {
+        "temperature_c": 30.5,
+        "percentage": 9
+      },
+      "functional": "PASS load, primitive, readback, 14 JPEG, no reported runtime errors",
+      "frame_sizes": "13 x 2250x570; webgl2_spots 1152x1200",
+      "spots_comparison": "INCONCLUSIVE",
+      "vegetation": "PROJECT_FAIL dark rectangular cards on both backends. 177 near and 29085 atlas instances in groen. Investigate StandardMaterial alpha path.",
+      "visual_acceptance": "HOLD",
+      "audit": "docs/MOBILE_UX_R01.md",
+      "prototype": {
+        "file": "CC6_Mobiel_Ontwerp_R01.html",
+        "sha256": "7445e4ee4d0c84d0c7255a30e45894432f9a931a2c8b53fc9c10627fcd9c78ff",
+        "scope": "Private standalone review document with R08A WebGPU stills. No runtime, distribution or release change."
+      }
+    },
     "release": "R07E",
     "rollback": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
     "manager_evidence": {
