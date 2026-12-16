@@ -2843,5 +2843,150 @@
       "sha256": "061fb941cffa7e2d9da6cf4ae576de7f85e84ba4ad837604c5677bcedd7cf220",
       "cleanup": "eligible only after verified commit; proof contains both scripts"
     }
+  },
+  "r07l_geographic_world": {
+    "parent_git": "e6ee05c4f671885eda7167e78d794ac356a49faa",
+    "status": "INCONCLUSIVE",
+    "scope": "Central vegetation candidates plus deduplicated full geographic world dependency index; no runtime promotion",
+    "scripts": {
+      "tools/vegetation_r07l.py": {
+        "sha256": "f54d12d8124124e90229ba313b8036998311a94cd3f4825c1831d95239b53d7a",
+        "git_blob": "09bc42bf10784e94e9bc753db29d4dd4a0c6287e"
+      },
+      "tools/validate_world_r07l.py": {
+        "sha256": "78cecc027c512ff2273b98e487fdac2a5d2444915752a1b10e5c07c8d5197694",
+        "git_blob": "208de304925cd7e43025d3722d7ad0efc50028ca"
+      }
+    },
+    "evidence": {
+      "drive_id": "1R2vJSAos2HQ62gvyDEHrwVZ4kpGvR-eX",
+      "path": "drive:CC6/evidence/CC6_R07L_GEOGRAPHIC_WORLD_e6ee05c.zip",
+      "bytes": 2153455,
+      "sha256": "9c7bacdff9050e2ceb8e737faae6223407b3547936812dc9b29ca8935edb903c",
+      "report_sha256": "b54c7edd702934428408010ddf3a32a69440f4aa74090f270ebfec234b05fe6a",
+      "validation_sha256": "37e3cb57e68f57e088485a8b911aa0444198e3d5c0d22fd40821cb53ccc7b7d9",
+      "world_index_sha256": "cd93362700f12779732376ec6d5cb0739147f388233f2a00624be9d8611f3993",
+      "world_index_entry": "validated/geographic_world_index.json",
+      "crc": "PASS",
+      "asset_and_self_references": "PASS",
+      "drive_metadata": "PASS"
+    },
+    "sources": {
+      "R04_report_sha256": "60b3f9896ae1373a247381fb7ebbb46306aed04f32f4b00d64ce5d9b0eb29723",
+      "R06_report_sha256": "4fdc9bade1d02b5aa33fce828301e9957d2316fa4c57802f9c3764f799eab2c4",
+      "R07K_report_sha256": "05dc7907a9b0ae6c77e5d0c4a81d9a342dc6f522c6f0b071c489e3d594f30b68",
+      "CIR_source": "PDOK Beeldmateriaal 2026 5 cm, open data; https://www.pdok.nl/-/hoge-resolutie-luchtfoto-2026-nu-beschikbaar-bij-pdok",
+      "CIR": [
+        {
+          "tile": "116000_483000",
+          "drive_id": "1e6YEzgL2p58_TYcxYXpTGGIRUSJHN87m",
+          "sha256": "f1349ac525d035817fb127c32d3c07f8ae06308e450c2a6950764adfc0046925"
+        },
+        {
+          "tile": "116000_484000",
+          "drive_id": "16yotcTp_tT9Y3a-2iuGxz5-89kqkzS6A",
+          "sha256": "026d269d32ba1f95eb66f4dfda8201dddbc947f7a7a97141b911628c1a0659ce"
+        },
+        {
+          "tile": "117000_483000",
+          "drive_id": "1PRJsdZqnocvkntAtd_HrswAZVdnW9SiE",
+          "sha256": "0361fedd21c8f4f6c63df5bcc4e759581aca096760443c6195d2e1e1a27919a4"
+        },
+        {
+          "tile": "117000_484000",
+          "drive_id": "1nBV1uNB7OgXcbMTIUUi9CrP7X7Gl41sM",
+          "sha256": "13bea36a0215cc4a840983cb97ef2f0a7f83d123a63a9effc083dc16b9f0a586"
+        }
+      ],
+      "DSM_drive_ids": {
+        "116000_483000": "1pY5tjzdhwaSiGQGtzaSQXZ7MInl_ciza",
+        "116000_484000": "1LAXcURpHCetjgG7OexDstKCMFpAfsbHA",
+        "117000_483000": "1NFrRA2phV7lysztgwPLbenGkCdqqPWCg",
+        "117000_484000": "1nf9WaWVqaU-3VUXshimCGU2zJgxffXod"
+      },
+      "identity": "PASS 4 CIR, 4 DTM, 4 DSM, R07K masks and vectors. All underlying hashes in candidate report. Existing Drive sources only.",
+      "license": "CIR open data per PDOK; attribution and legacy layer rights remain individually tracked",
+      "AHN_water_reference": "https://www.ahn.nl/dataroom; AHN5 DSM excludes water points",
+      "AGV_reference": "https://www.agv.nl/onze-taken/het-juiste-waterpeil/hoe-bepalen-we-het-waterpeil/; object-level peil assignment NOT_RUN"
+    },
+    "central": {
+      "bbox_rd": [
+        116200,
+        483800,
+        117400,
+        485000
+      ],
+      "pixel_m": 0.5,
+      "cells": 5760000,
+      "cir_grid_cells": 5760000,
+      "finite_dtm": 3910564,
+      "finite_dsm": 5444594,
+      "height_supported": 3641875
+    },
+    "vegetation": {
+      "canopy_area_m2": 102412,
+      "components_not_trees": 1731,
+      "low_vegetation_area_m2": 147949,
+      "uncertain_signal_cells": 109093,
+      "median_relative_height_m": 9.402019023895264,
+      "measured_ground_fraction": 0.9523127172596961,
+      "method": "CIR display red-green contrast, not calibrated NDVI; DSM minus measured or nearest measured DTM <=3 m; current water/building/structure exclusion 1.5 m, legacy road exclusion; 2.5–40 m high and >=12 pixels connected",
+      "road_holdout_fraction_above_threshold": 0.02302079251252156,
+      "green_holdout_fraction_above_threshold": 0.6954162760038646,
+      "holdout_scope": "Proxy spatial controls, no labelled tree accuracy or individual-tree identities. Early spring and acquisition date differences may omit vegetation.",
+      "status": "INCONCLUSIVE physical identity; independent raster and component readback PASS"
+    },
+    "water": {
+      "objects": 98,
+      "bank_samples_available": 98,
+      "assigned_levels": 0,
+      "status": "INCONCLUSIVE; bank heights not levels; DSM excludes water points"
+    },
+    "ground_gap": {
+      "bbox_rd": [
+        117180,
+        484040,
+        117200,
+        484100
+      ],
+      "cells": 4800,
+      "measured_dtm": 0,
+      "finite_dsm": 4800,
+      "building_mask_cells": 1898,
+      "within_10m_measured_ground": 1431,
+      "max_nearest_m": 26.5,
+      "status": "INCONCLUSIVE; no substitution of DSM for DTM"
+    },
+    "world_index": {
+      "dependencies": 5,
+      "core_references": 104,
+      "coarse_mesh": 1,
+      "materials_textures": 5,
+      "asset_roles": [
+        "terrain",
+        "materials",
+        "vegetation",
+        "buildings",
+        "lights",
+        "water"
+      ],
+      "reference_validation": "PASS; all archive and 104 core hashes checked; SELF refs checked in new archive",
+      "local_restore_only": true,
+      "water_renderable": false,
+      "status": "CANDIDATE_PARTIAL",
+      "runtime": "NOT_RUN"
+    },
+    "environment": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "rasterio": "1.5.0"
+    },
+    "browser_release": "R07E unchanged",
+    "native": "NOT_RUN",
+    "temporary_transport": {
+      "drive_id": "1JcLxtAdng1e3_8TmEp76zYgL34U2YyLi",
+      "sha256": "e77f4b097c51e29548bc786636d20023f39069e5ac8c0f56106e71490af3346d",
+      "cleanup": "eligible after verified exact Git blobs and proof archive"
+    }
   }
 }
