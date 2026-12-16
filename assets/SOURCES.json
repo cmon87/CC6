@@ -2487,5 +2487,130 @@
     "water_levels": "INCONCLUSIVE",
     "native": "NOT_RUN",
     "browser_release": "R07E unchanged"
+  },
+  "r07i_central_assembly": {
+    "parent_git": "cc1a78d0f46e8bf3cf44c3d5b2860bcbed571df1",
+    "status": "INCONCLUSIVE",
+    "scope": "Partial central geographic assembly and placement candidates only; no full region, no building model or facade work",
+    "script": {
+      "path": "tools/central_assembly_r07i.py",
+      "sha256": "218051ba8c5409ec7c643936e56324297fbd684204a7fe82d405c013d126b21d",
+      "git_blob": "18573a86ab29beb8796f161e2d470a932d1275e1"
+    },
+    "evidence": {
+      "drive_id": "1i7pUQXzbVZY-RFjTtdl0ypy4aOc69KD0",
+      "path": "drive:CC6/evidence/CC6_R07I_CENTRAL_ASSEMBLY_VERIFIED_cc1a78d.zip",
+      "bytes": 887162,
+      "sha256": "bc1d2a8b0b61f4d36a348ad96524b4e1fbf6e817d42f9bef28f1174587c280df",
+      "report_sha256": "bcdca5e7447cda2fd6a08eaebc62ee16b95ebe7688adc8a06d7d4ada5938ce9c",
+      "crc": "PASS",
+      "archive_refs": "104/104 PASS, 2/2 rollback",
+      "drive_metadata": "PASS",
+      "supersedes": {
+        "drive_id": "1Rnjuc4qwyKz4mmTb7ymGbyz5QQAKT_7v",
+        "reason": "first package had wrong archive_id on two new patch references; retained as historical proof, do not consume"
+      }
+    },
+    "terrain": {
+      "groups_pass": 26,
+      "groups_deferred": 10,
+      "cores": 104,
+      "old_reconciled_cores_reused": 16,
+      "exact_internal_seams": 104,
+      "exact_group_seams": 30,
+      "total_adjacent_group_seams": 31,
+      "new_changed_vertices": 17,
+      "changed_cores": 2,
+      "max_new_y_change_m": 5.960464477539063e-8,
+      "unresolved_seam": {
+        "a": "117000_484400",
+        "b": "117200_484400",
+        "max_delta_m": 0.00010854005813598633
+      },
+      "horizontal_geometry_indices_texture": "unchanged; binary readback PASS",
+      "coarse_fine_transition": "NOT_RUN",
+      "production": "INCONCLUSIVE"
+    },
+    "building_placement": {
+      "total": 1333,
+      "terrain_candidate": 1092,
+      "deferred_group": 240,
+      "deferred_relative_level": 1,
+      "previous_geometry_and_properties": "PASS unchanged",
+      "anchor_y_m": "still null",
+      "bag_join": "NOT_RUN",
+      "model_id": "NOT_RUN"
+    },
+    "light_placement": {
+      "source_records": 1220,
+      "amsterdam_records": 94,
+      "bgt_candidates": 1126,
+      "terrain_candidate": 872,
+      "amsterdam_terrain_candidate": 65,
+      "bgt_terrain_candidate": 807,
+      "physical_identity": "INCONCLUSIVE; separate source identities; do not instantiate duplicates as physical lights",
+      "sources": [
+        {
+          "drive_id": "1pF3bF4-sWYLWjX0h2bAKXMORkdJjCBgM",
+          "sha256": "12f6481713f2d0acc8c723a156d6d859bd24593db1d6bbef5955fc3fd5c068ff",
+          "count": 5291
+        },
+        {
+          "drive_id": "1dMbGwpTNq0wquf-XXJ63usX3YoZY8lbW",
+          "sha256": "62f7fabda9881823e2faeff1df1c9a9c56b92e28b635a385402be18b4b917f64",
+          "count": 35366
+        }
+      ],
+      "source_coverage": "INCONCLUSIVE",
+      "license": "INCONCLUSIVE"
+    },
+    "legacy_3dbag": {
+      "source": "https://3dbag.fsn1.your-objectstorage.com/v20250903/tile_index.fgb",
+      "credit": "3DBAG by TU Delft 3D geoinformation research group and 3DGI, CC BY 4.0, https://3dbag.nl/",
+      "manifest_drive_id": "11W5mFDdhMhu3AEZIlAGDbQ9feFuQOreK",
+      "manifest_sha256": "87ecd98518d81e089fc5fb9af7c6352859925e7a423fcd02506df745e78ffda4",
+      "accepted_count_reported": 1200999,
+      "manifest_tiles": 8901,
+      "central_cache_verified": 17,
+      "central_lod12_triangles": 33141,
+      "central_skipped_bag_ids": 6,
+      "largest_gap_bag_id": "0363100012112975",
+      "largest_gap_reason": "Vlak met gaten; niet stilzwijgend gevuld",
+      "raw_attributes": "NOT_RUN; recovered binary triangle cache is not raw object metadata",
+      "vertical_datum": "INCONCLUSIVE",
+      "region_coverage": "INCONCLUSIVE",
+      "cache_file_ids": {
+        "0_0": "1lnc3F8e9xHpd5Kdh9yEJdwgyxtsKSoqv",
+        "0_1": "13uzG__YPiO0mudiHxG2SQiVB4w0EFo0w",
+        "0_2": "15lhvWcpkEMr0fSIrEwvhvV2jAuMJVzTm",
+        "0_3": "1oOWLDMELfjBOuEdDpnboyNIRSbdQecbl",
+        "0_4": "1AhnP0xIkyFGyHJBcZd612QcBBxCFYSoY",
+        "0_5": "1aqNCfdjbp5_WYKU-HSVguz9FRdf9pGMa",
+        "1_5": "181nrTXGravR7PRAvCJvjUAIhLlA01bDZ",
+        "1_6": "1trOQbwt-8DhvvgUh7eQ7k6B3SiQwfb0n",
+        "1_7": "1kx-5gAiVHLqXIsLQmw0z0Myj_7yRBcq0",
+        "2_2": "13emLejcSmpMLMABIbBf4L1BUEDEgcuj0",
+        "2_5": "12zZpsSoxcyaQTJWrRLtKnlp8gkMPt_Dp",
+        "3_1": "1wkNw2BHG34nkG7xYCSsVSJf3conAN0J4",
+        "3_3": "1cRHPkImGlQgqZsHPx3fwE8DEEGDHnkp3",
+        "5_4": "1xDLiT6BYL4x6DduXIkRpx5JwLPMI9iMZ",
+        "6_0": "1jquZavViqEtIsAcEcoYrokZmpk2xViwJ",
+        "6_1": "1X9K0ui5loBfg0G11piNOsovWBp3jIKLy",
+        "9_0": "1iQnoWv-nLvaGKmIItMagYT9j3Hu3CkQP"
+      }
+    },
+    "older_bag": {
+      "receipt_drive_id": "1OUgmtjz-s3tSZkBGprM5jvLHmRxuGA21",
+      "receipt_claims": 88573,
+      "jsonl_drive_id": "1zIwYk2bPPtr6S5ns4Y2SAWGKA68JGdnp",
+      "jsonl_sha256": "f55669c058e42e898b42b2aca1e095848bf3d2978696d1237015bb8a1eaecf65",
+      "actual_rows": 503,
+      "central_matches": 0,
+      "coverage": "INCONCLUSIVE; local phone files not accessible"
+    },
+    "native": "NOT_RUN",
+    "browser_release": "R07E unchanged",
+    "water_levels": "INCONCLUSIVE",
+    "source_acquisition": "No new public downloads; existing Drive data reused"
   }
 }
