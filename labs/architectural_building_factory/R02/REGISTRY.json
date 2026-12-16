@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "date": "2026-12-16",
+  "scope": "Independent ABF R02 evidence reconciliation; no runtime or product change",
+  "parent": "731addf8f897e3edb2aa7e94d2dc8f181f09d5c5",
+  "central": "44e10449cf0a04bd66936b632ca5ffac2798b1a7",
+  "facade": "289aaa7260d6f9885fc278bc2680cfc9311c424e",
+  "r01_archive": {
+    "sha256": "24ff1fbb02ecd4db49ca854b4d35d9e45909381fe09a640316d84889cf62437c",
+    "crc": "PASS"
+  },
+  "portiek": {
+    "archive_drive_id": "1urt7nsFt_pnhiUUUPOZNSMng3pT-IyF0",
+    "archive_sha256": "0bb32f0a93749f0fbeec29c00291a2b2d5bf7314e7cadd8d18b2c06687969015",
+    "report_sha256": "49925d0a8efb093c669f8ab8a46e91b2b9c46948e35d2b160c901ed4ae6e7566",
+    "model_sha256": "c78b2126308385f0d2101eed57cca6fc401ae7a79d86fe8013995fd861253bb2",
+    "viewer_sha256": "8655a45b49f10b7455b496753ea2e91a7dcfc72629db5fe0f2bb9cdfa46124a4",
+    "pngs_verified": 11,
+    "technical_checks": "8/8 PASS",
+    "negative_fixtures": "4/4 PASS",
+    "webgpu_probe": "PASS",
+    "webgpu_import": "PASS",
+    "webgpu_captures": "PASS",
+    "single_unit_state_and_visible_response": "PASS",
+    "full_light_isolation": "INCONCLUSIVE",
+    "webgl2": "NOT_RUN",
+    "visual": "INCONCLUSIVE",
+    "rights": "INCONCLUSIVE",
+    "reported_status": "INCONCLUSIVE",
+    "model_units": "unverified",
+    "notes": "Actual model roof pitched, not ABF_02_01 flat roof. Comparator only. Interiors sparse; light spill and credible night variation unresolved."
+  },
+  "audit": {
+    "drive_id": "1V_gcnFarpp1BL26k6wOqihyVtIrdTb2u",
+    "script_sha256": "001d2026e932dc2ef51fbdc82a37972820643bf399fb0ace479b62d3cf30a9ba",
+    "output_sha256": "8890535cd2c74eae44f8b618794c9ce906be70e0360232bf90aa0e2a00bed"
+  },
+  "environment": {
+    "cuda": false,
+    "torch": "2.10.0+cpu",
+    "dns_pdok_3dbag_huggingface": "ENV_BLOCKED",
+    "chat_render": "NOT_RUN"
+  },
+  "method": {
+    "trellis2": "no-cost demo candidate, actual generation and export NOT_RUN",
+    "hunyuan21": "HOLD; community license does not apply in EU; GPU unavailable",
+    "meshy": "free plan export and multiview restrictions; existing exports separate rights verification",
+    "hybrid": "provisional; not accepted"
+  },
+  "next": "Complete only missing R03B WebGL2 proof; compare both actual images; then free single image GLB test using existing ABF_07_01 master and compare against R01 manual geometry. Do not generate batches or claim flat roof variant fulfilled. Keep geographic enrichment separate."
+}

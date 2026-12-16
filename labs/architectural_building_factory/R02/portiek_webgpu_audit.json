@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "scope": "existing native report and images; no new rendering; no complete visual or cross-facade light isolation acceptance",
+  "archive_sha256": "0bb32f0a93749f0fbeec29c00291a2b2d5bf7314e7cadd8d18b2c06687969015",
+  "report_sha256": "49925d0a8efb093c669f8ab8a46e91b2b9c46948e35d2b160c901ed4ae6e7566",
+  "backend": "WebGPU",
+  "reported_status": "INCONCLUSIVE",
+  "checks": {
+    "identity": true,
+    "backend_probe": true,
+    "import": true,
+    "complete": true,
+    "controls_reported": true,
+    "pngs": true,
+    "paired_states": true,
+    "visible_response": true
+  },
+  "png_hashes": {
+    "front_day.png": "5847adf404dc096b27fd7058c1c1066c4a531a35f62a9ef5939d772ff007af54",
+    "rear_day.png": "9eb7f629b32524de3bcd0512243f01938ff31d94f012a85fdfcd5cbf04edfc2e",
+    "side_day.png": "792bc5b1b4a47af533c520fe7fee3cbb508701261e5045259d262a94fecbdc70",
+    "oblique_night.png": "a0406ae81217f814585879442b86e71acada91eb27165175ca26a127fb852f82",
+    "rear_night.png": "c47736d7523a1e21bc407fe2341d92922919312a5b956fb8f06140923cf0c23a",
+    "clear_night.png": "33051d5cbe00e681b0f74f8c1da63a36fd43ade95553266cbd42ac8186d7f0bb",
+    "curtain_night.png": "2f2dbe8e818fa4d30ddbe8ccf0899dc8286389d3080285b4acd7bb845deb990b",
+    "blind_night.png": "731ec3ab9643259dfa9e74beb6cdaca2c7976602b11c328c8266205c1b7cbb7b",
+    "balcony_night.png": "efe249b0f3861bfb6350d27d1bf4f1f039f52a4951faf368e714f47864c2a026",
+    "unit_on.png": "4fa8b1e043d1ba92985b92e5fbd7aad1ae62f023f07465c7351c1e84b50a67b8",
+    "unit_off.png": "fe40d8ab032f28c996c4e34e2a9189ab9ecc7f517b4fde9a3ffc256c799401fd"
+  },
+  "identity": {
+    "version": "9.40.0",
+    "coreSHA256": "d252dd1d16e568d1194273179c227341c602e5be3536eb84e118b160d72883a0",
+    "loader": {
+      "version": "9.40.0",
+      "integrity": "sha512-hfzd78WETKK0PDnvqTL0OJxCsWwPATDdQpq5WYIe4GfLLF2MjggJflXGLTtJrtu2bfBDJr2xXzNJlXfBCzB90g==",
+      "sha256": "54569c5373c3834e8d94c62a25d0390d2d513266101b7b41c07b60944ccba88c",
+      "registry": "https://registry.npmjs.org",
+      "member": "package/babylonjs.loaders.min.js",
+      "license": "Apache-2.0"
+    },
+    "modelSHA256": "c78b2126308385f0d2101eed57cca6fc401ae7a79d86fe8013995fd861253bb2",
+    "registerSHA256": "20de93e3cbf3abf5f2fb87b27962f20de44110163681d6cd3b8e0b68cb39cb8c",
+    "viewerSHA256": "8655a45b49f10b7455b496753ea2e91a7dcfc72629db5fe0f2bb9cdfa46124a4"
+  },
+  "import": {
+    "meshCount": 416,
+    "glass": 299,
+    "rooms": 76,
+    "units": 10,
+    "triangles": 35486,
+    "reflection": "analytic LDR cube on glass only, not measured HDR or GI",
+    "textures": [
+      {
+        "name": "data:EnvironmentBRDFTexture0",
+        "ready": true,
+        "size": {
+          "width": 256,
+          "height": 256
+        }
+      },
+      {
+        "name": "material0 (Normal)",
+        "ready": true,
+        "size": {
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      {
+        "name": "material0 (Base Color)",
+        "ready": true,
+        "size": {
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      {
+        "name": "material0 (Metallic Roughness)",
+        "ready": true,
+        "size": {
+          "width": 2048,
+          "height": 2048
+        }
+      },
+      {
+        "name": "",
+        "ready": true,
+        "size": {
+          "width": 32,
+          "height": 32
+        }
+      }
+    ],
+    "materials": 125,
+    "facadeAlpha": 1,
+    "glassAlpha": 2
+  },
+  "frameTimes": {
+    "count": 330,
+    "median": 16.600000023841858,
+    "p95": 22.5,
+    "scope": "preview during capture batch"
+  },
+  "load_ms": 324.60000002384186,
+  "controller_checks_reported": 2500,
+  "battery_temp_c": [
+    22.6,
+    22.6
+  ],
+  "paired_response": {
+    "unit": "unit_F2_L",
+    "mean_abs_rgb_8bit": 5.915300231481481,
+    "mean_signed_rgb_8bit": 5.915300231481481,
+    "fraction_pixels_max_abs_gt_5": 0.12516180555555556
+  },
+  "overall": "INCONCLUSIVE"
+}
