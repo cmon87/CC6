@@ -1481,7 +1481,7 @@
     }
   },
   "bgt_coverage_r07": {
-    "status": "INCONCLUSIVE",
+    "status": "PASS",
     "priority": "mandatory next gate before geographic production geometry",
     "base_ref": "4ece05e74f38aa1747fe7a5ed25e94a65757dce0",
     "source_path": "drive:CC6/backup/derived/geodata/R06_SOURCES",
@@ -1496,7 +1496,7 @@
       "topology/CRS and boundary coverage; explicitly classify unresolved discrepancies",
       "no PASS on absent numberMatched alone; if authoritative comparison unavailable retain INCONCLUSIVE"
     ],
-    "implementation": "internal audit and interobject overlap diagnostic PASS; external completeness INCONCLUSIVE",
+    "implementation": "internal audit, overlap diagnostic and independent authoritative BGT delivery comparison completed",
     "audit_base_ref": "57867b35b121250ce9319833e6ae8213773f18d4",
     "bbox_rd": [
       113000,
@@ -1558,7 +1558,7 @@
       "scope": "diagnostic only; keep levels; no full surface coverage claim"
     },
     "external_reference": {
-      "status": "INCONCLUSIVE",
+      "status": "PASS",
       "container_dns": "ENV_BLOCKED",
       "service": "https://api.pdok.nl/kadaster/bgt/download/v1_0",
       "format": "gmllight",
@@ -1566,9 +1566,9 @@
         "pand",
         "waterdeel"
       ],
-      "snapshot_compatibility": "NOT_RUN",
+      "snapshot_compatibility": "PASS exact current ID sets and normalized registration/publication/status/relative level",
       "helper_fixtures": "7/7 PASS",
-      "live_http_drive_native": "NOT_RUN",
+      "live_http_drive_native": "PASS on 542a70ba",
       "download_cap_bytes": 536870912,
       "reserve_bytes": 30000000000,
       "production_r07": "NOT_RUN",
@@ -1581,7 +1581,57 @@
         "script_sha256": "19d5a1a504c6c6aaf808df29bc022d15c7f89b44c5309403321cde52340fd852",
         "git_blob": "d395e8899815206c85c75f7cb4bd8f8318b22fee",
         "local_tests": "syntax, 7/7 existing helper fixtures, simulated shared ENOSYS, canonical lock key, independent roots, concurrent rejection and fail-closed PASS",
-        "native": "NOT_RUN"
+        "native": "PASS"
+      },
+      "native_evidence": {
+        "drive_id": "1zPOKe1tot3H2meB19_pncvtvqrOWhwlt",
+        "ref": "542a70ba5b0c7a8e18853769d46bd11ca7909e7a",
+        "script_sha256": "19d5a1a504c6c6aaf808df29bc022d15c7f89b44c5309403321cde52340fd852",
+        "reference_archive": {
+          "drive_id": "1my0CazfYl-9fZwGE3cQhXZEb01Q9dhO2",
+          "sha256": "554ea5177713f7dd4e9968b82b4fc9acc791722cd621223cacc585a39862df88",
+          "bytes": 30829427
+        }
+      },
+      "comparison": {
+        "status": "PASS",
+        "scope": "same BGT registry independent delivery route, current pand/waterdeel within same RD bbox; not independent survey",
+        "evidence": {
+          "drive_id": "1WGX8ZcixQS8deVQd3cSqrqvdm70-_xEx",
+          "sha256": "60f7186c8b8a4509211a8902c460f5f0788a3c2768f035adb39aa276ba582238",
+          "bytes": 2087824,
+          "summary_sha256": "725fed4c3e093c08694b120a6cb0563ad90aab7b04b2ac1852411fee43ee8c80",
+          "zip_crc": "PASS",
+          "drive_metadata": "SHA256 and size match"
+        },
+        "counts": {
+          "records_read": 165812,
+          "active_ids_pand": 63022,
+          "active_ids_waterdeel": 2289,
+          "matched_current": 65311,
+          "missing": 0,
+          "extra": 0,
+          "multiple_current": 0,
+          "metadata_differences": 0,
+          "linear_geometry_equal": 63204,
+          "curved_geometry_compared": 2107,
+          "geometry_errors": 0
+        },
+        "curves": {
+          "reference_sagitta_m": 0.001,
+          "max_bbox_delta_m": 0.0018248344422318041,
+          "max_relative_symmetric_difference_pand": 0.0017816755833868986,
+          "max_relative_symmetric_difference_water": 0.001056957530499447,
+          "scope": "quantified curve representation differences, not exact equality or full boundary-distance bound"
+        },
+        "scripts": {
+          "bgt_compare_r07.py": "47a725ffcb0708a0adb97591cc9b58c65dfc4d1c2f13a6d0cf01bb19ccd0d9fe",
+          "ids.py": "74a275ecf522353f9a8af5bd14464651dccc02391fb3df8fa6ce30b043792d70",
+          "metadata.py": "879bfdcf33501e940e94e7f4db40f3f85f520fadcd4aefe518992789d9861374",
+          "geomcheck.py": "5034d386a92d41b8067e93ccc10a7299a637ee86a1f401126640be8871919054"
+        },
+        "tests": "7/7 helper fixtures; full actual ID/metadata/geometry comparisons",
+        "production_R07": "NOT_RUN"
       }
     }
   }
