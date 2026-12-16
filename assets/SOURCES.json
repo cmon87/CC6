@@ -1955,5 +1955,106 @@
     "regional_worker": "NOT_RUN",
     "native": "NOT_RUN",
     "browser_release": "R06C unchanged"
+  },
+  "r07d_group_worker": {
+    "status": "INCONCLUSIVE",
+    "scope": "one actual four-tile group PASS technical CPU; adjacent groups refused; no regional production",
+    "base_ref": "beb459debd3a9324a04aee6be7a615dbaff635ed",
+    "bbox_rd": [
+      116900,
+      484900,
+      117100,
+      485100
+    ],
+    "tiles": [
+      "116000_484000",
+      "117000_484000",
+      "116000_485000",
+      "117000_485000"
+    ],
+    "scripts": {
+      "tools/group_worker_r07.py": {
+        "sha256": "94bd923eabebc1a87373c9de86638a19fcd47fd89c9312c1afeb71cc67c4e6d0",
+        "git_blob": "82ff8d1d99c2e523d4786bc054d12889149fcb64"
+      },
+      "tools/diagnose_groups.py": {
+        "sha256": "3bca3d162065bbdffa93fa953500d17c5393a49be3a7c7c5a8ff41267e61b532",
+        "git_blob": "c5eed796b4474c7addae520d6a19ee34027336de"
+      },
+      "tools/validate_group_r07.py": {
+        "sha256": "18bb9453fcf451182b27a576a1f1a21abb4df7b816e9d1767e1236bf63dc354d",
+        "git_blob": "715db88f3760e99dc922661b026e69f28da3702b"
+      }
+    },
+    "evidence": {
+      "drive_id": "1Yiz7bGTJ0Fus0srip2wbMgx4gYQk6LQN",
+      "path": "drive:CC6/evidence/CC6_R07D_GROUP_beb459d.zip",
+      "bytes": 584633,
+      "sha256": "b20197dba985afae71a50f13f3ecf9023ce9b21317f3df6092b01e2dfd544e3b",
+      "zip_crc": "PASS",
+      "drive_metadata": "SHA256 and size match",
+      "report_sha256": "9b8d5e2fd3dc0ea7a982ec412deeb984252ca5182dceae8ba0e91fcbcf3e728d",
+      "validation_sha256": "afb92c0fc4ffe3fae05007c770098f0d9c591852f6dfa28899d7cf351b03cfc9",
+      "diagnostic_sha256": "2511f39b0909c605e95dc1caad6d34da7e20dc4b48e85bbf25b99bf5a27bd30f"
+    },
+    "group": {
+      "technical": "PASS",
+      "faces": 17220,
+      "seams_xyz_uv_exact": 4,
+      "junction": "PASS",
+      "ownership_records": 76,
+      "common_finite_cells": 136125,
+      "halo_p95_m": 0,
+      "halo_max_m": 0,
+      "unresolved_land": 0,
+      "texture_pixel_m": 1,
+      "texture_readback": "PASS",
+      "uv_orientation_error_max": 6.347661837935448e-8,
+      "position_error_max_m": 0.000030188122764229774,
+      "rss_mib": 369.6640625,
+      "elapsed_s": 2.457527128000038,
+      "environment": "CPU analysis; not target device",
+      "resume": "PASS",
+      "tamper_rejected": "PASS"
+    },
+    "adjacent": {
+      "status": "INCONCLUSIVE",
+      "west": {
+        "unresolved": 600,
+        "isolated_no_dtm": 559,
+        "connected": 41,
+        "dsm_finite": 597
+      },
+      "east": {
+        "unresolved": 539,
+        "isolated_no_dtm": 230,
+        "connected": 309,
+        "dsm_finite": 479
+      },
+      "isolated_dsm_finite": 776,
+      "classification": "INCONCLUSIVE: candidate structures, no new ground assignment",
+      "cross_group_seams": "NOT_RUN"
+    },
+    "limits": {
+      "max_group_m": 200,
+      "max_context_m": 500,
+      "halo_m": [
+        60,
+        100,
+        150
+      ],
+      "max_rss_mib": 1024,
+      "rss_gate": "post-computation, not hard memory limit",
+      "regional_scheduler": "NOT_RUN",
+      "partial_resume": "NOT_RUN"
+    },
+    "source_research": [
+      "https://www.ahn.nl/4-classificatie",
+      "https://www.ahn.nl/producten"
+    ],
+    "native": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "production": "INCONCLUSIVE",
+    "browser_release": "R06C unchanged"
   }
 }
