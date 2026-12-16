@@ -1187,7 +1187,7 @@
     }
   },
   "regional_sources_r06": {
-    "status": "PROJECT_FAIL_USER_REPORTED_STATUS_CONTRACT",
+    "status": "PARTIAL_NATIVE_100_OF_147_BACKUP_PASS",
     "parent_git_ref": "267fe697cdede49334bd35d1979450d8af2080fe",
     "path": "labs/babylon_geo_r06",
     "source": "labs/regional_sources_r06/source.py",
@@ -1258,6 +1258,34 @@
       "root_cause": "INCONCLUSIVE; original server detail_init with actual R05 asset gives valid 0/147 locally",
       "source_acquisition": "NOT_RUN_OR_NOT_EVIDENCED",
       "drive_source_folder": "not found"
+    },
+    "partial_report": {
+      "report_id": "1CJ4fnMUgzNP9Aub74WdbH8WGF7l_1iKm",
+      "sha256": "d6be09476f64894f3a7b2909350d31c01ffea2a02da2339605305bb1573a2615",
+      "status": "INCONCLUSIVE",
+      "backup": "PASS",
+      "completed": 100,
+      "expected": 147,
+      "counts": {
+        "pand": 49,
+        "DSM": 49,
+        "waterdeel": 2
+      },
+      "bytes": 257286144,
+      "free_bytes": 58050899968,
+      "errors": [
+        {
+          "kind": "waterdeel",
+          "tile": "116000_483000",
+          "error": "BGT pagina te groot"
+        }
+      ],
+      "coverage": "DSM 49 PASS; BGT 51 INCONCLUSIVE",
+      "drive_folders_independently_counted": {
+        "pand": 49,
+        "DSM": 49,
+        "waterdeel": 2
+      }
     }
   },
   "regional_status_r06a": {
@@ -1296,7 +1324,7 @@
     }
   },
   "regional_status_r06b": {
-    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "status": "PASS_NATIVE_START_AND_PARTIAL_ACQUISITION",
     "parent_git_ref": "ba35fc52e92d21eb008bfbd8a36c1133b0370072",
     "path": "labs/babylon_geo_r06b",
     "sha256": {
@@ -1313,6 +1341,72 @@
       "python": "10/10 PASS; actual manager startup sequence with real R05 GLB/report, HTTP GET status and POST start accepted, duplicate/missing mesh rejected; asset preflight and acquisition mocked in startup regression",
       "js": "14/14 mocked flows PASS",
       "native": "NOT_RUN"
+    },
+    "native_evidence": {
+      "report_id": "1CJ4fnMUgzNP9Aub74WdbH8WGF7l_1iKm",
+      "sha256": "d6be09476f64894f3a7b2909350d31c01ffea2a02da2339605305bb1573a2615",
+      "status": "INCONCLUSIVE",
+      "backup": "PASS",
+      "completed": 100,
+      "expected": 147,
+      "counts": {
+        "pand": 49,
+        "DSM": 49,
+        "waterdeel": 2
+      },
+      "bytes": 257286144,
+      "free_bytes": 58050899968,
+      "errors": [
+        {
+          "kind": "waterdeel",
+          "tile": "116000_483000",
+          "error": "BGT pagina te groot"
+        }
+      ],
+      "coverage": "DSM 49 PASS; BGT 51 INCONCLUSIVE",
+      "drive_folders_independently_counted": {
+        "pand": 49,
+        "DSM": 49,
+        "waterdeel": 2
+      }
     }
+  },
+  "regional_status_r06c": {
+    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "parent_git_ref": "b6dfa8a51dd5e8030584cf93b2772f46b05ee6b1",
+    "path": "labs/babylon_geo_r06c",
+    "sha256": {
+      "serve.py": "a8f8d730deb4d79980a7efb4851d52f049fa05ff40012d9aeb52fd33b00fa77d",
+      "test_source.py": "e6ffff1f0e65561906a34c01656509f373c00aed986384e7640a20f2d706df2a",
+      "test_report.json": "38a8e40eaf91ee1127523551b9ea910f791833a0b9031d9930de337536d26ecb",
+      "app.js": "b725719bf04b13dc21ac037c142760523c57a4591ac9469c50849e42436a5c99",
+      "index.html": "838bed5ff156d79ec21fac8067e1cbc9c250a45f95c87db754febdbad22f3e80",
+      "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
+      "test_ui.cjs": "24fc0ced121fc846c2f08a1a7f09bba038bc343ee43311c8c95dfa01780bc121"
+    },
+    "water_attempts": [
+      {
+        "records": 25,
+        "bytes": 8388608
+      },
+      {
+        "records": 5,
+        "bytes": 8388608
+      },
+      {
+        "records": 1,
+        "bytes": 33554432
+      }
+    ],
+    "water_tile_cap_bytes": 67108864,
+    "max_water_pages": 2048,
+    "remaining_worst_case_bytes": 3154116608,
+    "storage_reserve_bytes": 30500000000,
+    "tests": {
+      "python": "14/14 PASS actual loopback HTTP and real R05 asset; native 100 receipt inventory replay, mocked sources/Drive, bounded retry and tile-local failure isolation",
+      "js": "14/14 mockflows PASS",
+      "native": "NOT_RUN"
+    },
+    "scope": "recover missing water; preserve cached layers and full geometry; no asset/renderer changes"
   }
 }
