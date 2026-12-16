@@ -1634,5 +1634,124 @@
         "production_R07": "NOT_RUN"
       }
     }
+  },
+  "r07_geographic_pilot": {
+    "status": "INCONCLUSIVE",
+    "scope": "CPU 500 m pilot geographic ground, provisional building envelopes, planar water geometry; production/native not accepted",
+    "base_ref": "18169baed6fc935f1a9dbd30074e25f1dd2ad603",
+    "bbox_rd": [
+      116487,
+      484087,
+      116987,
+      484587
+    ],
+    "rd_origin": [
+      116736.927,
+      484336.787
+    ],
+    "grid_m": 0.5,
+    "inputs": {
+      "dtm": {
+        "drive_id": "1gBgDndGhMQInLt9RDuuI60sbHYxr0ge2",
+        "sha256": "9f7598ec341188367c001448cdf2eb76c263ab66d3e6b9538b8348240b3233bc"
+      },
+      "dsm": {
+        "drive_id": "1LAXcURpHCetjgG7OexDstKCMFpAfsbHA",
+        "sha256": "891278db411cd1f5e9b1af144b6d82ebb8d9c2b5426eb5789b96e3d2b65780d3"
+      },
+      "pand": {
+        "sha256": "fcda6ab6335e9683caeebee339c718d8f11a554cfc0cd71059c8ebc1ddd5fa37"
+      },
+      "waterdeel": {
+        "sha256": "d5f63d8f079e30f8ae43809b1a148196a41a54011b1d20fa4413a5faba249467"
+      },
+      "r02": {
+        "drive_id": "17G-EytL4NUPBVEDnsuxTQud9i5pfBLoA",
+        "sha256": "b57d0c0bdc398544a7eb08b326b88e7388f308e2d7a131cccafe46d33cdd71d7"
+      }
+    },
+    "scripts": {
+      "tools/pilot_r07.py": {
+        "sha256": "7715fd243ee56e219238bf59ef498bde29372e0f60009560c0f7c75b4c9a0577",
+        "git_blob": "850529348d74ad4b1d3e1730b5e5751dec8e1bcb"
+      },
+      "tools/validate_pilot_r07.py": {
+        "sha256": "9ae5e9d956cf4a760553895ec869b39f2224bbbd3494beeaf3ff97e9306cc6ce",
+        "git_blob": "5301445895a07d97b6f98e438cddf1e00320fdf5"
+      }
+    },
+    "evidence": {
+      "drive_id": "1W5QPui58gu2fB2lESe3BQehmHAhF1cSh",
+      "path": "drive:CC6/evidence/CC6_R07_GEOGRAPHIC_PILOT_18169ba.zip",
+      "bytes": 1672820,
+      "sha256": "0a4aab43f88efe4e74238e178137d430c7e1c0a7f82adcbffae9a07003ee96df",
+      "report_sha256": "2004114a8ffca26511079fc2a07290b8dc8a21274317e225a313358a060d1624",
+      "validation_sha256": "d3d1c62e6e10c87be46a03e02b3316c5d55f04438e4d5377bd8f263ae1deb27d",
+      "zip_crc": "PASS",
+      "drive_metadata": "SHA256 and size match"
+    },
+    "source_comparison_r02": {
+      "joint_observed_cells": 680888,
+      "old_observed_now_missing": 25188,
+      "new_observed_not_old": 24537,
+      "abs_height_difference_m_p50_p95_p99_max": [
+        0.01471199095249176,
+        0.13573443889617928,
+        0.3201726973056794,
+        1.9660307168960571
+      ],
+      "masks_identical": true,
+      "cause": "INCONCLUSIVE"
+    },
+    "ground": {
+      "status": "PASS measured values, raster readback and pilot holdout only",
+      "measured": 705425,
+      "inferred_open": 52157,
+      "inferred_under_buildings": 182472,
+      "water_excluded": 59946,
+      "unresolved_land": 0,
+      "holdout_width_m": [
+        16,
+        32,
+        48
+      ],
+      "holdout_blocks": [
+        8,
+        8,
+        8
+      ],
+      "holdout_p95_m": [
+        0.26050466299057007,
+        0.38110682368278503,
+        0.29280704259872437
+      ],
+      "holdout_bias_m": [
+        -0.0023782337084412575,
+        -0.056535590440034866,
+        -0.017367029562592506
+      ],
+      "holdout_coverage": 1,
+      "scope": "not truth under buildings or regional boundaries"
+    },
+    "buildings": {
+      "total": 194,
+      "provisional_closed_volumes": 175,
+      "faces": 5776,
+      "deferred_boundary": 18,
+      "deferred_insufficient_samples": 1,
+      "glb_readback": "PASS",
+      "max_relative_volume_error": 0.000007018084726083093,
+      "actual_height_accuracy": "INCONCLUSIVE"
+    },
+    "water": {
+      "objects": 16,
+      "triangles": 6978,
+      "planar_geometry": "PASS",
+      "height": "INCONCLUSIVE",
+      "max_area_error_m2": 2.7284841053187847e-12
+    },
+    "native": "NOT_RUN",
+    "production": "INCONCLUSIVE",
+    "release": "R06C unchanged"
   }
 }
