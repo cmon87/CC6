@@ -1530,8 +1530,8 @@
         "git_blob": "f5b57ddb38056b458bdc3cbf2789403b9f0b2b91"
       },
       "tools/bgt_reference_r07.py": {
-        "sha256": "4583fdb648e6bed02daaef3e1cd7d6acf746ce4ba99cf905fa2e6f1212a51b81",
-        "git_blob": "f29182ba457380a79e4f3a85b6588e906a0d4f87"
+        "sha256": "19d5a1a504c6c6aaf808df29bc022d15c7f89b44c5309403321cde52340fd852",
+        "git_blob": "d395e8899815206c85c75f7cb4bd8f8318b22fee"
       }
     },
     "counts": {
@@ -1571,7 +1571,18 @@
       "live_http_drive_native": "NOT_RUN",
       "download_cap_bytes": 536870912,
       "reserve_bytes": 30000000000,
-      "production_r07": "NOT_RUN"
+      "production_r07": "NOT_RUN",
+      "lock_fix": {
+        "status": "candidate",
+        "base_ref": "bcc5d7ec1ddd64a0fd5ddae38bf0716b6a541a28",
+        "error_report_drive_id": "1IAToJbVBpamKZ6EHy65o-nMV16QV1RsT",
+        "observed_errno": 38,
+        "cause": "probable flock on Android shared storage; no native traceback in original",
+        "script_sha256": "19d5a1a504c6c6aaf808df29bc022d15c7f89b44c5309403321cde52340fd852",
+        "git_blob": "d395e8899815206c85c75f7cb4bd8f8318b22fee",
+        "local_tests": "syntax, 7/7 existing helper fixtures, simulated shared ENOSYS, canonical lock key, independent roots, concurrent rejection and fail-closed PASS",
+        "native": "NOT_RUN"
+      }
     }
   }
 }

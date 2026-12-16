@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """One independent PDOK BGT extract; no change to R06 data or renderer."""
-import argparse, datetime, fcntl, hashlib, json, os, pathlib, shutil, subprocess, sys, tempfile, time, urllib.parse, urllib.request, uuid, zipfile
+import argparse, datetime, fcntl, traceback, hashlib, json, os, pathlib, shutil, subprocess, sys, tempfile, time, urllib.parse, urllib.request, uuid, zipfile
 BASE='https://api.pdok.nl/kadaster/bgt/download/v1_0'
 BBOX=[113000,481000,120000,488000]
 CAP=512*1024*1024
@@ -61,10 +61,21 @@ def backup(path,remote):
     h=hashes(path);cmd=['rclone','copyto',str(path),remote,'--immutable','--checksum','--retries','1','--low-level-retries','2','--contimeout','30s','--timeout','120s'];subprocess.run(cmd,check=True,timeout=1200)
     out=subprocess.check_output(['rclone','md5sum',remote],text=True,timeout=180);need(out.split() and out.split()[0].lower()==h['md5'],'Drive MD5 readback mismatch');return h
 
+def private_lock_path(root):
+    # Android shared storage does not reliably implement flock. All writers of
+    # this script use the same canonical root key in private Termux storage.
+    lockdir=pathlib.Path.home()/'.cc6'/ 'locks'
+    lockdir.mkdir(mode=0o700,parents=True,exist_ok=True)
+    key=hashlib.sha256(os.fsencode(root.resolve())).hexdigest()
+    return lockdir/('bgt-reference-'+key+'.lock')
+
 def execute(root,ref):
     root.mkdir(parents=True,exist_ok=True)
-    with (root/'run.lock').open('a') as lock:
+    lockpath=private_lock_path(root)
+    print('Preflight: private procesvergrendeling',flush=True)
+    with lockpath.open('a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        print('Preflight: vergrendeling PASS; bestaande aanvraag controleren',flush=True)
         need(shutil.which('rclone') is not None,'rclone missing');need(shutil.disk_usage(root).free>=RESERVE,'storage reserve')
         state=root/'request.json';complete=root/'completed.json';archive=root/'extract.zip';receipt=root/'receipt.json'
         if state.exists():
@@ -122,8 +133,9 @@ def main():
     try:execute(a.root,a.repo_ref)
     except Exception as e:
         print('INCONCLUSIVE:',type(e).__name__,str(e),flush=True)
+        trace=traceback.format_exc();print(trace,flush=True)
         try:
-            stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'_'+uuid.uuid4().hex[:8];a.root.mkdir(parents=True,exist_ok=True);p=a.root/('CC6_BGT_REFERENCE_R07_ERROR_'+stamp+'.json');save(p,{'status':'INCONCLUSIVE','source_coverage':'INCONCLUSIVE','error':str(e),'error_type':type(e).__name__,'repo_ref':a.repo_ref,'timestamp':now()});backup(p,'drive:CC6/evidence/'+p.name)
+            stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'_'+uuid.uuid4().hex[:8];a.root.mkdir(parents=True,exist_ok=True);p=a.root/('CC6_BGT_REFERENCE_R07_ERROR_'+stamp+'.json');save(p,{'status':'INCONCLUSIVE','source_coverage':'INCONCLUSIVE','error':str(e),'error_type':type(e).__name__,'errno':getattr(e,'errno',None),'traceback':trace,'script_sha256':hashes(pathlib.Path(__file__))['sha256'],'repo_ref':a.repo_ref,'timestamp':now()});backup(p,'drive:CC6/evidence/'+p.name)
         except Exception as u:print('Bewijsupload niet bevestigd:',str(u),flush=True)
         sys.exit(1)
 if __name__=='__main__':main()
