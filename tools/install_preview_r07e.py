@@ -18,7 +18,7 @@ def r07e_prepare_assets(root, remote, archive_sha, expected, download=None):
         else:
             print('R07E: geverifieerd RADION pakket herstellen vanaf Drive',flush=True)
             if download is None:
-                subprocess.run(['rclone','copyto',remote,str(archive),'--immutable','--max-size','16Mi','--contimeout','15s','--timeout','45s','--retries','1','--low-level-retries','2'],check=True,timeout=75)
+                subprocess.run(['rclone','copyto',remote,str(archive),'--immutable','--max-transfer','16Mi','--cutoff-mode','HARD','--contimeout','15s','--timeout','45s','--retries','1','--low-level-retries','2'],check=True,timeout=75)
             else:download(remote,archive)
             need(archive.is_file() and not archive.is_symlink() and archive.stat().st_size<=16*1024*1024 and sha(archive)==archive_sha,'R07E archive hash/size mismatch; staging retained')
         work=stage/'assets';work.mkdir(mode=0o700,exist_ok=True);need(not work.is_symlink(),'R07E staging assets invalid')

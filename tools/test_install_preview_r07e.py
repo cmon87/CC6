@@ -36,4 +36,15 @@ class Install(unittest.TestCase):
   self.assertEqual(self.calls,0)
  def test_staged_verified_archive_resume(self):
   stage=self.root/'cache'/('.stage-'+self.archive_sha[:16]);stage.mkdir(parents=True);shutil.copyfile(self.source,stage/'source.zip');p=self.install();self.assertEqual(self.calls,0);self.assertTrue(p.is_dir())
+ def test_real_command_path(self):
+  def run(args,**kw):
+   self.assertEqual(args[:3],['rclone','copyto','drive:test'])
+   self.assertNotIn('--max-size',args)
+   self.assertEqual(args[args.index('--max-transfer')+1],'16Mi')
+   self.assertEqual(args[args.index('--cutoff-mode')+1],'HARD')
+   self.assertTrue(kw['check']);self.assertEqual(kw['timeout'],75)
+   shutil.copyfile(self.source,args[3]);self.calls+=1
+  with patch('shutil.disk_usage',return_value=types.SimpleNamespace(free=40_000_000_000)),patch('subprocess.run',side_effect=run):
+   p=r07e_prepare_assets(self.root/'cache','drive:test',self.archive_sha,self.expected)
+   self.assertTrue(p.is_dir());self.assertEqual(self.calls,1)
 if __name__=='__main__':unittest.main(verbosity=2)

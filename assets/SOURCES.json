@@ -2115,25 +2115,25 @@
         "sha256": "9e43f50e3e8e42f7b211a73a0d73eb3bd273bf346b355bd8e7d3610d4cfb179f"
       },
       "tools/install_preview_r07e.py": {
-        "git_blob": "ce763f9fd5b520adb9bc51451016a08ab7f76a4a",
-        "sha256": "0dcb43ced1ffdcfab0c7764332b113530e01bc762973a6bb45406758d02f056c"
+        "sha256": "aec06afc53521afb5dcfce98e2ca962e45937635266e4c51d1608c1577b2ad9b",
+        "git_blob": "8734c107014254c5bd15596725318dc056cb29bc"
       },
       "tools/test_install_preview_r07e.py": {
-        "git_blob": "11a0114c1880b7b3da8edcfc5a6915f5fae92f2d",
-        "sha256": "8c50a19531e34692845e39cdb860fdc91e5887c30735e63ae85417751b5183b9"
+        "sha256": "ca53d1c11cc54c95977146f87407d2f0322fe8910e0476abd340b32baa69ccab",
+        "git_blob": "b76016ecf329e00603315ecc5bd355b52ea22858"
       }
     },
     "checks": {
       "cpu_packaging": "PASS",
       "independent_glb_readback": "PASS",
-      "installer_fixtures": "6/6 PASS mocked",
+      "installer_fixtures": "7/7 PASS mocked",
       "real_zip_local_transfer_resume": "PASS simulated",
       "original_release_hashes": "4/4 PASS",
       "javascript_syntax": "PASS",
       "installer_python_syntax": "PASS",
       "full_server_python_compile": "NOT_RUN",
       "historical_source_restore": "NOT_RUN native",
-      "manager_activation": "NOT_RUN",
+      "manager_activation": "INCONCLUSIVE old release; fixed candidate NOT_RUN",
       "live_rclone": "NOT_RUN",
       "native_gpu": "NOT_RUN",
       "visual": "NOT_RUN"
@@ -2145,7 +2145,7 @@
         "app.js": "df7ea9111770582ae9e7907a7008bf7aa03caa6b2f7de654f0744701ee00cd42",
         "index.html": "e97c25d455bce4c22a27c285c57cefbe9ec2be92628af916141c528ada25d6b4",
         "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
-        "serve.py": "6dddff03a140c697e4ef9bf69da7caabc51d8ab5c9add4360016e139e7386303"
+        "serve.py": "cf4ae6aed51bf1dec6056ebc882c0f0ed5796278388d68ac7959d06f8d200113"
       },
       "manager": "R01 unchanged",
       "rollback": "R06C"
@@ -2154,6 +2154,16 @@
     "vertical_datum": "INCONCLUSIVE",
     "building_height_accuracy": "INCONCLUSIVE",
     "regional_detail": "NOT_RUN",
-    "production": "INCONCLUSIVE"
+    "production": "INCONCLUSIVE",
+    "transport_fix": {
+      "status": "candidate",
+      "base_ref": "c14bb47b0b10f3916d1f473ab81b2404ce5fb63c",
+      "log_drive_id": "1Y7hCfTPJpUTFhuKPdRUdbb1WMMi4iIst",
+      "cause": "PROJECT_FAIL: copyto single-file filter --max-size",
+      "replacement": "--max-transfer 16Mi --cutoff-mode HARD",
+      "tests": "7/7 local mocked fixtures PASS",
+      "live_rclone": "NOT_RUN",
+      "native": "NOT_RUN"
+    }
   }
 }
