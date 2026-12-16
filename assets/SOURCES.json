@@ -2988,5 +2988,114 @@
       "sha256": "e77f4b097c51e29548bc786636d20023f39069e5ac8c0f56106e71490af3346d",
       "cleanup": "eligible after verified exact Git blobs and proof archive"
     }
+  },
+  "source_recovery_r04": {
+    "status": "PASS archive integrity; INCONCLUSIVE physical identity/coverage/licence; NOT_RUN integration",
+    "archive": {
+      "drive_id": "146jyWMTEKtPo5itYJFmZCiFoL68zH4Z8",
+      "path": "drive:CC6/evidence/CC6_BOOMBRON_R04_20261216T143833Z_674.zip",
+      "bytes": 846449,
+      "sha256": "0a92abf4a20714047f6e0e9f82be0df1e047d237c15799a0b3fe95f7df14ded1",
+      "verified_export_entries": 33,
+      "crc": "PASS",
+      "drive_metadata": "PASS"
+    },
+    "members": {
+      "trees": {
+        "entry": "files/00038/radion_trees.json",
+        "sha256": "214543ec580ea8dbcc01a178c035ba052e0cff536b11248e2e331a0bed874e46",
+        "records": 8634,
+        "source_claim": "data.amsterdam.nl bomen stamgegevens; derived six species categories",
+        "original_ids": "not proven",
+        "central_records_previous_analysis": 2323,
+        "central_selection_recheck": "NOT_RUN in this documentation batch"
+      },
+      "cc51_trees": {
+        "entry": "files/00000/bomen_r30.json",
+        "sha256": "fe942ccad45197049373991091bf509bdfe72b93d430be15401146d93794bb63",
+        "records": 2354
+      },
+      "pand": {
+        "entry": "files/00008/pand_0363100012112975.json",
+        "sha256": "1a855f6d686745f185737adf32bdd3d65eda17c9699fb04102df816ec8aec027",
+        "id": "0363100012112975",
+        "crs": "EPSG:7415",
+        "ground_nap_m": -1.125,
+        "roof_70p_nap_m": 7.290999889373779,
+        "year": 1969,
+        "lod": "lod11_fallback",
+        "rmse_m": 4.1767144203186035
+      },
+      "lamps": {
+        "entry": "files/00033/radion_lamps.json",
+        "sha256": "3a30c362915d7cf179fd4bcf62090a0608473ff5cb041558cf832c04c95d19bc",
+        "records": 6682
+      },
+      "ring_lamps": {
+        "entry": "files/00034/radion_ring_lamps.json",
+        "sha256": "6bcb0baaf3417a359bea1c906d536095faefb8ca94e7c8423d9a4c003be107c2",
+        "records": 30375
+      },
+      "traffic": {
+        "entry": "files/00036/radion_traffic_net.json",
+        "sha256": "b2734cfd0c35bdd42985b6c4e90908ce38b71f4273a9c0588f7ac92396f2aad2",
+        "edges": 3701
+      },
+      "span_wires": {
+        "entry": "files/00035/radion_span_wires.json",
+        "sha256": "0123caf067a26cac6a20770801fedebdc7638f967e7aa62aef28416d6da2e551",
+        "records": 1377
+      },
+      "catenary": {
+        "entry": "files/00028/radion_catenary.json",
+        "sha256": "8d5a35ca6d57b2f090d0d54c4837b96fb36530ef2f50012db31619b42fde0d56",
+        "wires": 70,
+        "poles": 489
+      }
+    },
+    "remaining_members": "archive manifest.json; all exported bytes verified",
+    "integration": "NOT_RUN; recheck transform and provenance, deduplicate against current layers; no legacy runtime dependency"
+  },
+  "cleanup_r01": {
+    "status": "INCONCLUSIVE",
+    "report": {
+      "drive_id": "1OPvOQkmwJS8TCpnq_8dSaPeHwZT5cWxj",
+      "path": "drive:CC6/evidence/CC6_CLEANUP_R01_20261216T152736Z_13462.json",
+      "sha256": "9c6e0c8143fb8e238b5b051a2ca248ae760268b384a99da518c204ad5797e2ee",
+      "bytes": 133479,
+      "drive_metadata": "PASS"
+    },
+    "native_report": {
+      "deleted_files": 88,
+      "freed_bytes_verified": 12666966,
+      "free_before": 56417259520,
+      "free_after": 56436203520,
+      "model_files": 113,
+      "canonical_matches": 98,
+      "unique_retained": 15,
+      "errors": 0,
+      "local_head": "fb5f2b905734a648c7d51f488f7b86fd9460eaa4",
+      "local_branch": "main"
+    },
+    "r02": "NOT_RUN in evidence received; no claimed storage gain",
+    "scope": "local only; preserve original and remote recovery paths"
+  },
+  "regie_assessment_20261216": {
+    "parent_git": "46f8eb90648b9f6f6228b487d8c01a779cb7620e",
+    "scope": "documentation and durable evidence registration only",
+    "next_milestone": "R08 integrated world",
+    "facade_lab": {
+      "repo": "cmon87/CC6-Facade-Lab",
+      "branch": "candidate/lab",
+      "observed_head": "94460228524e2324ba83ce7c347ccddc5285c8bd",
+      "catalog_glb_candidates": 12,
+      "special_source_records": 8,
+      "integration": "NOT_RUN"
+    },
+    "water_policy": "DECISIONS: representative average levels permitted with provenance; assignment NOT_RUN",
+    "runtime": "unchanged R07E",
+    "plan": "docs/EXECUTION_PLAN.md current priority",
+    "product_scope": "unchanged",
+    "native": "NOT_RUN documentation batch"
   }
 }

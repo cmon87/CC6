@@ -1,5 +1,16 @@
 # CC6 — actuele overdracht (15 december 2026)
 
+## ACTUELE OVERDRACHT — REGIE assessment 16 december 2026
+
+Repo cmon87/CC6, branch candidate/migration-r00. Lees de werkelijke HEAD, AGENTS.md, actuele sectie bovenaan STATUS.md en EXECUTION_PLAN.md, DECISIONS.md, STORYBOARD_R01.md en relevante SOURCES.json entries. Parent van deze documentatiebatch 46f8eb90648b9f6f6228b487d8c01a779cb7620e. Laatst bewezen actieve release R07E, R07L wereldindex kandidaat; geen runtimepatch. R08 gezamenlijke geografische wereld is nu het kritieke pad. Geen nieuwe losse pilots of algemene inventarisatie. Bescherm alle eerdere bewijsarchieven en rollback.
+
+Nieuwe herstelde bronnen: SOURCES.source_recovery_r04 (Drive 146jyWMTEKtPo5itYJFmZCiFoL68zH4Z8, 33 geverifieerde leden) inclusief 8634 verwerkte boomrecords, oudere lamp/infrastructuurlagen en exact 3DBAG pand 0363100012112975. Waterbesluit Simon: representatieve gemiddelde stand, bron/schatting onderscheiden. Native cleanup R01 rapport in SOURCES.cleanup_r01; R02 nog niet bewezen. Geen oude Git main op telefoon blind wijzigen.
+
+R08: herstel/plaatsingscontract, integratie huidige 49 km² en 104 cores, gerichte maaiveld- en wateroplossing, bestaande gebouwenbibliotheek/gevelwerk, boom- en lichtfusie, basis winternacht; één offline browserkandidaat en gebundelde native proef beide backends na statische/CPU/HTTP-tests. Parallel alleen onafhankelijke route/zichtraming en vroege VR180/exportproef. Facade Lab en Building Factory leveren assets via centraal contract, niet zelf centrale runtime wijzigen. Bewaar D2-modelkeuze voor Simon. Geen paid compute, geen nieuwe Babylon-versie zonder bewijs. R09/R10/R11 verdere mijlpalen volgens actuele plansectie.
+
+Oudere overdrachten hieronder zijn historisch.
+
+
 Lees AGENTS.md, docs/DECISIONS.md, docs/STORYBOARD_R01.md, docs/STATUS.md, docs/EXECUTION_PLAN.md, assets/SOURCES.json en docs/CONSISTENCY_AUDIT_R01.md. Verifieer huidige HEAD en nieuwe relevante Drive-bewijzen; geen historische audit opnieuw starten.
 
 - Repo cmon87/CC6, branch candidate/migration-r00. Main fb5f2b905734a648c7d51f488f7b86fd9460eaa4 ongewijzigd. Ouder van Region R01: 5decf4d07524e89d4c4967d03f1c5d53a14cb77d. Drive CC6/evidence; lokale assetroot /storage/emulated/0/Documents/CC6; Git bij voorkeur ~/CC6. CC5/CC5.1 read-only. Bescherm 97 CC5 Drive herstelpaden.

@@ -1,4 +1,37 @@
 # CC6 REGIE-herstelplan — 2026-12-15
+
+## Actuele uitvoeringsprioriteit — REGIE assessment 16 december 2026
+
+Deze sectie operationaliseert de bestaande besluiten en vervangt eerdere volgordeadviezen waar nodig; historische gegevens/acceptatiecriteria blijven behouden. De geografische pilot is gepasseerd binnen bewezen scope. R07L index is het uitgangspunt, R07E blijft rollback. Geen herstart of nieuwe rendererarchitectuur.
+
+### R08 — geïntegreerde wereld (kritiek pad)
+
+1. Bevries R07L inputmanifest en neem nieuw bronherstel R04 uit SOURCES op in het gedeelde assetcontract. Gebruik één RD/NAP-transformatie, stabiele object/model-ID's, eenheden, asrichtingen, grondcontact/pivot, footprint, schaal/rotatie, LOD, materiaal/lichtcontract, bronrechten, hash, lokale herstelroute en expliciete onzekerheid. Centrale repo beheert plaatsing en runtime; Building Factory maakt modellen, Facade Lab levert materialen/glas/ramen/interieur/licht en catalogusmetadata. Geen parallelle schrijvers in centrale runtime. Hergebruik twaalf kandidaat-GLB's en acht bijzondere bronrecords waar passend; geen automatisch gebouwmodel op verkeerd pand/adres. Gecontroleerde proxies zijn tijdelijk toegestaan.
+2. Integreer huidige grove wereld van 49 km² en 104 detailcores via bestaande index. Herstel de 10 uitgestelde groepen en 728 m open randen gericht, met 3DBAG-footprintsteun en onafhankelijke AHN-controle. Geen herproductie van bewezen groepen. Interne afwijking circa 0,11 mm alleen opnieuw behandelen als render/topologie of bestaande gate dat vereist; huidige grens en INCONCLUSIVE blijven intact. Gebruik gekoppelde watergeometrie met representatieve gemiddelde niveaus volgens DECISIONS. Registreer schatting en controle van oevers; geen fictieve meetgegevens. Water, weg/terreintypen en infrastructuur als gezamenlijke lagen, geen nieuwe losse pilots.
+3. BGT footprint, BAG bouwperiode/functie, 3DBAG hoogte/dakvorm waar bewezen. Match modellen op footprint/afmetingen/typologie, niet alleen naam. Prioriteer teruggevonden boomregistratie (getransformeerd en gededupliceerd); gebruik CIR/AHN voor aanvulling, niet optellen. Lichtregisters fysiek matchen, bronrangorde en onzekerheid vastleggen; geen tienduizenden individuele dynamische lichten. Gebruik instancing, gedeelde materialen, mip/LOD, emissie/baked basis en begrensde lokale dynamische verlichting waar passend. Basis winternacht al in R08.
+4. Detailbudget op camerazicht: zone A centrale 1 km² maximale detaillering (huidige productieenvelop 1,44 km²), zone B omliggende zichtbare stad met gecontroleerde detailafbouw, zone C volledige 7×7 km. Zone B/grens en buitengebied pas bepalen op basis van route, hoogte, frustum en zichtafstand. Geen lange stadsomweg terugbrengen. Geen scopevermindering of willekeurig model-/triangelmaximum.
+5. R08 acceptatiegate vooraf vastleggen: alle verplichte assetrefs werkelijk lokaal leesbaar/hashmatch, 0 fatale ontbrekende bronnen, geldige GLB/indices/shaderbindings, 49 km² basis behouden, objectplaatsingen en hoogte/CRS aantoonbaar juist of expliciet als voorlopige kandidaat; geen ongecontroleerde overlap of zichtbaar gat op vaste beoordelingsbeelden. Onopgeloste technische naadcriteria blijven afzonderlijk INCONCLUSIVE en blokkeren finale acceptatie. Eén gerichte native S25 Chrome batch, WebGPU en WebGL2 onafhankelijk, bestaande minimale omgevingstest hergebruiken indien ongewijzigd. Vaste camera's (hoog, onthulling, laag/RADION, cirkel), beeldvergelijking, laadstatus/fouten/frametijden/geheugenschatting en beschikbare metingen, accutemperatuur en accustatus met tijd via Termux:API indien beschikbaar (geen CPU/GPU-temperatuurclaim). Geen realtime-fps-eis voor eindframes. Eén compact bewijsarchief met exacte commit en rollback. Behoud releasepointer R07E tot compatibele kandidaat en gecontroleerde start; geen automatische promotie naar main.
+
+### Parallel werk met aantoonbare onafhankelijkheid
+
+- Vroege route- en zichtlijnanalyse op tijdelijke geometrie; timing/soundtrack/near misses en vrije camera los van hero. Geen nieuwe D2-selectie. Klein VR180 testfragment vóór zware productie: stereo-projectie, metadata, decoder, comfort, deterministische framecadans, audio en hoofdrotatie. Dit is een risicoproef, geen filmacceptatie.
+- Gebouwfabriek en Facade Lab leveren versiegebonden gedeelde catalogus, enkele representatieve varianten volgens feitelijke behoefte, geen honderden modellen zonder matching/beeldbewijs. Geen nieuwe modelviewer tenzij bestaande tooling een bewezen blokkade heeft. Review noodzakelijke nieuwe beelden in gebundelde native sessie.
+
+### R09 — cinematografische winternacht
+Gedeelde wereldmaterialen, sneeuwverdeling, glas/ramen, stadslicht, waterreflectie, wolken, nevel, horizon en atmosferisch perspectief gezamenlijk op vaste beelden beoordelen. Visuele samenhang vóór extra driehoeken. Houd dag/diagnoseprofiel en filmprofiel gescheiden, behoud backendcompatibiliteit en eerdere acceptatie.
+
+### R10 — choreografie
+Centrale tijdlijn, D1 onthulling, steile afdaling, leesbare dropshippassages met twee/drie near misses, hero-roll en onafhankelijke camera, afremming en cirkelvlucht, wolkenvensters. Routeonderzoek al parallel aan R08. Exacte creatieve keuzes en grenzen volgens STORYBOARD en DECISIONS; geen definitieve timing zonder bewijs.
+
+### R11 — filmproductie
+D2 mesh van Simon koppelen aan bewezen R36 fysicareferentie pas na compatibiliteitstoets; VFX, audio en finale stereoscopische uitvoer. Filmkwaliteit leidend, native/VR/export/visuele acceptatie apart. Deze nummers zijn werkmijlpalen, geen garantie van een bepaald aantal commits.
+
+### Rendement en stopregels
+Gebruik gewone ChatGPT voor regie en kleine analyses, Codex voor coherente code/integratie en regressies, Work voor complexe multibestandverwerking, ImageGen/Meshy voor gerichte unieke referenties/modellen, Termux voor lokale geodata/installatie/bewijs, S25 voor native GPU, Blender op pc voor modelbewerking/baking waar rendabel. Externe GPU uitsluitend bij meetbaar voordeel, betaald alleen na toestemming. Babylon 9.40.0 gepind laten tenzij bewezen noodzaak.
+Geen algemene nieuwe bronrondes: ontbrekende bron uitsluitend gericht op blokkade van beeld/plaatsing/export, eerst bestaande Git/Drive/lokale inventaris benutten. Geen chatrender bij bekende blokkade; geen herhaling van aanvaarde tests zonder wijziging. Bundel CPU-tests, native acties en bewijs per betekenisvolle mijlpaal. Broncode/scripts via Git, grote assets/bewijs via Drive, één centrale status en herstelcontract; geen duplicaattransport. 30 GB reserve behouden, opschoning alleen bewezen herstelbaar. AGENTS.md blijft enige normatieve werkwijzebron.
+
+Onderstaande eerdere fasering en logs zijn historische onderbouwing.
+
 Status is leidend voor feiten; AGENTS.md is leidend voor werkwijze. Dit plan operationaliseert de 12 geaccepteerde keuzes; aanvullende routebesluiten staan in DECISIONS.md; STORYBOARD_R01.md is de werkindeling, geen geaccepteerde runtime.
 
 ## Kritiek pad en stopregels
