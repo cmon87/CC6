@@ -1097,7 +1097,7 @@
       "synthetic_full_region": "244800 triangles, 100 unsupported cells, shared edge heights exact, independent GLB decode PASS",
       "integrated_http": "4/4 PASS actual assembled server, synthetic geometry, mocked GDAL and rclone",
       "ui": "13/13 PASS mocked JS",
-      "native": "PASS_GENERATION; REGIONAL_GPU_NOT_RUN",
+      "native": "PASS_GENERATION_AND_BOTH_BACKENDS_VISIBLE_LOAD",
       "production": "NOT_RUN"
     },
     "scope": "first regional inspection geometry; no water-aware reconstruction, buildings, water surfaces, CIR, film or visual acceptance; no source changes or redownload",
@@ -1151,12 +1151,43 @@
         "world": "pilot",
         "triangles": 133568
       },
-      "regional_gpu": "NOT_RUN",
+      "regional_gpu": {
+        "status": "PASS_VISIBLE_LOAD_BOTH_BACKENDS",
+        "resolution": [
+          1152,
+          1200
+        ],
+        "triangles": 228300,
+        "mesh_sha256": "adc1f9c866a7f7e64ad72e8421f4ef42b4f866143dbf551184e71f47d30fe9e8",
+        "reports": [
+          {
+            "backend": "webgpu",
+            "drive_id": "1vuupBAgdDVHIepkXlPOHIMlihe1NKKKy",
+            "sha256": "8359cebaf16beb384e42b5475b94aaa932f98ba7ab856f4415b594656107aa10",
+            "png_id": "194spd7mEby59alVmjticjId547giGUVS",
+            "png_sha256": "e93f4f9071f608cd82f160177e023e2894ff92118f99f553fca54f11517aa55e",
+            "different": 102230,
+            "opaque": 345600,
+            "readback": "PASS"
+          },
+          {
+            "backend": "webgl2",
+            "drive_id": "1YolxwnxUzFCwXkJn6VejrCpy8gOBqXAu",
+            "sha256": "1b82e4a3d4cabfebc6835dbb5e61de9f4a9f7adca8fd54bf5bef764d3a3b9248",
+            "png_id": "1CtNt5G_BiH0T1ah6YUlCJ9tUVnfMThh-",
+            "png_sha256": "2e02179cc7475827792e85d3806ca7aa1df353240f4630ee6176a29e19371a71",
+            "different": 102260,
+            "opaque": 345600
+          }
+        ],
+        "image_decode": "2/2 PASS; exact SHA256",
+        "scope": "visible diagnostic frame, not film/terrain completeness/performance"
+      },
       "production": "NOT_RUN"
     }
   },
   "regional_sources_r06": {
-    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "status": "PROJECT_FAIL_USER_REPORTED_STATUS_CONTRACT",
     "parent_git_ref": "267fe697cdede49334bd35d1979450d8af2080fe",
     "path": "labs/babylon_geo_r06",
     "source": "labs/regional_sources_r06/source.py",
@@ -1214,6 +1245,47 @@
       "native": "NOT_RUN",
       "production": "NOT_RUN"
     },
-    "scope": "acquisition only; R05 GLB remains unchanged, no BGT/DSM geometry or interpolation yet"
+    "scope": "acquisition only; R05 GLB remains unchanged, no BGT/DSM geometry or interpolation yet",
+    "native_evidence": {
+      "install": {
+        "drive_id": "1mv-hlkKvAG7qZu5XgUUyQEvcbrEHaBZZ",
+        "sha256": "0a6a4656354b2d7567e46a83cea2270757daae4e4e70d5cca56c56930e0c3e62",
+        "ref": "6f371eaa9306823c54961de63c593be65555d70f",
+        "status": "PASS"
+      },
+      "user_error": "Regiostatus niet bevestigd / Error: Ongeldige regiostatus / 0 / 147 lagen",
+      "actual_native_http_payload": "NOT_CAPTURED",
+      "root_cause": "INCONCLUSIVE; original server detail_init with actual R05 asset gives valid 0/147 locally",
+      "source_acquisition": "NOT_RUN_OR_NOT_EVIDENCED",
+      "drive_source_folder": "not found"
+    }
+  },
+  "regional_status_r06a": {
+    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "parent_git_ref": "ee2f38f60a745ab2357cd2320d0564c657e8fdd8",
+    "path": "labs/babylon_geo_r06a",
+    "sha256": {
+      "serve.py": "f3b1cb37237a749caf27fcbfc7f749ff0dbda0e5bf5eb05a0267e7f1c42c1cd7",
+      "app.js": "07264d3a528178866cf1a324ae16f32ab1c75bd6121a1da8c50ea1ecb1c7176e",
+      "index.html": "f16cac7e33b324225e88a9bad6e20c9f12b92f0c608d6dd85f0ad606d77cf92a",
+      "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
+      "test_ui.cjs": "4ae85d9a84b489db48795849acf03f888a87cd69565374b209573cf06e64c25b",
+      "test_source.py": "4272c464ce5d5af0b37186f979fcb4d698d40aa12c82e6f4da08cf524db2f1b2",
+      "test_report.json": "786afadc9652594d03cea3b25eed2e856b56e288128f49eb482b37bda9b66d24"
+    },
+    "status_contract": {
+      "schema": 1,
+      "revision": "R06A",
+      "phase": "detail-sources",
+      "total": 147,
+      "status_endpoint": "/detail/status",
+      "start_endpoint": "/detail/start"
+    },
+    "tests": {
+      "python": "9/9 PASS; actual prepare_server and loopback HTTP using exact real R05 GLB/report; dependency preflight/external services mocked; missing mesh tested",
+      "javascript": "14/14 PASS mocked DOM/Babylon, old revision and wrong total rejection with explicit details and recovery",
+      "native": "NOT_RUN"
+    },
+    "scope": "status handshake and startup guard; source worker, asset and renderer unchanged; cause of original native payload not established"
   }
 }

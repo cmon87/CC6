@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "tests": "9/9 PASS",
+  "scope": "actual startup function + loopback HTTP using real R05 GLB/report; preflight mocked; external services mocked; no native validation",
+  "r05_glb_sha256": "adc1f9c866a7f7e64ad72e8421f4ef42b4f866143dbf551184e71f47d30fe9e8",
+  "status_contract": {
+    "schema": 1,
+    "revision": "R06A",
+    "phase": "detail-sources",
+    "total": 147
+  },
+  "original_r06_local_status": "valid 0/147; native mismatched response not captured; cause INCONCLUSIVE"
+}
