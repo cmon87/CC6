@@ -2056,5 +2056,104 @@
     "visual": "NOT_RUN",
     "production": "INCONCLUSIVE",
     "browser_release": "R06C unchanged"
+  },
+  "r07e_radion_preview": {
+    "status": "INCONCLUSIVE",
+    "scope": "500 m daylight RADION geographic preview candidate; region separate; no accepted water height or final roofs",
+    "base_ref": "6e3bf39074d516ceee617eb5bbe56fc3ce7a73fa",
+    "bbox_rd": [
+      116487,
+      484087,
+      116987,
+      484587
+    ],
+    "rd_origin": [
+      116736.927,
+      484336.787
+    ],
+    "inputs": {
+      "r02": "b57d0c0bdc398544a7eb08b326b88e7388f308e2d7a131cccafe46d33cdd71d7",
+      "r07a": "0a4aab43f88efe4e74238e178137d430c7e1c0a7f82adcbffae9a07003ee96df",
+      "r07b": "451c13ae8ae5032f2f48735a6acdf606f722f5944cb156daa67e65de6572502b"
+    },
+    "evidence": {
+      "drive_id": "1OAUBY7PpcRNuFfArvQmPExjGRkq-Kbgt",
+      "path": "drive:CC6/evidence/CC6_R07E_RADION_PREVIEW_6e3bf39.zip",
+      "bytes": 3029378,
+      "sha256": "5896bb7e686af8f7bf0bf6fc6a860f86d15abf329a5d4e357015055777dd329e",
+      "report_sha256": "faf0afb486a4645550172ce0645f34e9200ed1eec5e1be8964d3c5ce0c7fd666",
+      "zip_crc": "PASS",
+      "drive_metadata": "SHA256 and size match"
+    },
+    "assets": {
+      "radion_land_r07e.glb": {
+        "sha256": "fca7da5f670303ff2164833c96bea1c5f7821e0f7cedd1431eea04583899904f",
+        "bytes": 4594216,
+        "vertices": 67783,
+        "faces": 126049
+      },
+      "radion_buildings_r07e.glb": {
+        "sha256": "78e0cb0a5423e8d79a11b7516762ca88f2a043d39fe2d504ccf8916821bcd720",
+        "bytes": 173408,
+        "objects": 175,
+        "faces": 5776
+      }
+    },
+    "texture": {
+      "pixel_m": 0.25,
+      "size_px": [
+        2000,
+        2000
+      ],
+      "jpeg_sha256": "e16171744e24acb74b1925c8db4199d24e1b5b5fdfe66759e1cb7898a9719845",
+      "byte_identical": true,
+      "uv_error_max": 5.960464477539063e-8
+    },
+    "scripts": {
+      "tools/package_preview_r07e.py": {
+        "git_blob": "40055b4f1b7624a8796bfb6429ea3e6f115333e3",
+        "sha256": "9e43f50e3e8e42f7b211a73a0d73eb3bd273bf346b355bd8e7d3610d4cfb179f"
+      },
+      "tools/install_preview_r07e.py": {
+        "git_blob": "ce763f9fd5b520adb9bc51451016a08ab7f76a4a",
+        "sha256": "0dcb43ced1ffdcfab0c7764332b113530e01bc762973a6bb45406758d02f056c"
+      },
+      "tools/test_install_preview_r07e.py": {
+        "git_blob": "11a0114c1880b7b3da8edcfc5a6915f5fae92f2d",
+        "sha256": "8c50a19531e34692845e39cdb860fdc91e5887c30735e63ae85417751b5183b9"
+      }
+    },
+    "checks": {
+      "cpu_packaging": "PASS",
+      "independent_glb_readback": "PASS",
+      "installer_fixtures": "6/6 PASS mocked",
+      "real_zip_local_transfer_resume": "PASS simulated",
+      "original_release_hashes": "4/4 PASS",
+      "javascript_syntax": "PASS",
+      "installer_python_syntax": "PASS",
+      "full_server_python_compile": "NOT_RUN",
+      "historical_source_restore": "NOT_RUN native",
+      "manager_activation": "NOT_RUN",
+      "live_rclone": "NOT_RUN",
+      "native_gpu": "NOT_RUN",
+      "visual": "NOT_RUN"
+    },
+    "browser_release": {
+      "revision": "R07E",
+      "path": "labs/babylon_geo_r07e",
+      "files": {
+        "app.js": "df7ea9111770582ae9e7907a7008bf7aa03caa6b2f7de654f0744701ee00cd42",
+        "index.html": "e97c25d455bce4c22a27c285c57cefbe9ec2be92628af916141c528ada25d6b4",
+        "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
+        "serve.py": "6dddff03a140c697e4ef9bf69da7caabc51d8ab5c9add4360016e139e7386303"
+      },
+      "manager": "R01 unchanged",
+      "rollback": "R06C"
+    },
+    "water_height": "INCONCLUSIVE; excluded",
+    "vertical_datum": "INCONCLUSIVE",
+    "building_height_accuracy": "INCONCLUSIVE",
+    "regional_detail": "NOT_RUN",
+    "production": "INCONCLUSIVE"
   }
 }
