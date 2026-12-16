@@ -3251,6 +3251,87 @@
     "release": "R07E unchanged until checked native start",
     "rollback": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
     "evidence": "tools/evidence_r08.json",
-    "native": "NOT_RUN"
+    "native": {
+      "git": "2cc0fd42886c9411dee3a75b69a9349df96fa461",
+      "drive_id": "1XvGg9xC2LxaQUafeAjz9xBQlsFjeRwW5",
+      "name": "CC6_R08_NATIVE_20261216T172256Z_0aabca47.zip",
+      "sha256": "674928b37eee1d880f3e33524cc3d9b7cc5a298b31f63d51c47e9f0fc1279922",
+      "bytes": 3446303,
+      "checks": "PASS Git, code, base asset, vendor, 8 JPG, WebGPU and WebGL2 visible/readback, Chrome 159",
+      "load_ms": {
+        "webgpu": 663,
+        "webgl2": 650
+      },
+      "interval_median_ms": [
+        16.7,
+        16.7
+      ],
+      "interval_count_per_backend": 40,
+      "battery_after": {
+        "temperature_C": 28,
+        "percent": 31
+      },
+      "notes": "favicon 404, no reported backend errors. High view dark, central boundary, proxy forms. Performance and final appearance INCONCLUSIVE."
+    }
+  },
+  "r08a_world": {
+    "parent_git": "2cc0fd42886c9411dee3a75b69a9349df96fa461",
+    "revision": "R08A",
+    "inputs": "config/world_r08a.json",
+    "base": "r08_integrated_world.asset",
+    "reason": "Regional building identifiers, winter vegetation, typed lighting and street infrastructure",
+    "candidate_manifest": "config/browser_candidate_r08a.json",
+    "evidence": "tools/evidence_r08a.json",
+    "contract": "docs/WORLD_R08A.md",
+    "path": "drive:CC6/evidence/",
+    "asset": {
+      "name": "CC6_R08A_LAYERS_ccb1e41b3770.zip",
+      "sha256": "ccb1e41b3770c6555d29900a24914f0b0a5dd8530a2c188f076300784e969d57",
+      "bytes": 5758407,
+      "drive_id": "1s2GeSE7_NSBUkDQn8Jqg6sJg_G39HbCD",
+      "local": "derived/geodata/R08A/CC6_R08A_LAYERS_ccb1e41b3770.zip"
+    },
+    "register": {
+      "name": "CC6_R08A_PANDEN_c04159e64642.zip",
+      "sha256": "c04159e6464237bb6d4bc4851d4c73fd82028cbe35e7b94e1a487bcb641440b4",
+      "bytes": 2532119,
+      "drive_id": "12qad1sUj0aZu76FdgmGkaxOhchF-yD_S",
+      "runtime": false
+    },
+    "cables": {
+      "name": "CC6_R08A_OVL_73eb9e8cf72a.zip",
+      "drive_id": "1O8uuiL79JDNBnrqz9t0EivzT97nl6ZAF",
+      "bytes": 255522,
+      "sha256": "73eb9e8cf72a34d2909a546dc4957017a9e1986f2f8134fd245ef1dd9f3e73f7",
+      "utc": "2026-12-16T19:17:39.593466Z",
+      "layer": "app:amsterdam_ovl_bovengrondse_kabels",
+      "hits": 4946,
+      "documentation": "https://api.data.amsterdam.nl/v1/wfs/leidingeninfrastructuur/"
+    },
+    "superseded_before_release": {
+      "name": "CC6_R08A_LAYERS_58d0c038ad92.zip",
+      "sha256": "58d0c038ad92c9258766e7e22d92710e5f7b544e6d005953e6455d796ac53642",
+      "bytes": 5724081,
+      "drive_id": "18rOWEFis89lQSHfW7RDWB4_E3m0Xo8tE",
+      "reason": "Pre WFS estimates retained on Drive only. Never staged on device by this build."
+    },
+    "drive_readback": "PASS bytes, SHA256, ZIP CRC for active layer, cable input and register",
+    "reference": {
+      "repo": "cmon87/CC5",
+      "commit": "31adfd94c91cfa845e84c31d5ac4f09c08b3981f",
+      "scope": "Read only context. Asset provenance is the Drive snapshot, not inferred from Git.",
+      "drive": "CC5.1/CC5_werk/cc5_labs_world.tgz · labs/world/r25/web and CC5_werk/data/bgt/spoor.json",
+      "branch": "CC5.1"
+    },
+    "rights": "PDOK BGT CC0. Amsterdam OVL and CC5.1 asset provenance/redistribution INCONCLUSIVE. Private candidate only, no redistribution.",
+    "native": "NOT_RUN",
+    "release": "R07E",
+    "rollback": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
+    "manager_evidence": {
+      "name": "CC6_BROWSER_UPDATE_R01_20261216T174216Z_8ff2806d.json",
+      "drive_id": "1TAi2Qa-TdODIhhR_AFLjUdri0DLBXFqg",
+      "sha256": "df9d9ff56ac977d1166252066ae43e3f4fe3f3957abef3567f9d59fdd8aa5d88",
+      "status": "PASS R07E active at snapshot, server only"
+    }
   }
 }

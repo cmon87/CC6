@@ -1,0 +1,63 @@
+{
+  "revision": "R08A",
+  "inputs": {
+    "world.zip": {
+      "drive_id": "1ReucX4pAT5Vmtjf54jD_Il-npLAk1l_B",
+      "sha256": "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b"
+    },
+    "R.zip": {
+      "drive_id": "146jyWMTEKtPo5itYJFmZCiFoL68zH4Z8",
+      "sha256": "0a92abf4a20714047f6e0e9f82be0df1e047d237c15799a0b3fe95f7df14ded1"
+    },
+    "L.zip": {
+      "drive_id": "1R2vJSAos2HQ62gvyDEHrwVZ4kpGvR-eX",
+      "sha256": "9c7bacdff9050e2ceb8e737faae6223407b3547936812dc9b29ca8935edb903c"
+    },
+    "bgt.zip": {
+      "drive_id": "1DSN6HJWVeyIKdFqzPs9D9H9OzasNaho0",
+      "sha256": "28957ddb2c318b64e636d4ca2e98c39cc159fe59cd5ddaa68b31fc54b9624d06"
+    },
+    "extract.zip": {
+      "drive_id": "1my0CazfYl-9fZwGE3cQhXZEb01Q9dhO2",
+      "sha256": "554ea5177713f7dd4e9968b82b4fc9acc791722cd621223cacc585a39862df88"
+    },
+    "cc51.tgz": {
+      "drive_id": "1TFU4CjfgEn_IKqtofcjzyjrEiD9h2fME",
+      "sha256": "85beac43fc5f171e7bf1cd4a87b3d69d6c24e4c601da924d34368ebeb2cf435d"
+    },
+    "spoor.json": {
+      "drive_id": "1YWiAOzsvbefNJaqfhc4429v0fuX03G_F",
+      "sha256": "6eef4b768c81a04d4c5f2d8550edce9213bcf2a54e423f41f281d60bb52a2320"
+    },
+    "paal.gz": {
+      "drive_id": "1vfVYreDiqwdrZGD-W7RJ30JTG2pO20Vd",
+      "sha256": "cd24e53221f626331c19bf6e27eff4514f477d37307c14298260553e21cb7c79"
+    },
+    "straatmeubilair.gz": {
+      "drive_id": "1mXrgcoK89LovuT38NEHqClhvNUAbo3Wr",
+      "sha256": "9fff5139746fc73f6fcbe4dad26ccd29e87ba2678338ffd88c14c85ffceaf57a"
+    },
+    "amsterdam.gz": {
+      "drive_id": "1pF3bF4-sWYLWjX0h2bAKXMORkdJjCBgM",
+      "sha256": "12f6481713f2d0acc8c723a156d6d859bd24593db1d6bbef5955fc3fd5c068ff"
+    },
+    "K.zip": {
+      "drive_id": "1iQW_ZEyGF2TCfIzALT0VcL2bFPoQBuwg",
+      "sha256": "9d4b851b394d24b696f801f46e6a1022a8dee46b86a0ec268ebca1a7f349f13a"
+    },
+    "ovl.zip": {
+      "drive_id": "1O8uuiL79JDNBnrqz9t0EivzT97nl6ZAF",
+      "sha256": "73eb9e8cf72a34d2909a546dc4957017a9e1986f2f8134fd245ef1dd9f3e73f7",
+      "url": "https://api.data.amsterdam.nl/v1/wfs/leidingeninfrastructuur/?service=WFS&version=2.0.0&request=GetFeature&typeNames=app:amsterdam_ovl_bovengrondse_kabels&bbox=113000,481000,120000,488000,EPSG:28992&srsName=EPSG:28992&outputFormat=application/json&count=15000"
+    }
+  },
+  "criteria": {
+    "buildings": 63022,
+    "visible": 1554,
+    "trees": 8551,
+    "lights": 40657,
+    "street_pairs": 9,
+    "street_poles": 10,
+    "tracks": 42
+  }
+}

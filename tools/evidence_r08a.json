@@ -1,0 +1,229 @@
+{
+  "stats": {
+    "vegetation": {
+      "registered": 8551,
+      "range_m": [
+        3.8,
+        29.1
+      ],
+      "canopy": {
+        "cells": 10120,
+        "near_tree": 3272,
+        "unsupported": 0,
+        "placed": 6848
+      },
+      "scrub": {
+        "cells": 13975,
+        "near_tree": 112,
+        "unsupported": 0,
+        "placed": 13863
+      }
+    },
+    "infra": {
+      "sources": {
+        "lichtmast": 35357,
+        "lichtpunt": 9,
+        "Onderbouw": 2102,
+        "Overspanning": 2512,
+        "Grondspot": 214,
+        "Opbouw": 460,
+        "Schijnwerper": 3
+      },
+      "within_30cm_pairs": 139,
+      "r30": {
+        "clipped": 35597,
+        "outside_3m": 7956
+      },
+      "unmatched_mast": 10884,
+      "estimated_ground": 19,
+      "shapes": {
+        "local": 13554,
+        "mast": 10884,
+        "path": 5805,
+        "main": 5114,
+        "lichtpunt": 9,
+        "Onderbouw": 2102,
+        "Overspanning": 2512,
+        "Grondspot": 214,
+        "Opbouw": 460,
+        "Schijnwerper": 3
+      },
+      "municipal": {
+        "features": 4946,
+        "spans": 1634,
+        "matched_spans": 1455,
+        "matched_lamps": 2253,
+        "max_offset_m": 0.249
+      },
+      "louwesweg": {
+        "rows": [
+          8047,
+          9852,
+          11694,
+          12114,
+          15666,
+          24774,
+          25288,
+          28911,
+          28982,
+          32078,
+          35386,
+          35450,
+          36180,
+          36337,
+          36495,
+          36525,
+          36590,
+          36862,
+          36883,
+          37159,
+          37235,
+          37616,
+          38156,
+          38754,
+          39328,
+          40082,
+          40337,
+          40406
+        ],
+        "pairs": 9,
+        "height_m": [
+          10.0,
+          8.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "contact_samples": 822,
+        "min_lens_above_max_contact_m": 1.335
+      },
+      "cables": 1690,
+      "legacy_spans": 130,
+      "estimated_anchor_ground": 12,
+      "props": {
+        "verkeersregelinstallatiepaal": 37,
+        "haltepaal": 12,
+        "abri": 405,
+        "reclamezuil": 66
+      },
+      "shelter_angles": 19,
+      "estimated_prop_ground": 1
+    },
+    "buildings": {
+      "ids": 63022,
+      "bag": 63022,
+      "missing": 0,
+      "shared_bag": 0,
+      "visible": 1554,
+      "roof_faces": 28032,
+      "filtered": 23
+    },
+    "tracks": 42,
+    "interpolated_track_points": 40
+  },
+  "register": {
+    "name": "CC6_R08A_PANDEN_c04159e64642.zip",
+    "sha256": "c04159e6464237bb6d4bc4851d4c73fd82028cbe35e7b94e1a487bcb641440b4",
+    "bytes": 2532119
+  },
+  "overlay": {
+    "name": "CC6_R08A_LAYERS_ccb1e41b3770.zip",
+    "sha256": "ccb1e41b3770c6555d29900a24914f0b0a5dd8530a2c188f076300784e969d57",
+    "bytes": 5758407
+  },
+  "files": {
+    "layers.json": "7dff9f079697c1275a57557b237abb425659074a8c6ef0a34e6204d3a6c51871",
+    "atlas.png": "f576aba50b8f72d9f9e631659534986821bd75a235c4f2b562608bee9e7bdfca",
+    "near.bin": "4561ad09098801e2ede31ff78136b4bdd467877a12b8f1a3490d5013ce6b117a"
+  },
+  "python": "3.13.5",
+  "gdal": "3100300",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "native": "NOT_RUN",
+  "physical_identity": "INCONCLUSIVE",
+  "parent_git": "2cc0fd42886c9411dee3a75b69a9349df96fa461",
+  "node": "24.24.0",
+  "build_repeat_identical": "PASS",
+  "drive_sha_crc": "PASS",
+  "loopback_fixture": "PASS",
+  "controls_fixture": "PASS",
+  "matrix_height_error_m_lt": 0.001,
+  "frame_columns": [
+    "near",
+    "atlas",
+    "tree_triangles"
+  ],
+  "null_engine": {
+    "version": "9.40.0",
+    "frames": {
+      "high": [
+        0,
+        29262,
+        117048
+      ],
+      "reveal": [
+        0,
+        29262,
+        117048
+      ],
+      "low": [
+        0,
+        29262,
+        117048
+      ],
+      "circle": [
+        0,
+        29262,
+        117048
+      ],
+      "louwes": [
+        147,
+        29115,
+        2165307
+      ],
+      "groen": [
+        177,
+        29085,
+        2584012
+      ],
+      "spots": [
+        0,
+        29262,
+        117048
+      ]
+    },
+    "geometry": {
+      "counts": {
+        "post": 41264,
+        "fixture": 43387,
+        "lamp": 40836,
+        "spot": 226,
+        "stop": 105,
+        "glass": 615,
+        "sign": 12,
+        "snow": 405,
+        "ad": 471,
+        "overhead": 5900,
+        "rails": 84
+      },
+      "placed": {
+        "local": 13554,
+        "mast": 10884,
+        "path": 5805,
+        "main": 5114,
+        "lichtpunt": 9,
+        "Onderbouw": 2102,
+        "Overspanning": 2512,
+        "Grondspot": 214,
+        "Opbouw": 460,
+        "Schijnwerper": 3
+      }
+    }
+  },
+  "scope": "No render. No physical or performance acceptance. R08A native pending."
+}
