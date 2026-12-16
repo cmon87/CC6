@@ -3412,5 +3412,58 @@
       ],
       "manager_sha256": "29e00f6a7d6a1255b3a505ae8a4e3538c422c1b9963b1386e7a1f22bb1ce6a8d"
     }
+  },
+  "strategic_audit_r09": {
+    "parent_git": "0c40638d91d52398d664f3ab803ecfd73ca5c3e6",
+    "branch": "candidate/migration-r00",
+    "audit": "docs/STRATEGIC_AUDIT_RESULT_R09.md",
+    "scope": "R09.0 source, architecture, visibility, quality, storage, renderer, workflow and film/VR audit; proposals only, no production or acceptance changes",
+    "latest_release": "R08B",
+    "rollback": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
+    "start_control": "PASS branch, exact parent, four raw Git release hashes, manager hash, local documentation check with LF checkout",
+    "drive_readback": {
+      "scope": "Read actual contents, match bytes and SHA256; R08A ZIP CRC verified and native.json and existing images inspected. No new native rendering. Latest relevant folder results and modified-time search indicate no later relevant proof; live phone state not checked.",
+      "rechecked_manager_reports": "r08b_browser_release.manager_evidence_20261216.reports (both reports)",
+      "additional_report": {
+        "name": "CC6_BROWSER_UPDATE_R01_20261216T194747Z_059ff425.json",
+        "drive_id": "1x0wvuvNYSQZYBF90MvUdUuJAKpiG7-LL",
+        "bytes": 653,
+        "sha256": "080e233ebac17634fc4cd243e5d072ad732def7cd0f9713a404432ec7e52dcc4",
+        "status": "PASS server health only, start R07E",
+        "git": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3"
+      },
+      "native_r08a": {
+        "drive_id": "1D7TIIlqJpHWb2qAduRD6FdrcWlt0hb-r",
+        "bytes": 5478691,
+        "sha256": "92f482bbf9d7c2a8a5777d0e1c10126578301e6307ba9c8137be0cae54ff34bf",
+        "git": "e5aae1af9532a86eadcb2a3b6ad4fec25d578f47",
+        "crc": "PASS",
+        "load_and_visible_frame_readback": "PASS historical native reports, both backends",
+        "visual": "PROJECT_FAIL dark vegetation cards; recognizable square world boundary; spots pair INCONCLUSIVE different dimensions",
+        "mesh_triangles": 1245465,
+        "groen_vegetation_triangles": 2584012,
+        "native_r08b": "NOT_RUN"
+      },
+      "local_restore_report": {
+        "drive_id": "1gZfVmlExK1tDT2fDAC_ocROQiJ4vwT6B",
+        "bytes": 150308,
+        "sha256": "8938edf3156212747f0a4fa1f72090b33234585c477bb6eb41b96ac82d0dd897",
+        "readback": "PASS actual report contents and SHA256; soundtrack local existing/PASS according to historical report",
+        "soundtrack_local": "assets/audio/muziek.mp3",
+        "soundtrack_sha256": "10c0749c183ddb3aded20a87119da5a20f7ba29da762d4af101c46a0cff38e86",
+        "soundtrack_byte_readback_and_duration": "NOT_RUN"
+      },
+      "permissions_observation": "Three inspected Drive evidence metadata records have anyone-with-link writer permission; no evidence alteration, no access change performed. Owner decision pending."
+    },
+    "local_environment": {
+      "platform": "Windows 10 PowerShell",
+      "node": "22.17.1",
+      "python": "3.12.10",
+      "initial_checkout": "Hash checks failed due to global Git CRLF conversion; raw Git blob hashes match manifest; not production defect",
+      "lf_checkout_documentation": "PASS",
+      "render": "NOT_RUN; existing chatrender block, no new probe"
+    },
+    "technical_references": "Official Babylon, Chrome, GDAL, Web APIs and Google Spatial Media links in audit section 10; current docs are not proof for pinned runtime/device.",
+    "status": "Audit performed, proposals B1-B5 await explicit decisions; no architecture, release pointer, product decision, asset or final acceptance change."
   }
 }
