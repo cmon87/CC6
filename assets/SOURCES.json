@@ -2131,12 +2131,12 @@
       "original_release_hashes": "4/4 PASS",
       "javascript_syntax": "PASS",
       "installer_python_syntax": "PASS",
-      "full_server_python_compile": "NOT_RUN",
+      "full_server_python_compile": "PASS native manager stage and launch",
       "historical_source_restore": "NOT_RUN native",
-      "manager_activation": "INCONCLUSIVE old release; fixed candidate NOT_RUN",
-      "live_rclone": "NOT_RUN",
-      "native_gpu": "NOT_RUN",
-      "visual": "NOT_RUN"
+      "manager_activation": "PASS corrected release",
+      "live_rclone": "PASS corrected release preflight; no separate transfer measurement",
+      "native_gpu": "PASS existing region only; pilot NOT_RUN",
+      "visual": "regional screenshot inspected; no final acceptance"
     },
     "browser_release": {
       "revision": "R07E",
@@ -2156,14 +2156,111 @@
     "regional_detail": "NOT_RUN",
     "production": "INCONCLUSIVE",
     "transport_fix": {
-      "status": "candidate",
+      "status": "PASS native install",
       "base_ref": "c14bb47b0b10f3916d1f473ab81b2404ce5fb63c",
       "log_drive_id": "1Y7hCfTPJpUTFhuKPdRUdbb1WMMi4iIst",
       "cause": "PROJECT_FAIL: copyto single-file filter --max-size",
       "replacement": "--max-transfer 16Mi --cutoff-mode HARD",
       "tests": "7/7 local mocked fixtures PASS",
-      "live_rclone": "NOT_RUN",
-      "native": "NOT_RUN"
+      "live_rclone": "PASS inferred from successful release preflight and asset hash checks; no standalone command log",
+      "native": "PASS"
+    },
+    "native_review": {
+      "installed_ref": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
+      "install_report_drive_id": "1-IhkxbYr6ypP2Q80eRJXZAXPOJ3LYR1h",
+      "previous_ref": "4ece05e74f38aa1747fe7a5ed25e94a65757dce0",
+      "status": "PASS local health and region backend regression",
+      "region": {
+        "world": "region",
+        "mesh_sha256": "adc1f9c866a7f7e64ad72e8421f4ef42b4f866143dbf551184e71f47d30fe9e8",
+        "triangles": 228300,
+        "meshes": 49,
+        "webgpu": "PASS",
+        "webgl2": "PASS",
+        "screenshot_hashes": "3/3 PASS",
+        "report_drive_ids": [
+          "1l9UJPWIyTVx67JxPO3qUzs0WKZCBvpg5",
+          "1fbIM8kxRkTYbSeubXSw4etWdcOPKWfQ1",
+          "1cbUBK6fXR8IBggohQXwVQOwOzkbjkcq2"
+        ],
+        "scope": "visible frame/readback existing region only"
+      },
+      "pilot": "NOT_RUN",
+      "performance": "NOT_RUN",
+      "final_visual": "NOT_RUN"
     }
+  },
+  "r07f_regional_index": {
+    "status": "PASS index scope only",
+    "base_ref": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
+    "scope": "source and job planning index; production, solver, edge reconciliation NOT_RUN",
+    "bbox_rd": [
+      113000,
+      481000,
+      120000,
+      488000
+    ],
+    "group_m": 200,
+    "owner_m": 100,
+    "halos_m": [
+      60,
+      100,
+      150
+    ],
+    "scripts": {
+      "tools/region_index_r07.py": {
+        "sha256": "2ba91c05683805bc34ff4180d276e25ef53679cb9b3b79a8bf768099dca9aa7e",
+        "git_blob": "c7bdfa81eaf5690e45d2c02724018c3cda2b5382"
+      },
+      "tools/validate_region_index_r07.py": {
+        "sha256": "0f8f6d4412181b8bff833533f51db187dc3a546de025dbae494a363922455f74",
+        "git_blob": "09626524bfcf65952b628471db8b572da2319168"
+      }
+    },
+    "index": {
+      "drive_id": "1eZc8robCeffv20j2tneEw8KEIjagMu47",
+      "path": "drive:CC6/backup/derived/geodata/R07_INDEX/CC6_REGIONAL_INDEX_0b06a38.json.gz",
+      "bytes": 9417208,
+      "sha256": "7aa738ebb1d0d5eceec6ac4c8e057d345ddc0b5031085adcdbc02289b28a498f",
+      "drive_metadata": "PASS"
+    },
+    "evidence": {
+      "drive_id": "1ZjCRq5umSx-uc-7-olI_SevYQL-NVn0R",
+      "path": "drive:CC6/evidence/CC6_R07_REGIONAL_INDEX_PROOF_0b06a38.zip",
+      "bytes": 18461,
+      "sha256": "3d87532ff4d590b0e81e47c38b860c0d53c558989d98a9a6acea6011f3d6f524",
+      "report_sha256": "b1efbe1bb28dfaf6e7d59de4f90ad0c5f4597ebef692109bb22727aee2aa2b48",
+      "validation_sha256": "423e92e26e20ead8d6fe63ed738c851f10cabc210ce0ed4e3efb2f573f11812c",
+      "native_review_sha256": "894c5cfeab4ef717cd75cfcc4c513f6a326c464cebbda4f0754448e0a1f936a7",
+      "zip_crc": "PASS",
+      "drive_metadata": "PASS"
+    },
+    "counts": {
+      "pand": 63022,
+      "waterdeel": 2289,
+      "groups": 1225,
+      "children": 4900,
+      "edges": 2380,
+      "assigned_once": 62831,
+      "owner_outside": 191,
+      "footprint_region_cross": 388,
+      "footprint_bbox_cross_100m": 11672,
+      "footprint_bbox_cross_200m": 6423,
+      "extent_gt_150": 2,
+      "dispositions": {
+        "INDEXED": 62632,
+        "DEFERRED_REGION_EDGE": 197,
+        "DEFERRED_OWNER_OUTSIDE": 191,
+        "DEFERRED_EXTENT_GT_150M": 2
+      },
+      "edge_context_groups": 136,
+      "interior_not_run": 1089,
+      "source_dependency_references": 6627
+    },
+    "validation": "5/5 fixtures and full independent readback PASS",
+    "group_execution": "NOT_RUN",
+    "cross_group_reconciliation": "NOT_RUN",
+    "native": "NOT_RUN",
+    "browser_release": "R07E unchanged"
   }
 }
