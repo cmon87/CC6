@@ -1187,7 +1187,7 @@
     }
   },
   "regional_sources_r06": {
-    "status": "PARTIAL_NATIVE_100_OF_147_BACKUP_PASS",
+    "status": "PASS_NATIVE_147_OF_147_ACQUISITION_BGT_COVERAGE_OPEN",
     "parent_git_ref": "267fe697cdede49334bd35d1979450d8af2080fe",
     "path": "labs/babylon_geo_r06",
     "source": "labs/regional_sources_r06/source.py",
@@ -1247,17 +1247,46 @@
     },
     "scope": "acquisition only; R05 GLB remains unchanged, no BGT/DSM geometry or interpolation yet",
     "native_evidence": {
+      "report": "CC6_REGION_SOURCES_R06_20261216T022209Z_5ff0c8de.json.gz",
+      "drive_id": "1j4xR_zaHa3Gy9zrlNixEDDB4NkPXpyho",
+      "sha256": "4fdc9bade1d02b5aa33fce828301e9957d2316fa4c57802f9c3764f799eab2c4",
+      "script_sha256": "a8f8d730deb4d79980a7efb4851d52f049fa05ff40012d9aeb52fd33b00fa77d",
+      "status": "PASS",
+      "source_coverage": "INCONCLUSIVE",
+      "completed": 147,
+      "expected": 147,
+      "unique_tile_kind_pairs": 147,
+      "counts": {
+        "pand": 49,
+        "waterdeel": 49,
+        "DSM": 49
+      },
+      "coverage": {
+        "pand": "49 INCONCLUSIVE",
+        "waterdeel": "49 INCONCLUSIVE",
+        "DSM": "49 PASS"
+      },
+      "errors": [],
+      "backup": "PASS reported; 147 layer folders independently counted",
+      "bytes": 309035783,
+      "free_bytes": 57944797184,
+      "raw_record_sums_with_cross_tile_duplicates": {
+        "pand": 80385,
+        "waterdeel": 6436
+      },
+      "active_record_sums_with_cross_tile_duplicates": {
+        "pand": 64147,
+        "waterdeel": 2643
+      },
+      "bgt_source_total": "null on all 98 layers",
       "install": {
-        "drive_id": "1mv-hlkKvAG7qZu5XgUUyQEvcbrEHaBZZ",
-        "sha256": "0a6a4656354b2d7567e46a83cea2270757daae4e4e70d5cca56c56930e0c3e62",
-        "ref": "6f371eaa9306823c54961de63c593be65555d70f",
+        "drive_id": "1x-cmZZA80OHu1Zj21SusBS35hdPoRiOy",
+        "sha256": "8027b212ef0790bf04f04887a7ad579420e4e896738deede73317af61e484194",
+        "ref": "4ece05e74f38aa1747fe7a5ed25e94a65757dce0",
+        "revision": "R06C",
         "status": "PASS"
       },
-      "user_error": "Regiostatus niet bevestigd / Error: Ongeldige regiostatus / 0 / 147 lagen",
-      "actual_native_http_payload": "NOT_CAPTURED",
-      "root_cause": "INCONCLUSIVE; original server detail_init with actual R05 asset gives valid 0/147 locally",
-      "source_acquisition": "NOT_RUN_OR_NOT_EVIDENCED",
-      "drive_source_folder": "not found"
+      "independent_payload_validation": "report decoded and folder inventory checked; individual R06 payloads not all independently decoded"
     },
     "partial_report": {
       "report_id": "1CJ4fnMUgzNP9Aub74WdbH8WGF7l_1iKm",
@@ -1372,7 +1401,7 @@
     }
   },
   "regional_status_r06c": {
-    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "status": "PASS_NATIVE_INSTALL_AND_147_SOURCE_ACQUISITION",
     "parent_git_ref": "b6dfa8a51dd5e8030584cf93b2772f46b05ee6b1",
     "path": "labs/babylon_geo_r06c",
     "sha256": {
@@ -1405,8 +1434,68 @@
     "tests": {
       "python": "14/14 PASS actual loopback HTTP and real R05 asset; native 100 receipt inventory replay, mocked sources/Drive, bounded retry and tile-local failure isolation",
       "js": "14/14 mockflows PASS",
-      "native": "NOT_RUN"
+      "native": "PASS acquisition and backup; BGT coverage INCONCLUSIVE"
     },
-    "scope": "recover missing water; preserve cached layers and full geometry; no asset/renderer changes"
+    "scope": "recover missing water; preserve cached layers and full geometry; no asset/renderer changes",
+    "native_evidence": {
+      "report": "CC6_REGION_SOURCES_R06_20261216T022209Z_5ff0c8de.json.gz",
+      "drive_id": "1j4xR_zaHa3Gy9zrlNixEDDB4NkPXpyho",
+      "sha256": "4fdc9bade1d02b5aa33fce828301e9957d2316fa4c57802f9c3764f799eab2c4",
+      "script_sha256": "a8f8d730deb4d79980a7efb4851d52f049fa05ff40012d9aeb52fd33b00fa77d",
+      "status": "PASS",
+      "source_coverage": "INCONCLUSIVE",
+      "completed": 147,
+      "expected": 147,
+      "unique_tile_kind_pairs": 147,
+      "counts": {
+        "pand": 49,
+        "waterdeel": 49,
+        "DSM": 49
+      },
+      "coverage": {
+        "pand": "49 INCONCLUSIVE",
+        "waterdeel": "49 INCONCLUSIVE",
+        "DSM": "49 PASS"
+      },
+      "errors": [],
+      "backup": "PASS reported; 147 layer folders independently counted",
+      "bytes": 309035783,
+      "free_bytes": 57944797184,
+      "raw_record_sums_with_cross_tile_duplicates": {
+        "pand": 80385,
+        "waterdeel": 6436
+      },
+      "active_record_sums_with_cross_tile_duplicates": {
+        "pand": 64147,
+        "waterdeel": 2643
+      },
+      "bgt_source_total": "null on all 98 layers",
+      "install": {
+        "drive_id": "1x-cmZZA80OHu1Zj21SusBS35hdPoRiOy",
+        "sha256": "8027b212ef0790bf04f04887a7ad579420e4e896738deede73317af61e484194",
+        "ref": "4ece05e74f38aa1747fe7a5ed25e94a65757dce0",
+        "revision": "R06C",
+        "status": "PASS"
+      },
+      "independent_payload_validation": "report decoded and folder inventory checked; individual R06 payloads not all independently decoded"
+    }
+  },
+  "bgt_coverage_r07": {
+    "status": "INCONCLUSIVE",
+    "priority": "mandatory next gate before geographic production geometry",
+    "base_ref": "4ece05e74f38aa1747fe7a5ed25e94a65757dce0",
+    "source_path": "drive:CC6/backup/derived/geodata/R06_SOURCES",
+    "report_id": "1j4xR_zaHa3Gy9zrlNixEDDB4NkPXpyho",
+    "report_sha256": "4fdc9bade1d02b5aa33fce828301e9957d2316fa4c57802f9c3764f799eab2c4",
+    "scope": "49 km2 BGT pand and waterdeel, verify completeness and consistency without discarding history",
+    "criteria": [
+      "exact local/Drive receipts and source payload hashes",
+      "pagination and current-record predicate checked",
+      "deduplicate cross-tile records by stable identity and version; resolve conflicts, retain history",
+      "independent authoritative comparison of same geometry scope and comparable snapshot; compare ID sets and discrepancies, not merely counts",
+      "topology/CRS and boundary coverage; explicitly classify unresolved discrepancies",
+      "no PASS on absent numberMatched alone; if authoritative comparison unavailable retain INCONCLUSIVE"
+    ],
+    "implementation": "NOT_RUN"
   }
 }
