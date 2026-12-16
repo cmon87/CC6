@@ -1,0 +1,20 @@
+# CC6 bewijshistorie
+
+Historische revisies zijn geen actuele opdrachten. De oorspronkelijke inhoud vóór documentatieconsolidatie is integraal opgeslagen in Git op vaste commit `8320ec1900e297a92575cbd8e8094954cdd63e80`. Geen dubbele tekstarchieven, geen herschrijven van geschiedenis; open de betreffende vastgepinde bron uitsluitend bij een concrete vraag of wijziging.
+
+- [README.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/README.md)
+- [AGENTS.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/AGENTS.md)
+- [docs/DECISIONS.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/DECISIONS.md)
+- [docs/STATUS.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/STATUS.md)
+- [docs/EXECUTION_PLAN.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/EXECUTION_PLAN.md)
+- [docs/HANDOFF.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/HANDOFF.md)
+- [docs/MIGRATION.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/MIGRATION.md)
+- [docs/PARALLEL_WORK_R01.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/PARALLEL_WORK_R01.md)
+- [docs/CONSISTENCY_AUDIT_R01.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/CONSISTENCY_AUDIT_R01.md)
+- [docs/SOURCE_AUDIT.md](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/docs/SOURCE_AUDIT.md)
+- [assets/SOURCES.json](https://github.com/cmon87/CC6/blob/8320ec1900e297a92575cbd8e8094954cdd63e80/assets/SOURCES.json)
+- [Oudere status vóór REGIE 15 december](STATUS_BEFORE_REGIE_20261215.md)
+- [Historische R01 audit](../CONSISTENCY_AUDIT_R01.md)
+
+## Documentatieaudit 16 december 2026
+Basis 8320ec1900e297a92575cbd8e8094954cdd63e80. Geconstateerd: oude parallelle GEO/WATER volgorde; migratie- en lokale duplicaatacceptatie onduidelijk; parallelle labgrenzen; verouderde Babylon selectie, README en migratiefase; historische instructies verspreid over drie lange documenten; vier-bestandenlimiet browsermanager bij toekomstige modularisering. Actuele documenten herschikt, oorspronkelijke tekst ongewijzigd in Git historie. Bestaande productbesluiten en numerieke/technische gates blijven gelden. Per gescopeerde duplicaatbatch acceptatie verduidelijkt, geen totale migratieacceptatie. Actuele release, runtime, bronbestanden en bewijsarchieven niet gewijzigd. Automatische controle beperkt tot structurele consistentie en lokale releasehashes; geen GPU/Drive/semantische totaalacceptatie.

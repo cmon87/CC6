@@ -1,6 +1,6 @@
 # CC6 bron- en objectaudit R00 — 2026-12-15
 
-Productkeuzes: docs/DECISIONS.md. Werkwijze: AGENTS.md. Dit is een technische uitwerking, geen geaccepteerde dataset. RD EPSG:28992, bbox [113000,481000,120000,488000], 49 km²; buitengebied later afhankelijk van route en zichtafstand.
+Productkeuzes: docs/DECISIONS.md. Werkwijze: AGENTS.md. Dit is een blijvend technisch broncontract met historische bronproeven, geen geaccepteerde dataset of opdracht tot integrale nieuwe acquisitie. RD EPSG:28992, bbox [113000,481000,120000,488000], 49 km²; buitengebied later afhankelijk van route en zichtafstand.
 
 ## Doel en toetsbare criteria
 - Bronaudit per objectcategorie, niet alleen per aanwezige tegel. Vectorobjecten hebben geen vaste pixelresolutie. Bewaar originele geometrie, bron-ID, actuele versie/datum, attributen, CRS en licentie; geen vector-tiles of WMS als primaire objectbron. Maak verschillen tussen geregistreerd, afgeleid en artistiek toegevoegd expliciet.
@@ -23,7 +23,7 @@ Productkeuzes: docs/DECISIONS.md. Werkwijze: AGENTS.md. Dit is een technische ui
 | Individuele bomen | Amsterdam openbare stamgegevens (locatie, soort, actuele hoogteklasse, stamdiameterklasse, opkroonhoogte) | BGT vegetatieobject punt/lijn/vlak, CIR/CHM. Groeiplaatsboom vereist FP/MDW; niet gebruiken zonder autorisatie. Ook particuliere bomen reconstrueren uit beelden/hoogte |
 | Dakinstallaties, overkappingen, kleine gebouwen | BGT gebouwinstallatie/overigbouwwerk, BAG/3DBAG | RGB, DSM, gericht modelleren |
 | Materialen | RGB/CIR 5 cm 2026, BGT verharding/vegetatie, beheerobjecten | Winterse reconstructie en materiaalkaarten; RGB bevat geen nachtlichtmeting |
-| OSM | Volledige regionale PBF-extractie met tags, nodes/ways/relations waar nodig | Geofabrik Noord-Holland PBF, lokaal afsnijden met Osmium; controle provinciegrens, ODbL. Geen beperkte Overpass-tagselectie als vervanging voor bronextract |
+| OSM | Indien aantoonbaar nodig: volledige extractie van de relevante scope met tags, nodes/ways/relations | Geofabrik Noord-Holland PBF, lokaal afsnijden met Osmium; controle provinciegrens, ODbL. Geen beperkte Overpass-tagselectie als vervanging voor bronextract |
 
 ## Officiële documentatie gecontroleerd
 - BGT catalogus: https://api.pdok.nl/kadaster/bgt/ogc/v1/collections?f=html ; oudere route https://api.pdok.nl/lv/bgt/ogc/v1/collections?f=html . BGT paal bevat lichtmast, straatmeubilair bevat lichtpunt; mast is andere klasse (o.a. bovenleiding). Historische collecties niet als actueel tellen. Bulkdownload: https://app.pdok.nl/lv/bgt/download-viewer/
@@ -36,5 +36,7 @@ Productkeuzes: docs/DECISIONS.md. Werkwijze: AGENTS.md. Dit is een technische ui
 - Beheerobjecten: https://api.data.amsterdam.nl/v1/wfs/objectenopenbareruimte/ ; groenobjecten, terreindeel, hekken, roosters, waterobjecten, afvalbakken.
 - OSM: https://download.geofabrik.de/europe/netherlands/noord-holland.html ; provincie-extract, geen gegarandeerde volledigheid op straatniveau.
 
-## Uitgevoerde bronproeven en vervolg
+## Historische bronproeven R00–R03 (niet actuele status)
 R00: 49 BGT collecties ontdekt, 40 samples PASS, BAG sample PASS, 8 gemeentelijke samples PASS. Aantallen uit hits zijn geen bewijs fysieke volledigheid. R01: 5291 gemeentelijke lamprecords, dekking PASS t.o.v. gemelde hits, bron-ID INCONCLUSIVE. R02: eigen snapshot-ID's; BGT paal/straatmeubilair verzameld, onafhankelijke totaaltelling INCONCLUSIVE. R03: historische versies gefilterd in deze twee lagen; selectie PASS; fysieke volledigheid INCONCLUSIVE. Actuele feiten in STATUS en SOURCES. Voor overige BGT-lagen eerst schema en actuele selectie verifiëren. OSM nog NOT_RUN. Volledige ingest voor andere bronnen pas vanuit pilotbehoefte. Zie EXECUTION_PLAN.
+
+Actuele bronidentiteit, dekking, risico's en prioriteit uitsluitend in STATUS, SOURCES en EXECUTION_PLAN. R07 onafhankelijke BGT vergelijking beperkt tot pand/waterdeel binnen regionale bbox; niet herhalen zonder relevante wijziging. Alleen gerichte aanvulling wanneer bestaande bronnen niet volstaan voor plaatsing, beeld of export.

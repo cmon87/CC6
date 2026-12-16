@@ -1,14 +1,18 @@
-# Migratie R00
-Doel: geen bulkimport; lokale actieve assets, Drive fallback. Fase 1 uitsluitend inventarisatie.
+# CC6 migratie en opslag
+
+AGENTS en DECISIONS zijn leidend; actuele voortgang en acceptatie in STATUS. Migratie is geen nieuwe inventarisatiefase: bronfundament en pilot vergevorderd, volledige productie-/migratieacceptatie niet aangetoond. Geen algemene bronronde of bulkimport.
+
 ## Classificatie
-BEHOUDEN: soundtrack, route/tijdlijn als bron, relevante RADION-modellen, originele RGB/CIR, geselecteerde SFX/VFX, bruikbare geodata, D2-simulatie als referentie.
-VERBETEREN: terrain, wintergrond, bossages/bomen, Nederlandse gevels, licht/atmosfeer, RADION, camera/tijdlijn, destructie/audio. Alleen na inspectie en bewijs.
-VERVANGEN: ruimteschipselectie incl. D1/D2-mesh, rendererarchitectuur, UI, oude werkprocessen; cockpitfase vervalt.
-ARCHIVEREN: unieke niet-actieve bronnen, oude labs/renders, oude cockpit en schepen als referentie; geen actieve CC6-afhankelijkheid.
-VERWIJDEREN: alleen geverifieerde duplicaten en niet-benodigde lokale bestanden na acceptatie en veilig herstel. Geen beslissingen op bestandsnaam alleen.
-## Lokale layout
-Documents/CC6/{assets,geodata,generated,exports,cache,evidence,profiles}; Git ~/CC6. Assets per categorie, manifest met SHA256/bytes/bron/licentie/lokale relatieve locatie/Drive herstelpad.
-## Gates
-A inventaris lokale kandidaten en Drive CC5, markeer ontbrekende toegang; B exacte bronselectie en hash per gekozen bestand, coverage, afhankelijkheden/licentie; C ruimtecontrole (30 GB + tijdelijke behoefte), back-upcheck, conflictvrije overdracht; D bron/doel hash, herstelproef, minimale native basisomgeving; E migratierapport en acceptatie; F afzonderlijke opruimactie. F nooit voor E. Geen rclone sync of bulkdelete.
-## Inventarisatie
-tools/inventory.py scant projectgerichte locaties en Drive CC5; geen bronbestanden wijzigen, geen grote inhoud downloaden of hashen in fase A. Extra locaties kunnen later expliciet worden meegegeven. Rapport gzip in Documents/CC6/evidence, poging tot upload naar drive:CC6/evidence. Beschouw ongelezen locaties en mislukte Drive-listing als onvolledig. Hashen van geselecteerde data pas na selectie, tenzij bestaand geverifieerd manifest bruikbaar.
+BEHOUDEN: soundtrack, route/tijdlijn als bron, relevante RADION-modellen, originele RGB/CIR, geselecteerde SFX/VFX, geodata en D2-simulatie als referentie.
+VERBETEREN: terrein, wintergrond, bossages/bomen, Nederlandse gevels, licht/atmosfeer, RADION, camera/tijdlijn, destructie/audio. Alleen na inspectie en bewijs.
+VERVANGEN: ruimteschipselectie, rendererarchitectuur, UI, oude werkprocessen; cockpitfase vervalt. Nieuwe D2 mesh wordt door Simon geleverd.
+ARCHIVEREN: unieke niet-actieve bronnen, oude labs/renders, cockpit en schepen als referentie; geen actieve legacy-afhankelijkheid.
+VERWIJDEREN: alleen expliciet gescopeerde aantoonbaar overbodige lokale bestanden conform AGENTS.
+
+## Layout
+Git ~/CC6 (privé Termux). Actieve grote bestanden Documents/CC6: assets, geodata, derived, generated, exports, cache, evidence, profiles en bestaande geregistreerde subpaden. Geen padwijzigingen zonder manifest/afhankelijkheidscontrole. Canonieke originele luchtfoto's in geodata/PDOK_2026_ORIGINEEL. Drive back-up en herstel, niet runtime. Manifest met SHA256, bytes, bron, rechten, lokale locatie en herstelpad; bescherm historische CC5 Drive herstelpaden.
+
+## Gates per overdracht
+Inventaris → classificatie/bronselectie → ruimtecontrole (minimumreserve in config/region_r01.json plus tijdelijke behoefte) → conflictvrije overdracht → byte/hashcheck → duurzame back-up en herstelproef → acceptatie van gescopeerde overdracht → expliciete lokale opruiming. Geen rclone sync of bulkdelete. Geen naamgebaseerde verwijdering. Voor een duplicaat binnen CC6 mag een afzonderlijke overdracht/duplicaatbatch worden geaccepteerd zonder volledige projectacceptatie; alle per-bestand controles blijven verplicht. Bescherm originele assets, unieke bestanden, actieve runtime, huidige bewijsbestanden en rollback; oudere lokale bewijskopie alleen bij expliciete scope en bewezen identieke duurzame kopie. Verwijder CC5.1 als geheel pas na volledige migratieacceptatie, back-up en herstelcontrole. Geen algemene automatische opruiming.
+
+Gebruik bestaande inventarisrapporten, SOURCE_AUDIT en SOURCES; tools/inventory.py is historische eenmalige inventarisatie, geen verplichte herhaling. Ongelezen locaties en mislukte listings blijven onzeker. Native cleanup R01/R02 status uitsluitend in STATUS/SOURCES. Dit document verandert geen bestanden op de telefoon.

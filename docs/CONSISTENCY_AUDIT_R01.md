@@ -1,4 +1,6 @@
 # CC6 consistentieaudit R01 — 2026-12-15
+**Historische audit.** Alleen onderbouwing van eerdere afwijkingen en ontwerpafhankelijkheden; oude eerstvolgende handelingen vervallen. Actuele feiten in STATUS, gates in EXECUTION_PLAN en actuele documentaudit in docs/history/INDEX.md.
+
 Basis: kandidaatcommit 8946a2282c13b9ab6631b33c395db4f933e0d47a, AGENTS, DECISIONS (12 keuzes), EXECUTION_PLAN, MIGRATION, SOURCE_AUDIT, STATUS, SOURCES, belangrijke scripts; negen gzip-rapporten daadwerkelijk gedecodeerd, D2 bundle.json gecontroleerd. Geen nieuwe renderer aanwezig. Geen nieuwe native tests. Productkeuzes ongewijzigd.
 
 ## Aangetoonde document-/implementatieverschillen

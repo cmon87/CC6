@@ -3097,5 +3097,21 @@
     "plan": "docs/EXECUTION_PLAN.md current priority",
     "product_scope": "unchanged",
     "native": "NOT_RUN documentation batch"
+  },
+  "documentation_consolidation_20261216": {
+    "parent_git": "8320ec1900e297a92575cbd8e8094954cdd63e80",
+    "scope": "documentation and local checker only",
+    "history": "docs/history/INDEX.md",
+    "runtime": "unchanged",
+    "checker": "tools/validate_documentation.cjs",
+    "source_records": "all pre-existing entries unchanged",
+    "native": "NOT_RUN",
+    "cleanup_r02": "INCONCLUSIVE no received report",
+    "validation": {
+      "scope": "exact checker core executed against staged repository text, 4 actual release SHA256 values verified independently, 13 negative regressions passed",
+      "status": "PASS",
+      "environment": "V8 connector; Node filesystem CLI NOT_RUN",
+      "command": "node tools/validate_documentation.cjs --self-test"
+    }
   }
 }
