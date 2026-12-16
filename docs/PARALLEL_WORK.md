@@ -4,8 +4,8 @@ Lees AGENTS, DECISIONS, STATUS en EXECUTION_PLAN. Dit document verdeelt eigenaar
 
 | Werkstroom | Eigenaarschap | Eerstvolgend resultaat |
 |---|---|---|
-| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | Geïntegreerde wereld volgens actuele mijlpaal, inclusief waterpeilen volgens DECISIONS, terreinaansluiting, geo-objecten, herstelcontract, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
-| Architectural Building Factory | Afzonderlijke afgebakende modelproductie; Drive CC6/Architectural_Building_Factory | Benodigde Nederlandse typologieën en bijzondere modellen, geverifieerde schaal/footprint/pivot, versie en rechten. Geen centrale plaatsing of runtimewijziging. |
+| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | Strategische audit R09.0 en daarna centrale integratie volgens de vastgelegde uitvoeringsvolgorde. Behoud bronbasis, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
+| Architectural Building Factory | Afzonderlijke afgebakende modelproductie; Drive CC6/Architectural_Building_Factory | Simon levert gebouwmodellen later. Alleen onafhankelijke benodigde modellevering, geverifieerde schaal/footprint/pivot, versie en rechten, gekoppeld via de bestaande CC6/BAG/BGT sleutels. Geen centrale plaatsing of runtimewijziging. |
 | Facade & Lighting Lab | cmon87/CC6-Facade-Lab, candidate/lab | Gevels, glas, ramen, interieur, verlichting, gedeelde materialen en catalogus; compatibele assetlevering. Geen parallelle centrale runtimewijziging. |
 | CHOREO | labs/choreography_r01 of expliciet afgebakende opvolger | Onafhankelijke route-, zichtlijn-, camera- en soundtrackanalyse. Behoud 8/8 numerieke fixture als beperkt bewijs. |
 | VR/EXPORT / audio | Afgebakende proef, neutrale scène | Vroege korte echte stereo VR180 proef, decoder/projectie/metadata, comfort, deterministische frames, audio/hoofdrotatie. |

@@ -3383,7 +3383,34 @@
     "rollback": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
     "tests": "node UI, loopback fixture, documentation, release manifest",
     "native": "NOT_RUN",
-    "manager_install": "NOT_RUN",
-    "rights": "unchanged from R08A"
+    "manager_install": "PASS local server health only; native GPU/visual NOT_RUN",
+    "rights": "unchanged from R08A",
+    "manager_evidence_20261216": {
+      "scope": "Actual report contents and metadata bytes/SHA256 verified against Drive; manager SHA256 matches pinned Git file. No GPU or visual acceptance.",
+      "reports": [
+        {
+          "name": "CC6_BROWSER_UPDATE_R01_20261216T225810Z_4a5d91f2.json",
+          "drive_id": "1EQ7843O58SV8KqDuKCJVSq0BEkiyH6vn",
+          "sha256": "9dd70efb8eb9f34833250981a00791edfc5cef356b2e58810471cdd06b1c41fa",
+          "bytes": 653,
+          "action": "start",
+          "status": "PASS",
+          "revision": "R07E",
+          "git": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3"
+        },
+        {
+          "name": "CC6_BROWSER_UPDATE_R01_20261216T225822Z_1e1dc846.json",
+          "drive_id": "1r1u8KvVnIaFpMjuvg1DijcTKwoiDplg3",
+          "sha256": "cdc7c237b92dc9d6a55afd6108dd25e97ac7491fa0f6c8191260bbe48757c980",
+          "bytes": 655,
+          "action": "install",
+          "status": "PASS",
+          "revision": "R08B",
+          "git": "118ffef39369920f01a9cf09f0faf1775d3918a4",
+          "previous": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3"
+        }
+      ],
+      "manager_sha256": "29e00f6a7d6a1255b3a505ae8a4e3538c422c1b9963b1386e7a1f22bb1ce6a8d"
+    }
   }
 }

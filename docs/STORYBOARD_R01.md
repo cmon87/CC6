@@ -33,4 +33,4 @@ CC5.1 vastgepinde referentie: commit 31adfd94c91cfa845e84c31d5ac4f09c08b3981f, l
 
 ## Open
 
-Exacte start/doorbraakhoogte, eerste zicht op RADION, wolkenopbouw, posities D1/D2, hoogte- en snelheidsprofiel, aantal gewone inhaalacties, near-miss-afstanden, finale hoogte/straal/aantal rondes, timing en camera. De gebruiker hoeft deze nu niet allemaal te kiezen. Geografische rasterpilot onafhankelijk voortzetten; volledige routegebonden detaillering en buitengebied pas vastleggen na dekkingstoets van de nieuwe route.
+Start rond 5 km volgens het aanvullende zonebesluit; exacte doorbraakhoogte, eerste zicht op RADION, wolkenopbouw, posities D1/D2, hoogte- en snelheidsprofiel, aantal gewone inhaalacties, near-miss-afstanden, finale hoogte/straal/aantal rondes, timing en camera. De gebruiker hoeft deze nu niet allemaal te kiezen. Gebruik de goedgekeurde detailzones uit DECISIONS als uitgangspunt voor de R09.0 zichtanalyse. Geen nieuwe geografische rasterpilot. Toets cirkel, zichtlijnen, 180° stereodekking en horizon voordat de nieuwe detailpipeline wordt vastgelegd.

@@ -4,7 +4,7 @@ Alle 12 rondes ingevuld door Simon. Dit document beschrijft de productkeuzes; AG
 ## 1 Projectdoel
 Reguliere film en VR vanuit één project; third person; vaste vliegroute, vrij rondkijken binnen VR-opname; bestaande verhaallijn cinematografisch verbeteren; maximale definitieve beeldkwaliteit ongeacht rendertijd.
 ## 2 Wereld
-7 × 7 km centraal (49 km²); totale wereld afhankelijk van route, hoogte en zichtafstand; visuele overtuiging boven geografische exactheid; hoogste detail langs route/RADION, geleidelijke afbouw; winternacht met plaatselijke sneeuw; bewezen terrein behouden waar zinvol, opnieuw opbouwen bij betere bronnen.
+Wereld en detailzones volgens het aanvullende besluit van 17 december 2026; 49 km² bestaande bronbasis blijft behouden. Visuele overtuiging boven geografische exactheid; winternacht met plaatselijke sneeuw; bewezen terrein behouden waar zinvol, opnieuw opbouwen bij betere bronnen.
 ## 3 Geodata
 5 cm RGB als bron voor winterse grondtextures; CIR + AHN + BGT voor vegetatiedetectie; alleen relevante actuele bruikbare bronnen; GDAL centrale offline voorbewerking buiten Babylon; natuurlijke vegetatievariatie en realistische hoogtes; AI voor materiaal, sneeuw, details en analyse met kwaliteitscontrole; actieve bronnen lokaal, overige op Drive.
 ## 4 Modellen
@@ -27,7 +27,7 @@ Centrale regie, gedeelde status, gespecialiseerde uitvoerders; dynamisch ChatGPT
 Main geaccepteerd, één integratiekandidaat; AGENTS gezaghebbend; project- en moduleversies gekoppeld aan commit; promotie na acceptatie en nodige visuele goedkeuring; regressies/rollback; Render Validation Standard; PASS/PROJECT_FAIL/ENV_BLOCKED/INCONCLUSIVE/NOT_RUN; hertest alleen relevant; Simon accepteert wezenlijke esthetiek; geen chatrenderpogingen zolang blokkade bestaat; na twee onvoldoende pogingen aanpak heroverwegen; rollback via Git/manifest/profiel; compacte status; CC3/4/5 read-only archief; migratie pas klaar na assetverificatie, back-up, hersteltest, werkende basis en rapport.
 
 ## Uitwerking door REGIE
-Git-werkmap privé Termux naast publieke Documents/CC6 assetroot; pad configureerbaar. VR180 vooraf gerenderd; 3D-realtime alleen preview/inspectie. D2-compatibiliteit expliciet testen; geen automatische overname oude mesh. 30 GB is ondergrens naast voorspelde tijdelijke ruimte. Technische uitvoering en actuele bewijsgrenzen staan in STATUS. De 7 × 7 km begrenzing staat in config/region_r01.json; dekking, native acceptatie per wijziging, exports/fps/resolutie en VR-speler blijven afzonderlijk te toetsen. Geen betaalde dienst gekozen.
+Git-werkmap privé Termux naast publieke Documents/CC6 assetroot; pad configureerbaar. VR180 vooraf gerenderd; 3D-realtime alleen preview/inspectie. D2-compatibiliteit expliciet testen; geen automatische overname oude mesh. 30 GB is ondergrens naast voorspelde tijdelijke ruimte. Technische uitvoering en actuele bewijsgrenzen staan in STATUS. De huidige 7 × 7 km bronbegrenzing staat in config/region_r01.json; dit is geen verplichte uniforme renderzone; dekking, native acceptatie per wijziging, exports/fps/resolutie en VR-speler blijven afzonderlijk te toetsen. Geen betaalde dienst gekozen.
 
 ## Aanvullend besluit Simon — D2
 Simon levert later zelf het nieuwe D2-model. De nieuwe mesh hoeft nu niet geselecteerd, gebouwd of gezocht te worden. De bestaande R36-fysica en VFX-referenties blijven bewaard; pas na ontvangst van het model wordt compatibiliteit getoetst. Dit wijzigt niet de eerdere D2-kwaliteitsdoelen of de rest van de modelkeuzes.
@@ -39,11 +39,30 @@ Simon levert later zelf het nieuwe D2-model. De nieuwe mesh hoeft nu niet gesele
 - Tijdens de steile afdaling haalt de hero dropships in. Toon meerdere herkenbare manoeuvres, bijvoorbeeld zigzaggend en rollend tussen de schepen. Twee of drie dropships krijgen een filmische near miss zonder botsing met de hero; meerdere schepen moeten tijdens het inhalen mooi en voldoende lang leesbaar in beeld zijn. Het inhalen hoeft niet snel: relatieve snelheden, afstanden, aantal overige passages en precieze choreografie volgen uit proefbeelden, niet uit vooraf gekozen maximumsnelheid.
 - Camerawerk is een wezenlijk onderdeel van deze scène: één doorlopend third-personshot, met vloeiende dynamische standpunten die de schaal, diepte, manoeuvres en nabije passages overtuigend laten zien. Hero-roll hoeft niet door de camera te worden gekopieerd; filmische framing, zichtbaarheid, botsingsvrije camera en VR180-comfort afzonderlijk toetsen. Geen definitieve camera-afstand of rolhoek gekozen.
 - Bewolking blijft een dragend onderdeel van de bestaande verhaallijn en atmosfeer: D1-onthulling, duik/doorbraak en wisselend zicht tijdens de afdaling. Exacte wolkenlagen en timing nog uitwerken. De D2-scène en bestaande audio/filmdoelen blijven behouden.
-- Geografisch gevolg: RADION en de directe aanvlieg- en cirkelzone krijgen de hoogste detailprioriteit; de centrale 7 × 7 km blijft ongewijzigd. Buitenwereld en detailzones bepalen op basis van de nieuwe route én zichtafstand tijdens afdaling/cirkelvlucht, inclusief eventuele nabijgelegen D2-crashzone. De historische V39-route is niet maatgevend voor de benodigde oostelijke uitbreiding. Geen extra bronwerving daarvoor zonder nieuwe dekkingstoets.
+- Geografisch gevolg: RADION en de directe aanvlieg- en cirkelzone krijgen de hoogste detailprioriteit; de bestaande centrale 7 × 7 km bronbasis blijft ongewijzigd. De nieuwe zonering en de zichtbaarheid van onder meer de D2-crashzone volgen het aanvullende besluit van 17 december. De historische V39-route is niet maatgevend voor de benodigde oostelijke uitbreiding. Geen extra bronwerving daarvoor zonder nieuwe dekkingstoets.
 - Het definitieve volledige storyboard is nog niet geaccepteerd. Zie docs/STORYBOARD_R01.md voor de voorlopige scène-indeling en open choreografievragen. Bovenstaande keuzes zijn leidend; oude draaiboeken zijn uitsluitend referentie.
 
 ## Aanvullend besluit Simon — water en REGIE prioriteit (16 december 2026)
 
 - Water: kies een representatieve gemiddelde stand. Gebruik beschikbare peilgegevens indien bruikbaar; anders een gecontroleerde schatting uit omgeving en oeverhoogtes, met onderlinge samenhang voor verbonden water en onderscheid tussen peilgebieden. Geen oeverhoogte of DSM als gemeten waterpeil presenteren. Leg per object waarde, NAP-referentie, methode, bron en onzekerheid vast; voorkom zichtbaar water boven land of onbedoelde gaten. Geen algemene bronronde uitsluitend voor peilen.
-- Simon heeft de verwerking van het REGIE assessment in de documentatie opgedragen. Uitvoeringsprioriteit is integratie boven verdere algemene inventarisatie. R08, R09, R10 en R11 in EXECUTION_PLAN zijn werkmijlpalen, geen wijziging van productdoel of bewijsgrenzen.
-- Behoud de volledige 49 km², hoogste detail rond RADION en langs zichtlijnen, de bestaande steile afdaling, cirkelvlucht, film en vooraf gerenderde stereo-VR180. Geen cockpitfase. D2-model volgt van Simon. Filmkwaliteit blijft leidend. Geen betaalde diensten zonder toestemming.
+- Simon heeft de verwerking van het REGIE assessment in de documentatie opgedragen. Uitvoeringsprioriteit is integratie boven verdere algemene inventarisatie. De actuele mijlpalen staan uitsluitend in EXECUTION_PLAN; werkmijlpalen wijzigen geen productdoel of bewijsgrenzen.
+- Behoud de bestaande 49 km² bronbasis, renderdetail volgens het aanvullende zonebesluit, de bestaande steile afdaling, cirkelvlucht, film en vooraf gerenderde stereo-VR180. Geen cockpitfase. D2-model volgt van Simon. Filmkwaliteit blijft leidend. Geen betaalde diensten zonder toestemming.
+
+## Aanvullend besluit Simon — zichtgestuurde wereld (17 december 2026)
+
+De afdaling begint rond 5 km hoogte. Alleen rond RADION vliegt de kijker laag. Een volledig gedetailleerde 24 × 24 km wereld is daarvoor niet nodig. Simon heeft de volgende concentrische detailverdeling rond RADION goedgekeurd. De maten zijn buitenmaten van geneste vierkanten, geen optelbare oppervlakten.
+
+| Zone | Buitenmaat | Beoogd zichtbaar detail |
+|---|---|---|
+| A | 500 × 500 m | Maximale filmkwaliteit voor de lage RADION vlucht, inclusief gebouwen, grond, vegetatie, water, infrastructuur en verlichting die in beeld komen. |
+| B | 1,5 × 1,5 km | Hoog detail voor nabije omgeving en zichtlijnen; alleen waar zichtbaar. |
+| C | 3 × 3 km | Middeldetail, vereenvoudigde vormen en gebundelde lagen. |
+| D | 7 × 7 km | Laag detail voor stadssilhouet en zicht van hoogte. |
+| E | 12 × 12 km | Zeer laag detail voor achtergrond indien zichtbaar; geen automatische nieuwe bronwerving. |
+| F | Horizon voorbij E | Atmosferische achtergrond en grote vormen, geen volledige gedetailleerde geometrie. |
+
+Kies de werkelijke LOD op basis van schermdekking, vaste route, camera, zichtafstand, wolken en stereoscopische projectie. Geen zichtbare naden, gaten of storende overgangen. Detailkern en overgang toetsen met de werkelijke cirkel, camera, beide ogen en mogelijke D2 zichtlijnen; afwijkingen van het goedgekeurde zoneconcept voorleggen. Geen geometrie- of bronverwijdering op basis van dit besluit. De 49 km² is bestaande bronbasis; 24 × 24 km was een concept, niet bewezen aanwezige brondekking. Zone E/F is geen claim van verworven data. Horizondekking aantonen bij hoge en lage beelden; gebruik waar passend een goedkope atmosferische representatie. Exacte rasterresoluties, objectbudgetten, tilegrenzen, foutenbudget en representaties volgen uit de audit en zijn nog geen geaccepteerde configuratie.
+
+Bestaande filmkwaliteit, storyboard, landschappelijke herkenbaarheid, vooraf gerenderde stereo-VR180, 30 fps film als werkdoel, S25 en opslagreserve blijven behouden. Gebouwmodellen volgen van Simon; behoud de CC6/BAG/BGT koppeling. Hero, D1 en D2 niet als deel van deze overdracht integreren.
+
+Simon wil vooraf een strategische audit van het hele project. De bestaande WebGPU primaire renderer en WebGL2 fallback blijven vooralsnog in stand. Alleen WebGPU gebruiken is een te toetsen voorstel, geen al genomen backendbesluit. Ook andere architectuurvoorstellen met gevolgen voor product, kwaliteit, acceptatie of herstel vereisen een afzonderlijk besluit. Zie EXECUTION_PLAN voor de actuele volgorde.

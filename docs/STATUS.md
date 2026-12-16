@@ -1,13 +1,13 @@
 # CC6 actuele status
 
-## Actuele regiepositie — 16 december 2026
+## Actuele regiepositie — 17 december 2026
 
-- Volgende mijlpaal: R08
+- Volgende mijlpaal: R09.0
 - Browserrelease: R08B
 - Babylon.js: 9.40.0
 - Opslagreserve: 30000000000 bytes
 
-**R08B is de browserrelease binnen R08.** Ouder 2cc0fd42886c9411dee3a75b69a9349df96fa461. [Start en bewijscriteria](WORLD_R08A.md), SOURCES.r08a_world en tools/evidence_r08a.json. De bestaande updatebeheerder leest nu de R08B releasepointer op de kandidaatbranch. Installatie op het toestel is nog niet bewezen. R07E is het bekende herstelpunt als vorige installatie. Geen main promotie.
+**R08B is de browserrelease binnen R08.** Ouder 2cc0fd42886c9411dee3a75b69a9349df96fa461. [Start en bewijscriteria](WORLD_R08A.md), SOURCES.r08a_world en tools/evidence_r08a.json. De bestaande updatebeheerder leest de R08B releasepointer op de kandidaatbranch. Het Drive installatierapport van 16 december 22:58:22 UTC is teruggelezen en matcht de Drive SHA256 en bytes: R08B actief op 118ffef39369920f01a9cf09f0faf1775d3918a4, lokale server health PASS. De voorafgaande start van R07E om 22:58:10 UTC is eveneens bevestigd. Beide rapporten matchen de manager SHA256. Zie SOURCES.r08b_browser_release. GPU, beeldkwaliteit en opruiming van een nieuw native bewijsarchief zijn niet bewezen. R07E is het bekende herstelpunt als vorige installatie. Geen main promotie.
 
 **Basis R08** volgens [herstelcontract](WORLD_R08.md) en SOURCES.r08_integrated_world. De geëxporteerde 49 km² zijn een samengesteld oppervlak. De achtergrond heeft 8.132 voorlopig geïnterpoleerde cellen van 20 m. De 104 R07L cores zijn hergebruikt. Alleen de tien ontbrekende groepen kregen nieuwe detailgeometrie met AHN, lokale 3DBAG steun en schattingen. Geen nieuwe acceptatie van de oude solver. Alle 364 overgangsranden sluiten horizontaal aan, 363 exact in XYZ. Eén rand van 2 m blijft bij de bekende naad open in de strikte toets. Geen grens aangepast.
 
@@ -27,7 +27,7 @@
 - Facade & Lighting Lab HEAD 94460228524e2324ba83ce7c347ccddc5285c8bd op candidate/lab gelezen. Catalogus 12 GLB kandidaten en 8 bijzondere bronrecords; geen centrale plaatsing of definitieve schaal/rotatie/footprint-validatie. R05 procedurele materiaalproef beide backends eerder bewezen; nieuwere modelbatches niet automatisch geaccepteerd. Architectural Building Factory Drive map bekeken; geen volledige nieuwe native audit van alle labs. Centrale integratie vereist gedeelde assetcontracten, niet nieuwe viewers.
 - Opschoning native R01: 88 lokale bewijsbestanden, 12666966 bytes verwijderd volgens rapport, geen fouten; vrije ruimte na 56436203520 bytes. Modelmap 113 bestanden, 98 hashmatches met canonieke luchtfoto's, 15 unieke tegels behouden. R02 verdere deduplicatie INCONCLUSIVE (geen rapport ontvangen; werkelijke uitvoering onbekend); potentiële 8,60 GB niet als vrijgemaakt tellen. Lokale git main fb5f2b905734a648c7d51f488f7b86fd9460eaa4 volgens R01; geen branchwissel of lokale wijziging. Rapport Drive 1OPvOQkmwJS8TCpnq_8dSaPeHwZT5cWxj, SHA256 9c6e0c8143fb8e238b5b051a2ca248ae760268b384a99da518c204ad5797e2ee, metadata PASS.
 
-**Eerstvolgende toets voor R08** is via de bestaande Chrome beheerpagina controleren, R08B installeren, en daarna de native GPU en beeldtest uitvoeren. Inspecteer specifiek wintertransparantie, Grondspots en GPU contextverlies. R08B code en herstelroute zijn lokaal met fixtures getest, echte S25 installatie en visuele acceptatie NOT_RUN. Bij fouten eerst omgeving en bewijs onderzoeken. Geen nieuwe algemene bronronde, geen herbouw van geverifieerde delen zonder aanleiding. Nog geen promotie.
+**Eerstvolgende mijlpaal R09.0:** strategische audit volgens [STRATEGIC_AUDIT_R01.md](STRATEGIC_AUDIT_R01.md). Het nieuwe zonebesluit staat in DECISIONS. De actuele gegevens, runtime en configuratie blijven ongewijzigd; toets het ontwerp voordat de wereld opnieuw wordt geproduceerd. R08B lokale serverinstallatie PASS volgens Drive, native GPU en beeldacceptatie NOT_RUN. Wintertransparantie, Grondspots en contextverlies blijven open; eerst audit bepalen welke nieuwe meting besliswaarde heeft en bundelen. Geen nieuwe installatie nodig voor deze documentatiebatch, geen nieuwe algemene bronronde, geen herbouw of promotie.
 
 ## Lokale herstelcontrole R01 (16 december 2026)
 

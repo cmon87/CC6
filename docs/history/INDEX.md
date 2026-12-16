@@ -26,3 +26,7 @@ Voor R08A staan de vervangen docs/STATUS.md, docs/EXECUTION_PLAN.md en docs/HAND
 Vóór beoordeling van het native R08A bewijs staan docs/STATUS.md, docs/EXECUTION_PLAN.md en docs/HANDOFF.md onder [docs op e5aae1af9532a86eadcb2a3b6ad4fec25d578f47](https://github.com/cmon87/CC6/tree/e5aae1af9532a86eadcb2a3b6ad4fec25d578f47/docs). Het bronregister staat op dezelfde commit onder assets/SOURCES.json.
 
 Vóór R08B staan de vervangen actuele status, planning en overdracht in [Git op 10c70706729ebe448f23bf49c85d672cedcfe243](https://github.com/cmon87/CC6/tree/10c70706729ebe448f23bf49c85d672cedcfe243/docs). De oude releasepointer is daar R07E.
+
+## Overgang naar R09.0 (17 december 2026)
+
+De geverifieerde oudercommit `118ffef39369920f01a9cf09f0faf1775d3918a4` bewaart de eerdere [projectdocumentatie](https://github.com/cmon87/CC6/tree/118ffef39369920f01a9cf09f0faf1775d3918a4/docs), AGENTS.md en assets/SOURCES.json. Historische zoneadviezen, R08 installatiestarters en de vorige volgorde zijn geen actuele opdrachten. De R08B releasepointer, runtime en wereldbestanden blijven onveranderd; nieuwe managerbewijzen zijn geregistreerd in SOURCES. Het zonebesluit en auditopdracht zijn vastgelegd, nog geen nieuwe rendererarchitectuur of implementatie.

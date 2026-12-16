@@ -7,13 +7,13 @@ function validate(read,hash){
  const status=read("docs/STATUS.md"),plan=read("docs/EXECUTION_PLAN.md"),handoff=read("docs/HANDOFF.md"),agents=read("AGENTS.md"),dec=read("docs/DECISIONS.md"),parallel=read("docs/PARALLEL_WORK.md"),mig=read("docs/MIGRATION.md"),history=read("docs/history/INDEX.md"),src=j("assets/SOURCES.json"),region=j("config/region_r01.json"),rel=j("config/browser_release.json");
  const field=k=>{const prefix="- "+k+": ",v=status.split(/\r?\n/).filter(l=>l.startsWith(prefix));need(v.length===1,"Unieke statuswaarde ontbreekt/dubbel: "+k);return v[0]?.slice(prefix.length).trim()||""};
  const milestone=field("Volgende mijlpaal"),active=field("Browserrelease"),version=field("Babylon.js"),reserve=field("Opslagreserve");
- const critical=[...plan.matchAll(/^### (R\d+[A-Z]?) — [^\r\n]*\(kritiek pad\)$/gm)];
- need(/^R\d+[A-Z]?$/.test(milestone)&&critical.length===1&&critical[0][1]===milestone,"Actuele mijlpaal verschilt van uniek kritiek pad");
+ const critical=[...plan.matchAll(/^### (R\d+(?:[A-Z]|\.\d+)?) — [^\r\n]*\(kritiek pad\)$/gm)];
+ need(/^R\d+(?:[A-Z]|\.\d+)?$/.test(milestone)&&critical.length===1&&critical[0][1]===milestone,"Actuele mijlpaal verschilt van uniek kritiek pad");
  need(active===rel.revision,"Status en releasepointer verschillen");
  need(/^R\d+[A-Z]?$/.test(rel.revision)&&rel.path==="labs/babylon_geo_"+rel.revision.toLowerCase(),"Ongeldige release of pad");
  need(reserve===String(region.reserve_bytes)+" bytes"&&region.reserve_bytes>=30000000000,"Opslagreserve/status/config inconsistent");
  need(agents.includes("Minimaal 30 GB")&&dec.includes("minimaal 30 GB"),"Opslagbesluit ontbreekt");
- need(JSON.stringify(region.central_bbox)===JSON.stringify(src.orthophoto.bbox)&&region.central_bbox[2]-region.central_bbox[0]===7000&&region.central_bbox[3]-region.central_bbox[1]===7000&&region.epsg===src.orthophoto.epsg,"Wereldscope/CRS verschilt");
+ need(JSON.stringify(region.central_bbox)===JSON.stringify(src.orthophoto.bbox)&&region.central_bbox[2]-region.central_bbox[0]===7000&&region.central_bbox[3]-region.central_bbox[1]===7000&&region.epsg===src.orthophoto.epsg,"Wereldscope bronbasis/CRS verschilt");
  const allow=read("tools/browser_update/manager.py").match(/^FILES\s*=\s*\(([^)\r\n]+)\)/m),files=allow?[...allow[1].matchAll(/['"]([^'"]+)['"]/g)].map(m=>m[1]).sort():[];
  need(files.length>0&&JSON.stringify(files)===JSON.stringify(Object.keys(rel.files).sort()),"Releasebestanden verschillen van managerallowlist");
  if(/^labs\/babylon_geo_r\d+[a-z]?$/.test(rel.path)){
@@ -36,7 +36,7 @@ function selfTest(read,hash){
  const status=read("docs/STATUS.md"),rel=JSON.parse(read("config/browser_release.json"));
  const field=k=>status.split(/\r?\n/).find(l=>l.startsWith("- "+k+": ")).slice(k.length+4);
  const current=field("Volgende mijlpaal"),active=field("Browserrelease"),ver=field("Babylon.js");
- const other=[...read("docs/EXECUTION_PLAN.md").matchAll(/^### (R\d+[A-Z]?) — /gm)].map(m=>m[1]).find(x=>x!==current)||"R999";
+ const other=[...read("docs/EXECUTION_PLAN.md").matchAll(/^### (R\d+(?:[A-Z]|\.\d+)?) — /gm)].map(m=>m[1]).find(x=>x!==current)||"R999";
  const replace=(p,a,b)=>{const s=read(p),v=s.replace(a,b);if(v===s)throw Error("Selftest fixture ontbreekt: "+p);return v};
  const cases=[
  ["docs/STATUS.md",replace("docs/STATUS.md","Browserrelease: "+active,"Browserrelease: R999"),"Status en releasepointer"],
