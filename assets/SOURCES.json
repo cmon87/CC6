@@ -2314,5 +2314,60 @@
     "cross_group_reconciliation": "NOT_RUN",
     "native": "NOT_RUN",
     "browser_release": "R07E unchanged"
+  },
+  "r07g_central_groups": {
+    "parent_git": "44e10449cf0a04bd66936b632ca5ffac2798b1a7",
+    "scope": "400x400m four indexed groups, not integrated release",
+    "status": "PASS selected group production and exact group seams; overall integration NOT_RUN",
+    "groups": [
+      "116400_484200",
+      "116400_484400",
+      "116600_484200",
+      "116600_484400"
+    ],
+    "counts": {
+      "groups": 4,
+      "glb": 16,
+      "faces": 78889,
+      "unique_owned_buildings": 36,
+      "internal_seams": 16,
+      "cross_group_seams": 4,
+      "unique_shared_vertices": 375
+    },
+    "source_index_sha256": "7aa738ebb1d0d5eceec6ac4c8e057d345ddc0b5031085adcdbc02289b28a498f",
+    "scripts": {
+      "tools/region_geometry_r07g.py": {
+        "sha256": "b5dda2f741168a315429c3e377c872a26b351fdbe6496fa983af8b589e2daffe",
+        "git_blob": "d7d7352769004884c03b5f048c97e1c3c704093e"
+      },
+      "tools/group_worker_r07g.py": {
+        "sha256": "0e1adb83064f9e84f18219559d0d93d888a3be90bda433fae5061a08f6c078d2",
+        "git_blob": "91e1fbc378de1ee5049c0df8aff30054a05a7811"
+      },
+      "tools/reconcile_region_r07g.py": {
+        "sha256": "721752a804740f868af2dcec4745c29f8ecbea3ad577409d262695506a5782a6",
+        "git_blob": "020e9bdfc01878ae8096478ce380d1caef231b05"
+      }
+    },
+    "evidence": {
+      "drive_id": "1VwUNUXd05eSbJQWqInrEVgw_CrmzTmj-",
+      "path": "drive:CC6/evidence/CC6_R07G_CENTRAL_GROUPS_44e1044.zip",
+      "bytes": 2158447,
+      "sha256": "0b46c9f849390b075e3a2851252b7704862ab0c8cc822ba2564f11b3cc526e25",
+      "report_sha256": "b4ef4b8b5e4241b283103e98ff1dc5e694a08a87219089625d140a66558bc620",
+      "zip_crc": "PASS",
+      "drive_metadata": "PASS"
+    },
+    "max_rss_mib": {
+      "worker": 426.418,
+      "reconciliation": 238.809
+    },
+    "resume": "PASS",
+    "tamper_rejection": "PASS",
+    "coarse_fine_transition": "INCONCLUSIVE",
+    "water_levels": "INCONCLUSIVE",
+    "bag_3dbag_join": "NOT_RUN",
+    "native": "NOT_RUN",
+    "browser_release": "R07E unchanged"
   }
 }
