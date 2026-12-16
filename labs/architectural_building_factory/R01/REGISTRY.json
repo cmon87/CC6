@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "scope": "Independent Architectural Building Factory R01; no integration or promotion",
+  "date": "2026-12-16",
+  "source_review": {
+    "cc6": "4887f050c669176f855ad9c72c903dd376680423",
+    "facade": "289aaa7260d6f9885fc278bc2680cfc9311c424e"
+  },
+  "parent": "44e10449cf0a04bd66936b632ca5ffac2798b1a7",
+  "archive": {
+    "drive_id": "1Jzc2TQEbokKmAFM9I_YrfmujiJfWkZ8r",
+    "sha256": "24ff1fbb02ecd4db49ca854b4d35d9e45909381fe09a640316d84889cf62437c",
+    "bytes": 3927512,
+    "readback": "PASS",
+    "internal_hashes": "9/9 PASS"
+  },
+  "zone": {
+    "bbox_center_count": 1305,
+    "bbox_intersects_count": 1333,
+    "actual_typology": "INCONCLUSIVE"
+  },
+  "images": {
+    "masters": 2,
+    "design_briefs": 26,
+    "multiview": "NOT_RUN",
+    "resolution_2k": "INCONCLUSIVE: both native outputs below 2048px"
+  },
+  "geometry_control": {
+    "sha256": "42adfa6e0f29c2fc710004eed51a3b4f2b68ebc3c9293602bf95e0c1cb156fd1",
+    "cpu_checks": "9/9 PASS",
+    "triangles": 1692,
+    "scope": "manual comparison control, not AI conversion or visual acceptance"
+  },
+  "gates": {
+    "image_to_3d": "NOT_RUN",
+    "native": "NOT_RUN",
+    "lighting_integration": "NOT_RUN",
+    "rights": "INCONCLUSIVE"
+  },
+  "next": "Complete existing R03 portiekflat native gate; compare same approved master in single and multiview AI conversion when free and export rights verified; link BAG/3DBAG to Zone A before scale-up"
+}
