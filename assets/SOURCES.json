@@ -3113,5 +3113,100 @@
       "environment": "V8 connector; Node filesystem CLI NOT_RUN",
       "command": "node tools/validate_documentation.cjs --self-test"
     }
+  },
+  "spaceship_candidates_20261216": {
+    "status": "registered candidates; not accepted production models",
+    "source_report": "local_restore_r01",
+    "assets": [
+      {
+        "role": "hero_candidate",
+        "local": "assets/models/Hero/Space_Mazda.glb",
+        "drive": "drive:CC6/backup/assets/models/Hero/Space_Mazda.glb",
+        "drive_id": "15I_clbkT1JQgIszA3UhLuZfvNAPjTw-R",
+        "bytes": 75202988,
+        "sha256": "4a2efc9539a4ad5dc39b93fc0082cca7cf42bab6a99b05fc20d9314ba4a20a85",
+        "asset_id": "sha256:4a2efc9539a4ad5dc39b93fc0082cca7cf42bab6a99b05fc20d9314ba4a20a85",
+        "source": "Simon supplied local model; upstream author and license not verified",
+        "backup_status": "PASS remote metadata SHA256 and size match native local report",
+        "remote_full_byte_readback": "NOT_RUN",
+        "license": "INCONCLUSIVE",
+        "dependencies": "INCONCLUSIVE",
+        "geometry_material_scale_pivot": "NOT_RUN",
+        "native": "NOT_RUN",
+        "runtime": "NOT_RUN",
+        "selected_for_production": false,
+        "usage": "reserved for later choreography/model integration; not R08 dependency",
+        "rollback": "preserve local original and immutable verified Drive copy"
+      },
+      {
+        "role": "D1_candidate",
+        "reported_role": "unclassified_model_candidate",
+        "role_resolution": "Simon designated the new D1 asset in assets; report path contains DestroyerD1. Filename classifier false negative; not a model validation.",
+        "local": "assets/models/DestroyerD1/Destroyer_v4.glb",
+        "drive": "drive:CC6/backup/assets/models/DestroyerD1/Destroyer_v4.glb",
+        "drive_id": "16TtCvgKhZEOr9biJz0NZpF5iOpeokjJh",
+        "bytes": 90949384,
+        "sha256": "3c45cfd308d778bf3b312eeb4171f7dcdd474b54a582ecc104f572c26bc946bf",
+        "asset_id": "sha256:3c45cfd308d778bf3b312eeb4171f7dcdd474b54a582ecc104f572c26bc946bf",
+        "source": "Simon supplied local model; upstream author and license not verified",
+        "backup_status": "PASS remote metadata SHA256 and size match native local report",
+        "remote_full_byte_readback": "NOT_RUN",
+        "license": "INCONCLUSIVE",
+        "dependencies": "INCONCLUSIVE",
+        "geometry_material_scale_pivot": "NOT_RUN",
+        "native": "NOT_RUN",
+        "runtime": "NOT_RUN",
+        "selected_for_production": false,
+        "usage": "reserved for later choreography/model integration; not R08 dependency",
+        "rollback": "preserve local original and immutable verified Drive copy"
+      }
+    ]
+  },
+  "local_restore_r01": {
+    "parent_git": "6a3eb5aab1e1f5e87460b796ed07e3bedc406e80",
+    "scope": "registered active files and R08 archive dependencies only, no historical evidence/patch restore",
+    "native_report_status": "INCONCLUSIVE",
+    "classification_resolution": "D1 role resolved by user designation and reported path; original report unchanged",
+    "file_checks": {
+      "PASS": 637,
+      "INCONCLUSIVE": 0,
+      "NOT_RUN": 0,
+      "existing": 375,
+      "receipt_verified": 245,
+      "restored_drive": 8,
+      "vendor_check": 6,
+      "restored_from_verified_archive": 2,
+      "existing_archive_reused": 1
+    },
+    "original_registered_assets": 18,
+    "original_orthophotos": 98,
+    "regional_receipts": 245,
+    "free_before": 75975458816,
+    "free_after": 75925913600,
+    "report": {
+      "drive_id": "1gZfVmlExK1tDT2fDAC_ocROQiJ4vwT6B",
+      "path": "drive:CC6/evidence/CC6_LOCAL_RESTORE_R01_20261216T163804Z_c27a11ee.json",
+      "sha256": "8938edf3156212747f0a4fa1f72090b33234585c477bb6eb41b96ac82d0dd897",
+      "bytes": 150308,
+      "drive_metadata": "PASS"
+    },
+    "script_sha256": "2cf6ca20d5633ecf1e851780cc2ad9f8514303457e855c7962e661244a86e659",
+    "asset_registry": {
+      "drive_id": "1v-67Yvqnh1Bti3ZZBrbfVxlpmX4xDRYc",
+      "path": "drive:CC6/asset_registry/registrations/CC6_ASSET_REGISTRY_ac92c84d8d116de04e23.json",
+      "local": "derived/asset_registry/CC6_ASSET_REGISTRY_ac92c84d8d116de04e23.json",
+      "bytes": 1579,
+      "sha256": "ac92c84d8d116de04e2388a463dd8062cdadb125e5113fc81037d1f3bfe710e3",
+      "drive_metadata": "PASS",
+      "note": "raw native registry keeps original classification; central role mapping in spaceship_candidates_20261216"
+    },
+    "git": {
+      "native_main": "fb5f2b905734a648c7d51f488f7b86fd9460eaa4",
+      "candidate_ref": "6a3eb5aab1e1f5e87460b796ed07e3bedc406e80",
+      "candidate_checkout": "/data/data/com.termux/files/home/CC6_candidate_6a3eb5aab1e1",
+      "branch_changed": false,
+      "documentation": "PASS reported"
+    },
+    "acceptance": "local registered file checks PASS in report; full R08 dependency extraction, integration, model dependency/license checks and native image validation not established"
   }
 }
