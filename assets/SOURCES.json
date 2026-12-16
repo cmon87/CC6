@@ -1753,5 +1753,96 @@
     "native": "NOT_RUN",
     "production": "INCONCLUSIVE",
     "release": "R06C unchanged"
+  },
+  "r07b_shore_roof": {
+    "status": "INCONCLUSIVE",
+    "scope": "500 m CPU land-water horizontal separation and roof DSM model diagnostics only",
+    "base_ref": "446d7d4fcd0fccabde293db1a4de7358ac9c774a",
+    "inputs": {
+      "pilot_zip_sha256": "0a4aab43f88efe4e74238e178137d430c7e1c0a7f82adcbffae9a07003ee96df",
+      "dsm_sha256": "891278db411cd1f5e9b1af144b6d82ebb8d9c2b5426eb5789b96e3d2b65780d3"
+    },
+    "evidence": {
+      "drive_id": "1Z0v3uv3PSaNiNDCPlCXM_VHdw5IRsm-w",
+      "path": "drive:CC6/evidence/CC6_R07B_SHORE_ROOF_446d7d4.zip",
+      "bytes": 1889834,
+      "sha256": "451c13ae8ae5032f2f48735a6acdf606f722f5944cb156daa67e65de6572502b",
+      "zip_crc": "PASS",
+      "drive_metadata": "SHA256 and size match",
+      "report_sha256": "e6a0484f1c101f369f96817bddf047c94668e359de60e8354b7157cb071b1dd8",
+      "roof_report_sha256": "4978e004ce012364acffbe280d94bbf2b4e51c9704b8502be99b4744929d1482",
+      "validation_sha256": "aca9e983a37f4df38232240641688cb53e8509a9545111119bb7b07a616aa864"
+    },
+    "scripts": {
+      "tools/shore_mesh_r07.py": {
+        "sha256": "550b1201be595f304952ca64b194d79b0d1ea2a7627556f84f15dd1949ed5967",
+        "git_blob": "b350cfc9667072545b5f65feb749acf9295361ef"
+      },
+      "tools/roof_probe_r07.py": {
+        "sha256": "aceb1f9f8cea10f3a1f6dcb66600b731a653944ac0ed5761316098bd2832d18e",
+        "git_blob": "2e8ad76687d41c9d18adb3c584f062a71e88816d"
+      },
+      "tools/validate_shore_r07.py": {
+        "sha256": "a6f121a14148cb00fb0f96f868b17ee26da04d496b7df476a94ce20fffd78fc6",
+        "git_blob": "81441724bc56793e8df9305d9f1b4138c4fae3e2"
+      }
+    },
+    "land": {
+      "planar_geometry": "PASS",
+      "bounded_height_support": "PASS",
+      "step_m": 2,
+      "vertices": 67783,
+      "faces": 126049,
+      "land_area_m2": 235003.74905300656,
+      "area_error_m2": 1.3242242857813835e-8,
+      "outside_land_triangles": 0,
+      "rounding_tolerance_m": 2e-8,
+      "unexpected_open_edges": 0,
+      "nonmanifold_edges": 0,
+      "unsupported_vertices": 0,
+      "max_height_support_m": 0.7331660087150998,
+      "glb": {
+        "sha256": "726db872c5b3a4b82e139b44d0b5b50faec5e2abca05c447a7331565c8cfe056",
+        "readback": "PASS",
+        "tolerance_m": 0.00002,
+        "outside_tolerance": 0,
+        "unexpected_open_edges": 0,
+        "max_position_error_m": 0.000007627997547388077
+      },
+      "three_dimensional_shore_connection": "INCONCLUSIVE",
+      "texture_uv": "NOT_RUN",
+      "tile_seams": "NOT_RUN"
+    },
+    "roof": {
+      "diagnostic": "PASS",
+      "tested": 157,
+      "total": 194,
+      "flat_candidate": 34,
+      "planar_candidate": 5,
+      "complex_or_noisy": 118,
+      "inconclusive": 37,
+      "actual_height_accuracy": "INCONCLUSIVE",
+      "geometry_changed": false
+    },
+    "vertical": {
+      "official_ahn_semantics": "RD+NAP documented",
+      "delivered_vertical_crs": "INCONCLUSIVE; EPSG:28992 horizontal only",
+      "sources": [
+        "https://www.ahn.nl/dataroom",
+        "https://www.ahn.nl/eerste-deel-ahn-6-beschikbaar",
+        "https://www.ahn.nl/kwaliteitsbeschrijving"
+      ]
+    },
+    "water": {
+      "status": "INCONCLUSIVE",
+      "AGV_viewer": "https://maps.waternet.nl/links/Vastgestelde_Waterpeilen_AGV",
+      "pdok_peilgebied_schema": "https://api.pdok.nl/hwh/waterschappen-waterbeheergebieden-imwa/ogc/v1/collections/peilgebied/schema",
+      "schema_numeric_peil_fields": false,
+      "container_network": "ENV_BLOCKED DNS service.pdok.nl",
+      "source_acquisition": "NOT_RUN; no speculative download"
+    },
+    "native": "NOT_RUN",
+    "production": "NOT_RUN",
+    "browser_release": "R06C unchanged"
   }
 }
