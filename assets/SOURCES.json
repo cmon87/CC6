@@ -2135,8 +2135,8 @@
       "historical_source_restore": "NOT_RUN native",
       "manager_activation": "PASS corrected release",
       "live_rclone": "PASS corrected release preflight; no separate transfer measurement",
-      "native_gpu": "PASS existing region only; pilot NOT_RUN",
-      "visual": "regional screenshot inspected; no final acceptance"
+      "native_gpu": "PASS existing region and RADION pilot; visible frame only",
+      "visual": "regional and pilot screenshots inspected; no final acceptance"
     },
     "browser_release": {
       "revision": "R07E",
@@ -2185,7 +2185,59 @@
         ],
         "scope": "visible frame/readback existing region only"
       },
-      "pilot": "NOT_RUN",
+      "pilot": {
+        "status": "PASS",
+        "scope": "R07E pilot visible frame and load only; no film or performance acceptance",
+        "world": "pilot",
+        "installed_ref": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
+        "reported_parent": "6e3bf39074d516ceee617eb5bbe56fc3ce7a73fa",
+        "babylon": "9.40.0",
+        "chrome": "159 Android",
+        "canvas": [
+          1152,
+          1200
+        ],
+        "terrain_faces": 126049,
+        "building_faces": 5776,
+        "building_meshes": 175,
+        "deferred_buildings": 19,
+        "errors": 0,
+        "webgpu": "PASS",
+        "webgl2": "PASS",
+        "screenshot_hashes": "2/2 PASS; both inspected",
+        "water_height": "INCONCLUSIVE",
+        "vertical_datum": "INCONCLUSIVE",
+        "performance": "NOT_RUN",
+        "final_visual": "NOT_RUN",
+        "reports": [
+          {
+            "backend": "webgpu",
+            "drive_id": "1eaMxHK37utNxKBNFGtYvDs42JbZJY6Qb",
+            "sha256": "60bd225fbc7e354176ce3ed0f7ef0c5c3280789ae28ffc0bc925e386259fa443",
+            "png_id": "18iX_E2cD7GHIW1jp4umwQRpiqSK4eH0K",
+            "png_sha256": "67697ec1a01f2d0e3be95fed7d56fdec4bb68e4f9234b728a74dfe58d16a88c6",
+            "different": 159093,
+            "readback": "PASS",
+            "load_ms": [
+              78.5,
+              24.099999964237213
+            ]
+          },
+          {
+            "backend": "webgl2",
+            "drive_id": "1assl06CFBqDWRgSNsMltTAuB1hsZ49p5",
+            "sha256": "096b1ae49c0f7979774795b1532853c02e2c32302813a24f286da4547125079f",
+            "png_id": "1khdJquKLyN-feV3q8wbBxus6eoXGQVI0",
+            "png_sha256": "f26fe92802f5eb7b4203c14b488fbca3b8d8d2921c31596edf23a2deafa72e62",
+            "different": 159089,
+            "renderer": "ANGLE (Qualcomm, Adreno (TM) 830, OpenGL ES 3.2)",
+            "load_ms": [
+              97.40000003576279,
+              22.30000001192093
+            ]
+          }
+        ]
+      },
       "performance": "NOT_RUN",
       "final_visual": "NOT_RUN"
     }
