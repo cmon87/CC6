@@ -1,0 +1,318 @@
+{
+  "status": "PASS_CPU_ONLY",
+  "checks": "4/4 PASS",
+  "source_sample": {
+    "bbox_rd": [
+      116000,
+      484000,
+      117000,
+      485000
+    ],
+    "origin": [
+      116736.927,
+      484336.787
+    ],
+    "step_m": 20,
+    "texture_pixel_m": 2,
+    "total_cells": 2500,
+    "supported_cells": 2399,
+    "missing_cells": 101,
+    "triangles": 4798,
+    "tiles": [
+      {
+        "tile": "116000_484000",
+        "triangles": 4798,
+        "vertices": 2568
+      }
+    ],
+    "scope": "20m area-mean preview only; omit unsupported cells, shared corner means; not reconstructed DTM, water/buildings/film quality NOT_RUN",
+    "decode": {
+      "triangles": 4798,
+      "nodes": 1,
+      "shared_positions": 2568,
+      "trimesh": "PASS",
+      "jpeg": "PASS",
+      "winding": "PASS",
+      "shared_vertices": "PASS"
+    },
+    "source_hashes": "2/2 PASS",
+    "adapter": "rasterio 1.5.0 GDAL area average and PIL JPEG; native CLI NOT_RUN"
+  },
+  "synthetic_49_tile": {
+    "bbox_rd": [
+      113000,
+      481000,
+      120000,
+      488000
+    ],
+    "origin": [
+      116736.927,
+      484336.787
+    ],
+    "step_m": 20,
+    "texture_pixel_m": 2,
+    "total_cells": 122500,
+    "supported_cells": 122400,
+    "missing_cells": 100,
+    "triangles": 244800,
+    "tiles": [
+      {
+        "tile": "113000_481000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "113000_482000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "113000_483000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "113000_484000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "113000_485000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "113000_486000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "113000_487000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "114000_481000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "114000_482000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "114000_483000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "114000_484000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "114000_485000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "114000_486000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "114000_487000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "115000_481000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "115000_482000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "115000_483000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "115000_484000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "115000_485000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "115000_486000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "115000_487000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "116000_481000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "116000_482000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "116000_483000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "116000_484000",
+        "triangles": 4800,
+        "vertices": 2520
+      },
+      {
+        "tile": "116000_485000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "116000_486000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "116000_487000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "117000_481000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "117000_482000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "117000_483000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "117000_484000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "117000_485000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "117000_486000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "117000_487000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "118000_481000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "118000_482000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "118000_483000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "118000_484000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "118000_485000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "118000_486000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "118000_487000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "119000_481000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "119000_482000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "119000_483000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "119000_484000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "119000_485000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "119000_486000",
+        "triangles": 5000,
+        "vertices": 2601
+      },
+      {
+        "tile": "119000_487000",
+        "triangles": 5000,
+        "vertices": 2601
+      }
+    ],
+    "scope": "20m area-mean preview only; omit unsupported cells, shared corner means; not reconstructed DTM, water/buildings/film quality NOT_RUN",
+    "decode": {
+      "triangles": 244800,
+      "nodes": 49,
+      "shared_positions": 123120,
+      "trimesh": "PASS",
+      "jpeg": "PASS",
+      "winding": "PASS",
+      "shared_vertices": "PASS"
+    },
+    "bytes": 4292500
+  },
+  "native": "NOT_RUN"
+}

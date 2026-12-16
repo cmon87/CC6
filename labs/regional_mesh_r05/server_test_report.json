@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "stage": "R05 integrated server fixture",
+  "status": "PASS_CPU_HTTP_FIXTURE",
+  "server_sha256": "58e02423ae9f15c0951c5409a6a998d0bd06366d03d87bf3ab987a5c829f674a",
+  "fragment_sha256": "a086cf9c572ccf2850047be50cd09d60a1c417bf4ff736f80b6ec48b21248a7f",
+  "test_sha256": "1a67bc4b19689401f670a1dedbe2c824b0dbf86a32f6c1984ef667c7ff4f77a7",
+  "checks": "4/4 PASS",
+  "coverage": [
+    "actual HTTP status and GLB; simulated 49-tile generation, Drive copy and exact hashes, existing mesh reuse",
+    "source hash mismatch rejection",
+    "ENVI/JPEG adapter parser fixture",
+    "partial folder preserved and concurrent job rejected"
+  ],
+  "scope": "Native GDAL, live Drive and S25 browser NOT_RUN; synthetic inputs and mocked rclone, no rendering",
+  "assembly_fix": "bbox list versus tuple caught by integrated fixture and corrected"
+}

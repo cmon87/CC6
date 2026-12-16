@@ -21,3 +21,6 @@ Iedere uitvoerder leest AGENTS, DECISIONS, STATUS en deze werkverdeling, control
 ## Uitgevoerde onafhankelijke batch
 WATER: offline exact R02/R03 meshdiagnose, 9133/59946 watercelcentra met terrein boven water, 54342 binnen 5 cm, 1000 waterfaces met gemengde tekens aan vertices. PROJECT_FAIL voor occlusie/overlap, geen bewezen tijdsflikkering of waterpeil. Geen bronmesh aangepast.
 CHOREO: numerieke fixture met 8/8 checks, horizontaal/verticaal 0.108, snelheidscontinuïteit bij joins binnen 0.000487 m/s, niet stilvallen in overgang, grondtrack binnen centraal bbox. Fixtureparameters niet definitief. Geen camera-, model-, wolken-, muziek-, zichtafstand-, VR- of native acceptatie. Volgende stap afzonderlijke camera/placeholder choreografie en muziekanker verificatie.
+
+## Voortgang 16 december 2026
+GEO bronbasis 98/98 PASS; 49 mappen op Drive, twee werkelijke kilometerbronrasters onafhankelijk PASS. R05 tussenstap regionale inspectiemesh klaar als kandidaat; expliciet 20 m gebiedsgemiddelden, 2 m luchtfoto, geen ontbrekende hoogte opvullen. Native generatie/beeld nog NOT_RUN. Kritieke pad nu mesh tonen, vervolgens BGT/DSM, water-/gebouwmaskers en echte fijnmazige reconstructie; onafhankelijke werkpakketten ongewijzigd. Geen bronherverwerking.

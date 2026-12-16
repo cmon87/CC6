@@ -843,7 +843,7 @@
     }
   },
   "regional_base_r04": {
-    "status": "CANDIDATE_PREPARATION_NATIVE_NOT_RUN",
+    "status": "PASS_NATIVE_SOURCE_PREPARATION",
     "parent_git_ref": "e59a3ee015b3703faabf8d77b4c8a096e3193817",
     "path": "labs/babylon_geo_r04",
     "sha256": {
@@ -908,14 +908,55 @@
       "actual_native_gdal_wcs": "NOT_RUN",
       "literal_fragment_assembly": "PASS"
     },
-    "native": "NOT_RUN",
+    "native": "PASS_98_OF_98",
     "delivery": "browser_release pointer R04",
-    "geographic_output": "NOT_RUN",
+    "geographic_output": "PASS_SOURCE_RASTERS_ONLY",
     "scope": "regional source preparation only; full 49 km2 retained; no reconstruction, DSM/BGT expansion, mesh, CIR or facade changes",
     "assembly_correction": {
       "invalid_intermediate": "445dd71253811c538602e2c7e662e6663d2cd825",
       "cause": "JS replacement-string interpreted regex dollar-apostrophe in Python source; literal callback replacement",
       "native": "NOT_RUN"
+    },
+    "native_evidence": {
+      "drive_id": "1HKz5MB6flQyBRpGXKHxJ8NvNZ58RkGZ2",
+      "sha256": "60b3f9896ae1373a247381fb7ebbb46306aed04f32f4b00d64ce5d9b0eb29723",
+      "report": "CC6_REGION_R04_20261215T225513Z_6b7babbb.json.gz",
+      "actual_server_sha256": "a57eef805b1848c883eb08902c01038e56064f115513da1cecb5dda3df0119c8",
+      "status": "PASS",
+      "gdal": "3.13.4",
+      "layers": 98,
+      "rgb": 49,
+      "dtm": 49,
+      "report_metadata": "98/98 PASS",
+      "errors": null,
+      "bytes": 305685125,
+      "free_bytes": 58322350080,
+      "valid_dtm_cells": 138109632,
+      "missing_dtm_cells": 57890368,
+      "backup": "PASS reported; 49 tile folders independently listed",
+      "sample_independent_decode": {
+        "tile": "116000_484000",
+        "RGB": {
+          "drive_id": "121C3bSiYKOTQsjvYE-4rRXVlD2mq5cAv",
+          "sha256": "44455cc4fb83fec5a36448ff9ff0a3ae7608893ef6108b68a92c5c380a3e4c1a",
+          "checksums": [
+            49459,
+            53750,
+            11919
+          ]
+        },
+        "DTM": {
+          "drive_id": "1gBgDndGhMQInLt9RDuuI60sbHYxr0ge2",
+          "sha256": "9f7598ec341188367c001448cdf2eb76c263ab66d3e6b9538b8348240b3233bc",
+          "checksums": [
+            18312,
+            40841
+          ]
+        },
+        "status": "PASS_2_OF_2; remaining source bytes not independently downloaded"
+      },
+      "vertical_crs": "INCONCLUSIVE",
+      "full_reconstruction": "NOT_RUN"
     }
   },
   "regional_ui_r04a": {
@@ -1017,5 +1058,48 @@
     "max_join_velocity_difference_m_s": 0.0004860003096325305,
     "scope": "hypothetical neutral geometry only, not accepted route or music timing",
     "render": "NOT_RUN"
+  },
+  "regional_mesh_r05": {
+    "status": "CANDIDATE_CPU_AND_INTEGRATED_HTTP_PASS_NATIVE_NOT_RUN",
+    "parent_git_ref": "b0f1e832d48869b183c8876a159eebb6ddf34ad6",
+    "path": "labs/babylon_geo_r05",
+    "generator": "labs/regional_mesh_r05/mesh.py",
+    "sha256": {
+      "app.js": "31fc4308a27bec151fdd79d5b7c71ff252f9fc3578d15e3e5e6f2c8be1013ca9",
+      "index.html": "e22038dd78172c66bc547d1b264ac5076ef7e4fad2f95f2cce0a350bfab750ae",
+      "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
+      "serve.py": "58e02423ae9f15c0951c5409a6a998d0bd06366d03d87bf3ab987a5c829f674a",
+      "test_ui.cjs": "cb79fea2700ac4e1f3e209925583635be3a089e2c1692d58451bdd27db3251d5",
+      "mesh.py": "a086cf9c572ccf2850047be50cd09d60a1c417bf4ff736f80b6ec48b21248a7f",
+      "test_mesh.py": "2e8cbbbcd9fcf232be5b3b79913271fcb82fcf9e6d49f384889513c33b7ee21a",
+      "test_report.json": "d112cd0c4bf1e9e0dafdb2e98ef0aa9354bd04e6287a02bf4a4eeadbdbe834fd",
+      "test_server.py": "1a67bc4b19689401f670a1dedbe2c824b0dbf86a32f6c1984ef667c7ff4f77a7",
+      "server_test_report.json": "787c954c8b1fad52796a280aedd6441fa5a2bcb8eadb3d546d1a93cb064e2d5d"
+    },
+    "source_report_sha256": "60b3f9896ae1373a247381fb7ebbb46306aed04f32f4b00d64ce5d9b0eb29723",
+    "bbox_rd": [
+      113000,
+      481000,
+      120000,
+      488000
+    ],
+    "grid_step_m": 20,
+    "texture_m": 2,
+    "geometry": "area-mean measured support; globally shared vertex means; unsupported 20m cells not meshed; no interpolation of missing fine DTM values",
+    "max_triangles": 245000,
+    "local": "derived/geodata/R05_PREVIEW",
+    "backup": "drive:CC6/backup/derived/geodata/R05_PREVIEW",
+    "reserve_bytes": 31000000000,
+    "defaults": "regional preview when present, auto opens when mesh completes; existing RADION detail separate; buildings/water not available in region",
+    "tests": {
+      "cpu": "4/4 PASS",
+      "actual_sample": "4798 triangles, 2399 supported cells, 101 unsupported; independent GLB/JPEG readback PASS",
+      "synthetic_full_region": "244800 triangles, 100 unsupported cells, shared edge heights exact, independent GLB decode PASS",
+      "integrated_http": "4/4 PASS actual assembled server, synthetic geometry, mocked GDAL and rclone",
+      "ui": "13/13 PASS mocked JS",
+      "native": "NOT_RUN",
+      "production": "NOT_RUN"
+    },
+    "scope": "first regional inspection geometry; no water-aware reconstruction, buildings, water surfaces, CIR, film or visual acceptance; no source changes or redownload"
   }
 }
