@@ -2612,5 +2612,92 @@
     "browser_release": "R07E unchanged",
     "water_levels": "INCONCLUSIVE",
     "source_acquisition": "No new public downloads; existing Drive data reused"
+  },
+  "r07j_regional_integration": {
+    "parent_git": "4c453b1f4bb7b8a754609a0f6537054cf74717c3",
+    "status": "INCONCLUSIVE",
+    "scope": "Partial CPU assembled world; no browser release or final acceptance",
+    "inputs": {
+      "region_sha256": "adc1f9c866a7f7e64ad72e8421f4ef42b4f866143dbf551184e71f47d30fe9e8",
+      "r07g_sha256": "0b46c9f849390b075e3a2851252b7704862ab0c8cc822ba2564f11b3cc526e25",
+      "r07h_sha256": "817096c599356638d485d796edf7bf40adf6cf40d1894b72f2190d7d39a0dbc1",
+      "r07i_sha256": "bc1d2a8b0b61f4d36a348ad96524b4e1fbf6e817d42f9bef28f1174587c280df"
+    },
+    "scripts": {
+      "tools/region_transition_r07j.py": {
+        "sha256": "f3403db985208bc185c3842e334028612408598577bcd402a3d991cbd4509150",
+        "git_blob": "9e25ebdf7bed84aac1891a5ff39184dc68b26162"
+      },
+      "tools/validate_region_transition_r07j.py": {
+        "sha256": "7a1aeadecbb45260d45bb40b48c5869316e34af107a6a635221de7c6f5eb3170",
+        "git_blob": "51cd6abbc1927eb2d4afe8a3c7c716fb4fa18e99"
+      }
+    },
+    "evidence": {
+      "drive_id": "1mmmMqQ2IrnBxmHgK_lO3FOQvia_cW1B4",
+      "path": "drive:CC6/evidence/CC6_R07J_REGIONAL_INTEGRATION_4c453b1.zip",
+      "bytes": 7311098,
+      "sha256": "5ad09abae1e79bee8ee296f7962d44f3a1ace40da87c99df77743d332871fe46",
+      "report_sha256": "f71082ab0cc831a6a2f6d410fb638dbb1ef1208fa24c7850f5cbdc05e2357013",
+      "validation_sha256": "14110580c7f6da6221dc29ec78563fde6b5d52d520b2f22b3590ed4e3085243c",
+      "world_index_sha256": "2364ab5108d175e8119101428f72f98c1ce1e52d19d1bb198699a677a7ec0e25",
+      "crc": "PASS",
+      "drive_metadata": "PASS"
+    },
+    "coarse": {
+      "file": "region_coarse_cut.glb",
+      "bytes": 9711152,
+      "sha256": "9d76146e02d6d011e871131656d57cc6ce089d82081cb96ecc55ef727a64f773",
+      "meshes": 49,
+      "unchanged_meshes": 43,
+      "changed_meshes": 6,
+      "faces_before": 228300,
+      "faces_removed": 5046,
+      "faces_after": 227254,
+      "max_transition_vertex_y_delta_m": 2.388059139251709,
+      "texture_pixels": "PASS unchanged"
+    },
+    "detail": {
+      "groups": 26,
+      "cores": 104,
+      "faces": 526938,
+      "land_area_m2": 946869.1158930598,
+      "original_meshes_unchanged": true,
+      "index_archive_id": "1i7pUQXzbVZY-RFjTtdl0ypy4aOc69KD0",
+      "index_entry": "mesh_index.json"
+    },
+    "combined_faces": 754192,
+    "overlap_m2": 0,
+    "transition": {
+      "exposed_edges": 3933,
+      "exact_edges": 3569,
+      "exact_length_m": 7050.14176940918,
+      "unmatched_edges": 364,
+      "unmatched_length_m": 727.9241104125977,
+      "conflicting_exposed_vertices": 1,
+      "known_internal_seam_m": 0.00010854005813598633,
+      "missing_groups": 10,
+      "status": "INCONCLUSIVE"
+    },
+    "validation": {
+      "input_hashes": "PASS",
+      "independent_planar_ownership": "PASS",
+      "coarse_area_conservation": "PASS",
+      "supported_boundary_exact": "PASS",
+      "readback": "PASS",
+      "texture_pixels": "PASS",
+      "full_transition": "INCONCLUSIVE",
+      "native": "NOT_RUN",
+      "water": "INCONCLUSIVE",
+      "visual_quality": "NOT_RUN",
+      "browser_integration": "NOT_RUN"
+    },
+    "environment": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "trimesh": "4.11.1",
+      "shapely": "2.1.2"
+    },
+    "browser_release": "R07E unchanged"
   }
 }
