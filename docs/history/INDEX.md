@@ -24,3 +24,5 @@ Voor R08 staan de vervangen [status, het plan en de overdracht](https://github.c
 Voor R08A staan de vervangen docs/STATUS.md, docs/EXECUTION_PLAN.md en docs/HANDOFF.md in [Git op de exacte oudercommit](https://github.com/cmon87/CC6/tree/2cc0fd42886c9411dee3a75b69a9349df96fa461/docs). Het eerdere bronregister staat in assets/SOURCES.json op dezelfde commit.
 
 Vóór beoordeling van het native R08A bewijs staan docs/STATUS.md, docs/EXECUTION_PLAN.md en docs/HANDOFF.md onder [docs op e5aae1af9532a86eadcb2a3b6ad4fec25d578f47](https://github.com/cmon87/CC6/tree/e5aae1af9532a86eadcb2a3b6ad4fec25d578f47/docs). Het bronregister staat op dezelfde commit onder assets/SOURCES.json.
+
+Vóór R08B staan de vervangen actuele status, planning en overdracht in [Git op 10c70706729ebe448f23bf49c85d672cedcfe243](https://github.com/cmon87/CC6/tree/10c70706729ebe448f23bf49c85d672cedcfe243/docs). De oude releasepointer is daar R07E.

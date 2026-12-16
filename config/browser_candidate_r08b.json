@@ -1,0 +1,10 @@
+{
+  "revision": "R08B",
+  "path": "labs/babylon_geo_r08b",
+  "files": {
+    "app.js": "eff413b69704df1876bb8a92917e56dab046e672b9cb5a4fc2416c4115b5ba2b",
+    "index.html": "891694c0f6de17e1baad1fae52423342892a1ff40eb3e07610dca1a1a76af85f",
+    "style.css": "c09a8f23150895b77d352845e5d326c6bab18dcf3cebe5e34b6b54dd2e941c08",
+    "serve.py": "67dc6a5d3f7e2b2269279e8ade7ba948bb1a79ef159cdc9fb50c67db6f11148e"
+  }
+}

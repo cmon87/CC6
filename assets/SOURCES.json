@@ -3371,5 +3371,19 @@
       "sha256": "df9d9ff56ac977d1166252066ae43e3f4fe3f3957abef3567f9d59fdd8aa5d88",
       "status": "PASS R07E active at snapshot, server only"
     }
+  },
+  "r08b_browser_release": {
+    "parent_git": "10c70706729ebe448f23bf49c85d672cedcfe243",
+    "revision": "R08B",
+    "release_manifest": "config/browser_release.json",
+    "lab": "labs/babylon_geo_r08b",
+    "base_world": "r08_integrated_world.asset",
+    "overlay": "r08a_world.asset",
+    "change": "winter texture alpha, verified native evidence cleanup",
+    "rollback": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
+    "tests": "node UI, loopback fixture, documentation, release manifest",
+    "native": "NOT_RUN",
+    "manager_install": "NOT_RUN",
+    "rights": "unchanged from R08A"
   }
 }

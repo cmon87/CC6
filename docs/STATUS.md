@@ -3,11 +3,11 @@
 ## Actuele regiepositie — 16 december 2026
 
 - Volgende mijlpaal: R08
-- Browserrelease: R07E
+- Browserrelease: R08B
 - Babylon.js: 9.40.0
 - Opslagreserve: 30000000000 bytes
 
-**R08A is de gezamenlijke kandidaat binnen R08.** Ouder 2cc0fd42886c9411dee3a75b69a9349df96fa461. [Start en bewijscriteria](WORLD_R08A.md), SOURCES.r08a_world en tools/evidence_r08a.json. Beheerder en releasepointer blijven R07E. De gecontroleerde start van R07E op het toestel staat in het managerbewijs. Geen nieuwe promotie.
+**R08B is de browserrelease binnen R08.** Ouder 2cc0fd42886c9411dee3a75b69a9349df96fa461. [Start en bewijscriteria](WORLD_R08A.md), SOURCES.r08a_world en tools/evidence_r08a.json. De bestaande updatebeheerder leest nu de R08B releasepointer op de kandidaatbranch. Installatie op het toestel is nog niet bewezen. R07E is het bekende herstelpunt als vorige installatie. Geen main promotie.
 
 **Basis R08** volgens [herstelcontract](WORLD_R08.md) en SOURCES.r08_integrated_world. De geëxporteerde 49 km² zijn een samengesteld oppervlak. De achtergrond heeft 8.132 voorlopig geïnterpoleerde cellen van 20 m. De 104 R07L cores zijn hergebruikt. Alleen de tien ontbrekende groepen kregen nieuwe detailgeometrie met AHN, lokale 3DBAG steun en schattingen. Geen nieuwe acceptatie van de oude solver. Alle 364 overgangsranden sluiten horizontaal aan, 363 exact in XYZ. Eén rand van 2 m blijft bij de bekende naad open in de strikte toets. Geen grens aangepast.
 
@@ -27,7 +27,7 @@
 - Facade & Lighting Lab HEAD 94460228524e2324ba83ce7c347ccddc5285c8bd op candidate/lab gelezen. Catalogus 12 GLB kandidaten en 8 bijzondere bronrecords; geen centrale plaatsing of definitieve schaal/rotatie/footprint-validatie. R05 procedurele materiaalproef beide backends eerder bewezen; nieuwere modelbatches niet automatisch geaccepteerd. Architectural Building Factory Drive map bekeken; geen volledige nieuwe native audit van alle labs. Centrale integratie vereist gedeelde assetcontracten, niet nieuwe viewers.
 - Opschoning native R01: 88 lokale bewijsbestanden, 12666966 bytes verwijderd volgens rapport, geen fouten; vrije ruimte na 56436203520 bytes. Modelmap 113 bestanden, 98 hashmatches met canonieke luchtfoto's, 15 unieke tegels behouden. R02 verdere deduplicatie INCONCLUSIVE (geen rapport ontvangen; werkelijke uitvoering onbekend); potentiële 8,60 GB niet als vrijgemaakt tellen. Lokale git main fb5f2b905734a648c7d51f488f7b86fd9460eaa4 volgens R01; geen branchwissel of lokale wijziging. Rapport Drive 1OPvOQkmwJS8TCpnq_8dSaPeHwZT5cWxj, SHA256 9c6e0c8143fb8e238b5b051a2ca248ae760268b384a99da518c204ad5797e2ee, metadata PASS.
 
-**Eerstvolgende toets voor R08** betreft de transparantie van vegetatie en gelijke camerakaders. Controleer daarnaast de fouten uit het mobiele ontwerp. Alleen het ontwerp en de diagnose zijn opgeleverd. Runtime en release zijn ongewijzigd. Bij fouten eerst omgeving en bewijs onderzoeken. Geen nieuwe algemene bronronde, geen herbouw van geverifieerde delen zonder aanleiding. Nog geen promotie.
+**Eerstvolgende toets voor R08** is via de bestaande Chrome beheerpagina controleren, R08B installeren, en daarna de native GPU en beeldtest uitvoeren. Inspecteer specifiek wintertransparantie, Grondspots en GPU contextverlies. R08B code en herstelroute zijn lokaal met fixtures getest, echte S25 installatie en visuele acceptatie NOT_RUN. Bij fouten eerst omgeving en bewijs onderzoeken. Geen nieuwe algemene bronronde, geen herbouw van geverifieerde delen zonder aanleiding. Nog geen promotie.
 
 ## Lokale herstelcontrole R01 (16 december 2026)
 

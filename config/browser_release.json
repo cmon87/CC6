@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "revision": "R07E",
-  "path": "labs/babylon_geo_r07e",
+  "revision": "R08B",
+  "path": "labs/babylon_geo_r08b",
   "files": {
-    "app.js": "df7ea9111770582ae9e7907a7008bf7aa03caa6b2f7de654f0744701ee00cd42",
-    "index.html": "e97c25d455bce4c22a27c285c57cefbe9ec2be92628af916141c528ada25d6b4",
-    "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
-    "serve.py": "cf4ae6aed51bf1dec6056ebc882c0f0ed5796278388d68ac7959d06f8d200113"
+    "app.js": "eff413b69704df1876bb8a92917e56dab046e672b9cb5a4fc2416c4115b5ba2b",
+    "index.html": "891694c0f6de17e1baad1fae52423342892a1ff40eb3e07610dca1a1a76af85f",
+    "style.css": "c09a8f23150895b77d352845e5d326c6bab18dcf3cebe5e34b6b54dd2e941c08",
+    "serve.py": "67dc6a5d3f7e2b2269279e8ade7ba948bb1a79ef159cdc9fb50c67db6f11148e"
   }
 }
