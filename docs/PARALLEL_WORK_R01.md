@@ -24,3 +24,5 @@ CHOREO: numerieke fixture met 8/8 checks, horizontaal/verticaal 0.108, snelheids
 
 ## Voortgang 16 december 2026
 GEO bronbasis 98/98 PASS; 49 mappen op Drive, twee werkelijke kilometerbronrasters onafhankelijk PASS. R05 tussenstap regionale inspectiemesh klaar als kandidaat; expliciet 20 m gebiedsgemiddelden, 2 m luchtfoto, geen ontbrekende hoogte opvullen. Native generatie/beeld nog NOT_RUN. Kritieke pad nu mesh tonen, vervolgens BGT/DSM, water-/gebouwmaskers en echte fijnmazige reconstructie; onafhankelijke werkpakketten ongewijzigd. Geen bronherverwerking.
+
+- GEO: R05 native generatie en onafhankelijke GLB-integriteit PASS, regionale GPU nog NOT_RUN. R06 detailbronbatch kandidaat, 147 lagen; behoud R05, bronwerk onafhankelijk van water/camera/gevels. Geen claim dat een agent op de achtergrond draait.

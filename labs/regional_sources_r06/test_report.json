@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "tests": "8/8 PASS",
+  "python": "3.13 (container)",
+  "scope": "CPU + real HTTP and mocked external sources/Drive, not native live requests",
+  "actual_pilot": {
+    "pand": {
+      "records": 242,
+      "active": 194
+    },
+    "waterdeel": {
+      "records": 47,
+      "active": 16
+    },
+    "DSM": {
+      "valid": 962337,
+      "missing": 37663,
+      "mask_exact": true
+    }
+  },
+  "full_region_fixture": {
+    "layers": 147,
+    "acquisition": "PASS",
+    "coverage": "INCONCLUSIVE"
+  },
+  "native": "NOT_RUN"
+}

@@ -1060,7 +1060,7 @@
     "render": "NOT_RUN"
   },
   "regional_mesh_r05": {
-    "status": "CANDIDATE_CPU_AND_INTEGRATED_HTTP_PASS_NATIVE_NOT_RUN",
+    "status": "PASS_NATIVE_GENERATION_AND_INDEPENDENT_GLB_VALIDATION",
     "parent_git_ref": "b0f1e832d48869b183c8876a159eebb6ddf34ad6",
     "path": "labs/babylon_geo_r05",
     "generator": "labs/regional_mesh_r05/mesh.py",
@@ -1097,9 +1097,123 @@
       "synthetic_full_region": "244800 triangles, 100 unsupported cells, shared edge heights exact, independent GLB decode PASS",
       "integrated_http": "4/4 PASS actual assembled server, synthetic geometry, mocked GDAL and rclone",
       "ui": "13/13 PASS mocked JS",
+      "native": "PASS_GENERATION; REGIONAL_GPU_NOT_RUN",
+      "production": "NOT_RUN"
+    },
+    "scope": "first regional inspection geometry; no water-aware reconstruction, buildings, water surfaces, CIR, film or visual acceptance; no source changes or redownload",
+    "native_evidence": {
+      "install": {
+        "drive_id": "13ObWkGZAYh7A9Gp28fO4yg6UGRJBev0U",
+        "sha256": "1d550411a69db622b892ca1ae88e4b6466c3dfc2c4a414c0d6c8e8a63b28c6cc",
+        "status": "PASS",
+        "ref": "267fe697cdede49334bd35d1979450d8af2080fe"
+      },
+      "generation": {
+        "drive_id": "1szfyhGq7npm3N1WhdKNO6JXkCthtOWgr",
+        "sha256": "e97e4b1df05514d022580007cfff8a47738bc1d60928873a9eed153518b5865d",
+        "status": "PASS_CPU_PREVIEW_ONLY",
+        "script_sha256": "58e02423ae9f15c0951c5409a6a998d0bd06366d03d87bf3ab987a5c829f674a"
+      },
+      "glb": {
+        "drive_id": "1nvIhy8WO3BN23rhk_jxUwbNMdjKR0bw1",
+        "sha256": "adc1f9c866a7f7e64ad72e8421f4ef42b4f866143dbf551184e71f47d30fe9e8",
+        "bytes": 9009580,
+        "meshes": 49,
+        "triangles": 228300,
+        "unique_shared_xz": 117817,
+        "images": "49/49 decoded 500x500",
+        "winding": "PASS",
+        "bounds_local_m": [
+          [
+            -3736.927,
+            -6.103712,
+            -3663.213
+          ],
+          [
+            3263.073,
+            10.302472,
+            3336.787
+          ]
+        ],
+        "shared_corner_heights": "exact",
+        "supported_cells": 114150,
+        "missing_cells": 8350,
+        "total_cells": 122500
+      },
+      "backup_report": {
+        "drive_id": "1spIn-HJE2DAVuexfLlOGJ4OSrH6dqJon",
+        "sha256": "cdbe24cb7caffbd3dfe6896222f7c621f286ea8bbb969b147809503d6123bc1c"
+      },
+      "pilot_gpu": {
+        "drive_id": "1BQkAHDp9PlDY_IG52vjGzgM66TqL86fr",
+        "sha256": "42487f36ab35cbbc174e30b0b065edf6aaa45e071d52aef41ec4411fe0be5b4d",
+        "status": "PASS reported; code and assets match; PNG not re-read",
+        "world": "pilot",
+        "triangles": 133568
+      },
+      "regional_gpu": "NOT_RUN",
+      "production": "NOT_RUN"
+    }
+  },
+  "regional_sources_r06": {
+    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "parent_git_ref": "267fe697cdede49334bd35d1979450d8af2080fe",
+    "path": "labs/babylon_geo_r06",
+    "source": "labs/regional_sources_r06/source.py",
+    "bbox_rd": [
+      113000,
+      481000,
+      120000,
+      488000
+    ],
+    "layers": 147,
+    "tile_m": 1000,
+    "source_types": [
+      "BGT pand",
+      "BGT waterdeel",
+      "AHN5 DSM 0.5 m"
+    ],
+    "local": "derived/geodata/R06_SOURCES",
+    "drive": "drive:CC6/backup/derived/geodata/R06_SOURCES",
+    "max_remaining_bytes": 6576668672,
+    "storage_reserve_bytes": 30500000000,
+    "ahndsm": {
+      "source": "https://api.ellipsis-drive.com/v3/ogc/wcs/a4a8a27b-e36e-4dd5-a75b-f7b6c18d33ec",
+      "coverage": "fc9d369f-94ca-4373-8281-a6854edb67c9",
+      "mask": "R04 two-band validator; verified real 500m DSM 962337 finite, 37663 missing"
+    },
+    "bgt": {
+      "endpoint": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/",
+      "coverage": "separate from acquisition; missing numberMatched remains INCONCLUSIVE",
+      "active": "same four-field predicate as R01; historic records preserved; cross-tile ID overlap expected; topology and deduplication pending",
+      "actual_pilot_replay": {
+        "pand": [
+          242,
+          194
+        ],
+        "waterdeel": [
+          47,
+          16
+        ]
+      }
+    },
+    "sha256": {
+      "serve.py": "7cf649420e90031b32b82b2b0ece9d0e54d58cd729fa70cc17658978d2711149",
+      "source.py": "6cb9f3b2a67589258ceb9feb3c8082ce56e1434db5896b93e8382dcfc1391258",
+      "test_source.py": "e49a646c1c1c1eb5ef057c6883c99117672e0b09238609a929714e5ea2e8376b",
+      "test_report.json": "a9eeffb811d193c9bd85d47c93b81b1ee1ab5ade9a9748bb7e9b4fdd17c1737f",
+      "app.js": "e19bdfe79c09136a62e7c808d67aad7600034d3356f76bdd26abf3dd4b7bf081",
+      "index.html": "da67115daf1b85719426119938cf7a04160a90bc014fbd540b806aa88dc03546",
+      "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
+      "test_ui.cjs": "b9208a91e52793e3fb613079d083c18efec7ed455ded7f29f0766cb6843dd0e4"
+    },
+    "tests": {
+      "python": "8/8 PASS actual integrated server/CPU/HTTP with mocked external services",
+      "actual_pilot": "PASS BGT replay and DSM 2-band mask",
+      "js": "13/13 mockflows PASS",
       "native": "NOT_RUN",
       "production": "NOT_RUN"
     },
-    "scope": "first regional inspection geometry; no water-aware reconstruction, buildings, water surfaces, CIR, film or visual acceptance; no source changes or redownload"
+    "scope": "acquisition only; R05 GLB remains unchanged, no BGT/DSM geometry or interpolation yet"
   }
 }
