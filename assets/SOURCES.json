@@ -2699,5 +2699,149 @@
       "shapely": "2.1.2"
     },
     "browser_release": "R07E unchanged"
+  },
+  "r07k_geographic_layers": {
+    "parent_git": "3b13b11c84e00c5bd3fa0f5be1aadf3e4be20933",
+    "status": "INCONCLUSIVE",
+    "scope": "Independent geographic mask production and horizontal water topology; no terrain repair, model work or browser integration",
+    "evidence": {
+      "drive_id": "1iQW_ZEyGF2TCfIzALT0VcL2bFPoQBuwg",
+      "path": "drive:CC6/evidence/CC6_R07K_GEOGRAPHIC_LAYERS_3b13b11.zip",
+      "bytes": 3862018,
+      "sha256": "9d4b851b394d24b696f801f46e6a1022a8dee46b86a0ec268ebca1a7f349f13a",
+      "report_sha256": "05dc7907a9b0ae6c77e5d0c4a81d9a342dc6f522c6f0b071c489e3d594f30b68",
+      "validation_sha256": "d8e632b6d30477adb423004a7e97299448a9eccc54028ab5b46cd88e1e0e6dc3",
+      "crc": "PASS",
+      "asset_hashes": "PASS",
+      "drive_metadata": "PASS"
+    },
+    "scripts": {
+      "tools/geographic_layers_r07k.py": {
+        "sha256": "7e77b3dd71bd320d0fe58a41d7b80bab0818f2724740f2f9173949408f7c4947",
+        "git_blob": "b834b8853eb63781e525e93dd156103a5483925e"
+      },
+      "tools/validate_geographic_layers_r07k.py": {
+        "sha256": "d0fc87c52af37f55d375f87cf90d82616fa3d910e4f6f6add3129c7326f96570",
+        "git_blob": "945f7709510302b9f85ec0a74a45eb4d9fe6de4f"
+      }
+    },
+    "legacy_sources": [
+      {
+        "kind": "road",
+        "drive_id": "1sI1hzQGVTD6-8d9saM5KLXdugL9j_uuU",
+        "sha256": "79d7faea0de7da821e055ce6e24cf0b0eea23624b957060a09907eb26e31b8b5",
+        "records_region": 9718,
+        "records_central": 3461,
+        "duplicate_geometry": 1710
+      },
+      {
+        "kind": "vegetated_ground",
+        "drive_id": "1E6v2MF2dLdkCumOF221StqgvdgJ-xHxF",
+        "sha256": "35ee889925f922cd75f77c319b3b6dbb6d25f313ad1488ca6578efb13cb33098",
+        "records_region": 5519,
+        "records_central": 1969,
+        "duplicate_geometry": 1416
+      },
+      {
+        "kind": "unvegetated_ground",
+        "drive_id": "1ou-POLLw2H5olfTpLmGIO-kMI0hMsLbP",
+        "sha256": "34af561ce3c49cec888197b6f9fe3a8b19cb43987feed902c5a72b13bfa4e63e",
+        "records_region": 10442,
+        "records_central": 3822,
+        "duplicate_geometry": 1481
+      },
+      {
+        "kind": "vegetation_object",
+        "drive_id": "1YQdnVPPX-pv1fFKr4sb-tCOaAszQ1UQq",
+        "sha256": "3c1710cb8406d59a68167b1a9bfc6d04f8a2c81ac2fa5c75a34775aea16fa6c1",
+        "records_central": 106
+      },
+      {
+        "kind": "structure",
+        "drive_id": "1CySUBvBII8rqP9oPrTl6Z350lo83jG22",
+        "sha256": "b013b0d4a687a31ecedfca3f1a2f73cc91d68871111fe104eafa56b55f6d0abd",
+        "records_central": 2
+      }
+    ],
+    "source_identity": "PASS five legacy files plus twelve existing R06 BGT payloads, no new public acquisition",
+    "legacy_coverage": "INCONCLUSIVE; geometries cover only part of 49 km2; first three layers stripped object metadata; no currentness or bridge semantics inferred",
+    "license": "INCONCLUSIVE legacy source lineage",
+    "masks": {
+      "central_bbox_rd": [
+        116200,
+        483800,
+        117400,
+        485000
+      ],
+      "central_pixel_m": 0.5,
+      "central_size": [
+        2400,
+        2400
+      ],
+      "regional_bbox_rd": [
+        113000,
+        481000,
+        120000,
+        488000
+      ],
+      "regional_pixel_m": 2,
+      "regional_size": [
+        3500,
+        3500
+      ],
+      "canonical": "layers/ GeoTIFFs with independent bands",
+      "runtime_candidates": "validated/ five RGB-only textures; zero means no record, not proven absence; no alpha premultiplication",
+      "central_overlap_cells_legacy_road_green_bare": 580768,
+      "central_unclassified_cells": 173165,
+      "central_water_building_overlap_cells": 0,
+      "readback": "PASS",
+      "native": "NOT_RUN"
+    },
+    "water": {
+      "objects": 98,
+      "triangles": 48159,
+      "area_m2": 113152.75469818163,
+      "max_object_partition_error_m2": 9.549694368615746e-12,
+      "inter_object_overlap_m2": -5.820766091346741e-11,
+      "horizontal_topology": "PASS",
+      "height": "INCONCLUSIVE"
+    },
+    "unmatched_seams": {
+      "segments": 364,
+      "building_outward_probe": {
+        "segments": 334,
+        "length_m": 667.9241256713867
+      },
+      "other_land_outward_probe": {
+        "segments": 30,
+        "length_m": 59.99998474121094
+      },
+      "method": "one metre outward midpoint probe only; does not prove complete occlusion or change acceptance",
+      "three_nonbuilding_cells": {
+        "bbox_rd": [
+          117180,
+          484040,
+          117200,
+          484100
+        ],
+        "dtm_cells": 4800,
+        "measured": 0,
+        "source_sha256": "9ccce1d58ad0c3655a3a2474b0a70826c920f20039f4fcd82cdd127c8fb2a682"
+      },
+      "repair": "NOT_RUN"
+    },
+    "environment": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "shapely": "2.1.2",
+      "rasterio": "1.5.0"
+    },
+    "browser_release": "R07E unchanged",
+    "regional_geometry": "R07J unchanged",
+    "temporary_transport": {
+      "drive_id": "1xKmpeiZJiHgebpl6zG06pWKdVnLgTIaJ",
+      "sha256": "061fb941cffa7e2d9da6cf4ae576de7f85e84ba4ad837604c5677bcedd7cf220",
+      "cleanup": "eligible only after verified commit; proof contains both scripts"
+    }
   }
 }
