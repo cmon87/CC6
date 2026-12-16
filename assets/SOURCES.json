@@ -1261,7 +1261,7 @@
     }
   },
   "regional_status_r06a": {
-    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "status": "PROJECT_FAIL_MANAGER_STARTUP_BYPASSES_INITIALIZATION",
     "parent_git_ref": "ee2f38f60a745ab2357cd2320d0564c657e8fdd8",
     "path": "labs/babylon_geo_r06a",
     "sha256": {
@@ -1286,6 +1286,33 @@
       "javascript": "14/14 PASS mocked DOM/Babylon, old revision and wrong total rejection with explicit details and recovery",
       "native": "NOT_RUN"
     },
-    "scope": "status handshake and startup guard; source worker, asset and renderer unchanged; cause of original native payload not established"
+    "scope": "status handshake and startup guard; source worker, asset and renderer unchanged; cause of original native payload not established",
+    "native_evidence": {
+      "install": "PASS R06A",
+      "drive_id": "1lMp-CN0g46NZT3038hpXyMHaUjmUg-3d",
+      "active_ref": "ba35fc52e92d21eb008bfbd8a36c1133b0370072",
+      "user_error": "Ik kan geen detail bronnen ophalen",
+      "cause": "installed manager child launcher imports module, calls preflight(), binds Handler; detail_init() only called in prepare_server(), never by manager. MESH_INFO remains None; UI disables start."
+    }
+  },
+  "regional_status_r06b": {
+    "status": "CANDIDATE_LOCAL_TESTS_PASS_NATIVE_NOT_RUN",
+    "parent_git_ref": "ba35fc52e92d21eb008bfbd8a36c1133b0370072",
+    "path": "labs/babylon_geo_r06b",
+    "sha256": {
+      "serve.py": "cea1e5d0a3581dea5250450987e0ec692d8cb39b3a79fa8dc328e557bd8aa139",
+      "test_source.py": "5bd0fedb1bae8b468412445baab0017666be50525ce4d400fa35dee72a297615",
+      "test_report.json": "8d681528995a676ba372fa7e72a227d49aa0484ed34463a8845fc232b562bfb8",
+      "app.js": "6b0bfe8f7c49e6f2585c2b12e35d6c20f0ace0d39b994ebc58bfd16b500c6f1e",
+      "index.html": "df676f2035b26be7043aea77d974dc71e6c995c6f449b4e8a239f748ecaaebcc",
+      "style.css": "5e975cbf0698d9cb0e7826296f0219b30d1db2f7595f4589e3448d16945863d4",
+      "test_ui.cjs": "db9cbbff33fb9162abedc5c66b98f522a61448382922c0d130093714b3bbbb46"
+    },
+    "fix": "preflight now performs asset_preflight and detail_init; both standalone and installed manager use same initialization; no source worker or data changes",
+    "tests": {
+      "python": "10/10 PASS; actual manager startup sequence with real R05 GLB/report, HTTP GET status and POST start accepted, duplicate/missing mesh rejected; asset preflight and acquisition mocked in startup regression",
+      "js": "14/14 mocked flows PASS",
+      "native": "NOT_RUN"
+    }
   }
 }
