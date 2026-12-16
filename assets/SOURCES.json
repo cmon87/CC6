@@ -1844,5 +1844,116 @@
     "native": "NOT_RUN",
     "production": "NOT_RUN",
     "browser_release": "R06C unchanged"
+  },
+  "r07c_seam_probe": {
+    "status": "INCONCLUSIVE",
+    "scope": "two actual seam CPU pilots; halo sensitivity and shared-solution mesh seams PASS; regional production NOT_RUN",
+    "base_ref": "0f86f0b9280629d5fe1b1a3477e3a6114fbcd1cc",
+    "tiles": [
+      "116000_484000",
+      "117000_484000"
+    ],
+    "input_hashes": {
+      "dtm": [
+        "9f7598ec341188367c001448cdf2eb76c263ab66d3e6b9538b8348240b3233bc",
+        "9ccce1d58ad0c3655a3a2474b0a70826c920f20039f4fcd82cdd127c8fb2a682"
+      ],
+      "dsm": [
+        "891278db411cd1f5e9b1af144b6d82ebb8d9c2b5426eb5789b96e3d2b65780d3",
+        "255e76570d8237c3c9c0926c970b6a309da75fb36ff8feeeceb2f62bbfb9cd3a"
+      ],
+      "pand": [
+        "fcda6ab6335e9683caeebee339c718d8f11a554cfc0cd71059c8ebc1ddd5fa37",
+        "95f6b06f871e17f6be91a17f59e1ce3e9eb776fc0c9a852ff1cf8da38d2443b4"
+      ],
+      "waterdeel": [
+        "d5f63d8f079e30f8ae43809b1a148196a41a54011b1d20fa4413a5faba249467",
+        "a86cb8d22fa43a4ab77a224f650d352773cac0851763ed0c9e008a602063bc0a"
+      ]
+    },
+    "evidence": {
+      "drive_id": "1lBEJqGfdXAykoF2pmK4EI9ef1wjHXfwS",
+      "path": "drive:CC6/evidence/CC6_R07C_SEAMS_0f86f0b.zip",
+      "bytes": 367171,
+      "sha256": "64599f83eb6cea2a867250f3ced0501e87ecd130087851127e9c1b294299fa40",
+      "zip_crc": "PASS",
+      "drive_metadata": "SHA256 and size match",
+      "land_report_sha256": "6c5037b80a1a874ee2a20da6aa6d112a25cc05d0c799b8f58eef28fe6fe0f6f8",
+      "water_report_sha256": "b19945b4df06d033d38853ee0e6d14d0fc928d21b1d542e9333595393879184e",
+      "independent_readback_sha256": "a45f883631320a1b2f51a62b603a7e9d397dea1fb46e78b957ac936796688073"
+    },
+    "script": {
+      "path": "tools/seam_probe_r07.py",
+      "sha256": "3b615fad45605b84c7f9e181b219579c967b9f7616cdc54d58fedfad73df61fc",
+      "git_blob": "7303d983ff3468c702875c52f3301c86157511fb"
+    },
+    "criteria": {
+      "halos_m": [
+        60,
+        100
+      ],
+      "halo_p95_m": 0.02,
+      "halo_max_m": 0.1,
+      "validity_mismatch": 0,
+      "unresolved_core_land": 0,
+      "seam_delta_height_m": 0.000001,
+      "seam_glb_xyz_delta_m": 0.00001,
+      "export_geometry_tolerance_m": 0.00003,
+      "export_area_error_m2": 0.01
+    },
+    "land": {
+      "bbox_rd": [
+        116900,
+        484250,
+        117100,
+        484450
+      ],
+      "common_finite_cells": 160000,
+      "p95_abs_m": 0.0011857831850647926,
+      "max_abs_m": 0.03047695755958557,
+      "halo": "PASS",
+      "seam": "PASS",
+      "vertices": 101,
+      "segments": 100,
+      "delta_xyz_m": 0,
+      "unresolved_core_land": 0
+    },
+    "water": {
+      "bbox_rd": [
+        116900,
+        484400,
+        117100,
+        484600
+      ],
+      "common_finite_cells": 148776,
+      "p95_abs_m": 0,
+      "max_abs_m": 0.0018646717071533203,
+      "halo": "PASS",
+      "seam": "PASS",
+      "vertices": 96,
+      "segments": 94,
+      "delta_xyz_m": 0,
+      "unresolved_core_land": 0
+    },
+    "export": {
+      "initial": "PROJECT_FAIL float32 collapse",
+      "zero_area_faces": 2,
+      "welded_vertices": 1,
+      "repair": "PASS on four tested GLBs",
+      "max_position_rounding_m": 0.00001513671304564923,
+      "max_area_error_m2": 0.0011919125681743026,
+      "unexpected_open_edges": 0,
+      "nonmanifold_edges": 0
+    },
+    "boundary_buildings": {
+      "crossing": 8,
+      "full_context": 7,
+      "deferred_partial": 1,
+      "ownership": "representative point of full footprint",
+      "height_acceptance": "INCONCLUSIVE"
+    },
+    "regional_worker": "NOT_RUN",
+    "native": "NOT_RUN",
+    "browser_release": "R06C unchanged"
   }
 }
