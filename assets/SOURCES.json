@@ -2369,5 +2369,123 @@
     "bag_3dbag_join": "NOT_RUN",
     "native": "NOT_RUN",
     "browser_release": "R07E unchanged"
+  },
+  "r07h_central_batch": {
+    "parent_git": "0ce680de7848a8e973957811625960f62bd208dc",
+    "status": "INCONCLUSIVE",
+    "scope": "central 1.44 km2 aligned working area covering exact 1 km2 RADION priority zone; individual group production and footprint export, not integrated release",
+    "bbox_rd": [
+      116200,
+      483800,
+      117400,
+      485000
+    ],
+    "priority_zone_rd": [
+      116236.927,
+      483836.787,
+      117236.927,
+      484836.787
+    ],
+    "counts": {
+      "selected": 36,
+      "pass": 26,
+      "produced": 22,
+      "reused": 4,
+      "inconclusive": 10,
+      "faces": 526938,
+      "glb": 104,
+      "unique_owned_buildings": 1277,
+      "seam_exact": 27,
+      "seam_reconcilable": 3,
+      "seam_inconclusive": 1,
+      "unresolved_cells": 31224,
+      "unresolved_m2": 7806,
+      "under_buildings_cells": 23253,
+      "under_one_building_cells": 23218,
+      "isolated_no_dtm_cells": 24
+    },
+    "sources": {
+      "tiles": [
+        "116000_483000",
+        "116000_484000",
+        "116000_485000",
+        "117000_483000",
+        "117000_484000",
+        "117000_485000"
+      ],
+      "verified_payloads": 24,
+      "acquisition": "No new source acquisition; 20 existing Drive payloads restored, four reused",
+      "r04_sha256": "60b3f9896ae1373a247381fb7ebbb46306aed04f32f4b00d64ce5d9b0eb29723",
+      "r06_sha256": "4fdc9bade1d02b5aa33fce828301e9957d2316fa4c57802f9c3764f799eab2c4",
+      "index_sha256": "7aa738ebb1d0d5eceec6ac4c8e057d345ddc0b5031085adcdbc02289b28a498f"
+    },
+    "scripts": {
+      "tools/produce_region_r07h.py": {
+        "sha256": "46851ed59aa1bafa1830d84248bcbe0ac094263a58f18cf223a4f2de7ecefee9",
+        "git_blob": "fa1da6471c5d58351c509e50fe3b2e38c302ad11"
+      },
+      "tools/building_inventory_r07h.py": {
+        "sha256": "dbe8f245f511c42f49004f72e44d606846efcce9b200b4bea01eb602edc92a94",
+        "git_blob": "7d351ea6ecdd81138a9915fc9de2bbf2036603b9"
+      },
+      "tools/audit_region_r07h.py": {
+        "sha256": "77b6589c63e50a625b4a81d2429ffe8cc9e780b96543c243c6044deebfc144bd",
+        "git_blob": "5eb10aa04d35200f138cfb92f38004fa01e8f418"
+      }
+    },
+    "evidence": {
+      "drive_id": "1vmcO3Yh5yhs2rdInlddu0TpPk0waX1Cb",
+      "path": "drive:CC6/evidence/CC6_R07H_CENTRAL_COMPLETE_PROOF_0ce680d.zip",
+      "bytes": 13803569,
+      "sha256": "817096c599356638d485d796edf7bf40adf6cf40d1894b72f2190d7d39a0dbc1",
+      "batch_report_sha256": "42179a7ade3c21309448488c2969d98e30813f1fe6032eb4d46d1491d74788a2",
+      "audit_sha256": "ddae404b3199ecd9e62b15ac7913ff726335ceb494139055e3b2a56c678c8248",
+      "zip_crc": "PASS",
+      "drive_metadata": "PASS",
+      "reused_groups_proof_drive_id": "1VwUNUXd05eSbJQWqInrEVgw_CrmzTmj-"
+    },
+    "building_inventory": {
+      "status": "PASS exact BGT footprints and registered BAG references only",
+      "footprints": 1333,
+      "bag_reference_records": 1333,
+      "unique_bag_references": 1333,
+      "duplicate_source_records": 22,
+      "drive_id": "1V49JYG3I0uy_RKXeVe1yi53nIKP9MPJD",
+      "path": "drive:CC6/evidence/CC6_R07H_RADION_BUILDING_PLACEMENT.zip",
+      "bytes": 519604,
+      "sha256": "8afc48679685533d60f5377dbe2cd4811c7c9ac01953a36bdfad820fe6bd0478",
+      "inventory_sha256": "1b1b332acbb98bc5e33414d7d4795a9f688099de20fdf7420b4ec0e96776da79",
+      "report_sha256": "b140784f4d481b77a7b5c6a605ffde2e246ce8e9356c555c9d8c4bffbdb47f3d",
+      "bag_join": "NOT_RUN",
+      "join_network": "ENV_BLOCKED container DNS and web API object URLs inaccessible",
+      "ground_height": "NOT_RUN",
+      "model_assignment": "NOT_RUN"
+    },
+    "largest_gap": {
+      "bgt_id": "G0363.ec26309277c24626aa1bfe6e72df1836",
+      "bag_reference": "0363100012112975",
+      "cells": 23218,
+      "footprint_area_m2": 60556.552398496766,
+      "max_distance_to_observed_m": 84.335638967165
+    },
+    "seam_conflict": {
+      "a": "117000_484400",
+      "b": "117200_484400",
+      "max_height_delta_m": 0.00010854005813598633
+    },
+    "environment": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "shapely": "2.1.2",
+      "rasterio": "1.5.0",
+      "trimesh": "4.11.1",
+      "workers": 2,
+      "worker_max_rss_mib": 514.00390625
+    },
+    "coarse_fine_transition": "NOT_RUN",
+    "water_levels": "INCONCLUSIVE",
+    "native": "NOT_RUN",
+    "browser_release": "R07E unchanged"
   }
 }
