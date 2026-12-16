@@ -1,0 +1,125 @@
+{
+  "parent_git": "2ba1e1f08ad0b2465309097eb31a73b0782ff0da",
+  "archives": {
+    "G": "0b46c9f849390b075e3a2851252b7704862ab0c8cc822ba2564f11b3cc526e25",
+    "H": "817096c599356638d485d796edf7bf40adf6cf40d1894b72f2190d7d39a0dbc1",
+    "I": "bc1d2a8b0b61f4d36a348ad96524b4e1fbf6e817d42f9bef28f1174587c280df",
+    "J": "5ad09abae1e79bee8ee296f7962d44f3a1ace40da87c99df77743d332871fe46",
+    "K": "9d4b851b394d24b696f801f46e6a1022a8dee46b86a0ec268ebca1a7f349f13a",
+    "L": "9c7bacdff9050e2ceb8e737faae6223407b3547936812dc9b29ca8935edb903c",
+    "R": "0a92abf4a20714047f6e0e9f82be0df1e047d237c15799a0b3fe95f7df14ded1"
+  },
+  "ahn": {
+    "116000_483000DTM.tif": {
+      "drive_id": "17uXhmAdBn1hqb0j6eDovSyiiV2nmuvmd",
+      "sha256": "3f79a28468740e8e4e5945720ccdd6c1960e57c5874ed9f68114d69bba6a9f0b"
+    },
+    "116000_483000DSM.tif": {
+      "drive_id": "1pY5tjzdhwaSiGQGtzaSQXZ7MInl_ciza",
+      "sha256": "e89f83f4445207f4ba478d12fdcd43cadf7e0cf930ccf1c1200c190d1944eaad"
+    },
+    "116000_484000DTM.tif": {
+      "drive_id": "1gBgDndGhMQInLt9RDuuI60sbHYxr0ge2",
+      "sha256": "9f7598ec341188367c001448cdf2eb76c263ab66d3e6b9538b8348240b3233bc"
+    },
+    "116000_484000DSM.tif": {
+      "drive_id": "1LAXcURpHCetjgG7OexDstKCMFpAfsbHA",
+      "sha256": "891278db411cd1f5e9b1af144b6d82ebb8d9c2b5426eb5789b96e3d2b65780d3"
+    },
+    "117000_483000DTM.tif": {
+      "drive_id": "1r4QVStDfhjC4iOxqxyBze33WZ2zczjPh",
+      "sha256": "a76f888b169bce00a057eba8f4fc8792da21d6d732f3796d6bbec76feb1d02f0"
+    },
+    "117000_483000DSM.tif": {
+      "drive_id": "1NFrRA2phV7lysztgwPLbenGkCdqqPWCg",
+      "sha256": "28bd53324141c3b6708e328e211d27b5746d8f5f934e89f7fd1895209cd88e10"
+    },
+    "117000_484000DTM.tif": {
+      "drive_id": "1v0wMNJ7JfKGLdFSf1kdIi55LBBwUWxN7",
+      "sha256": "9ccce1d58ad0c3655a3a2474b0a70826c920f20039f4fcd82cdd127c8fb2a682"
+    },
+    "117000_484000DSM.tif": {
+      "drive_id": "1nf9WaWVqaU-3VUXshimCGU2zJgxffXod",
+      "sha256": "255e76570d8237c3c9c0926c970b6a309da75fb36ff8feeeceb2f62bbfb9cd3a"
+    }
+  },
+  "acceptance": {
+    "cores": 104,
+    "missing_groups": 10,
+    "area_m2": 49000000,
+    "area_roundoff_m2": 1,
+    "water_objects": 98,
+    "legacy_light_min_matches_2cm": 1100,
+    "bank_freeboard_m": 0.18,
+    "city_ground_ring_delta_m": 0.5,
+    "native": [
+      "high",
+      "reveal",
+      "low",
+      "circle"
+    ]
+  },
+  "catalog": {
+    "repo": "cmon87/CC6-Facade-Lab",
+    "ref": "94460228524e2324ba83ce7c347ccddc5285c8bd",
+    "path": "tools/building_catalog_r07/Bijzondere_gebouwenregister_R07.json",
+    "sources": [
+      {
+        "id": "CC6_BIJ_01",
+        "sha256": "38187e37ad2d3f6417cbbdb52729086c4dd41b067877ca4250d1c34245ed7183",
+        "pand_candidates": [
+          "0363100012135008"
+        ],
+        "auto_place": false
+      },
+      {
+        "id": "CC6_BIJ_02",
+        "sha256": "41edfa88ec7295c26ee8ac597437852c094236bfbdb183baffffd18f5876b48c",
+        "pand_candidates": [
+          "0363100012116154"
+        ],
+        "auto_place": false
+      },
+      {
+        "id": "CC6_BIJ_03",
+        "sha256": "451dc66c107a8e9294840a464059b88297c9f56d79d719e2a526d884b48446ef",
+        "pand_candidates": [],
+        "auto_place": false
+      },
+      {
+        "id": "CC6_BIJ_04",
+        "sha256": "117605223a1b691d2990c21f7769b470032ffe3017cebddbce739aa2fc71d12e",
+        "pand_candidates": [
+          "0363100012112975"
+        ],
+        "auto_place": false
+      },
+      {
+        "id": "CC6_BIJ_05",
+        "sha256": "a39c9cc7007950193601c536bac67122006508c1c262599db3f56c468c49cd20",
+        "pand_candidates": [
+          "0363100012068139"
+        ],
+        "auto_place": false
+      },
+      {
+        "id": "CC6_BIJ_06",
+        "sha256": "d00c8a66bbe2bdab799f628fd6165134500d075cf9af8105ab6f2dd719e01383",
+        "pand_candidates": [],
+        "auto_place": false
+      },
+      {
+        "id": "CC6_BIJ_07",
+        "sha256": "04b5d9209c6035553f671922f2c9ce6ab0e58e69af793640ecef5da5f18e9726",
+        "pand_candidates": [],
+        "auto_place": false
+      },
+      {
+        "id": "CC6_BIJ_08",
+        "sha256": "f6dab24061595d2446b63e3dbba09d7096a9e643cb46a178b71d9729747941fa",
+        "pand_candidates": [],
+        "auto_place": false
+      }
+    ]
+  }
+}

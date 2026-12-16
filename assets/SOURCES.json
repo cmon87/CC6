@@ -3208,5 +3208,49 @@
       "documentation": "PASS reported"
     },
     "acceptance": "local registered file checks PASS in report; full R08 dependency extraction, integration, model dependency/license checks and native image validation not established"
+  },
+  "r08_integrated_world": {
+    "parent_git": "2ba1e1f08ad0b2465309097eb31a73b0782ff0da",
+    "revision": "R08",
+    "scope": "7x7 km offline winter preview candidate, central 1200 m detail, no choreography changes or model promotion",
+    "status": "INCONCLUSIVE",
+    "contract": "docs/WORLD_R08.md",
+    "config": "config/world_r08.json",
+    "config_sha256": "b80d314aef86c736c00aae6c9c7b4dfa3175e88eb503c0ac08cfe3f9adf25970",
+    "builder_sha256": "cc76efd56094a8e4f5fd5f77a7a9aa8f6fd88f13a643af41e1a5b12db936d5ec",
+    "inputs": [
+      "r07l_geographic_world",
+      "source_recovery_r04",
+      "r07j_regional_integration",
+      "r07k_geographic_layers",
+      "r07i_central_assembly",
+      "r07g_central_groups",
+      "r07h_central_batch"
+    ],
+    "asset": {
+      "drive_id": "1ReucX4pAT5Vmtjf54jD_Il-npLAk1l_B",
+      "path": "drive:CC6/evidence/CC6_R08_WORLD_ac63d6bba417.zip",
+      "local": "derived/geodata/R08/CC6_R08_WORLD_ac63d6bba417.zip",
+      "sha256": "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b",
+      "bytes": 18029426,
+      "drive_readback": "PASS",
+      "files": {
+        "instances.json": {
+          "bytes": 1996033,
+          "sha256": "ed447f443c0e1b8a119e0b3d81dffec8ba9bc14ea0ca8e1ea1aa65a5549c1997"
+        },
+        "world.glb": {
+          "bytes": 37218852,
+          "sha256": "62e35e3165e4e08ab4fbce523a178fe1123c1efe093fbd8a10f9ea1c0f199427"
+        }
+      },
+      "report": "report.json",
+      "rights": "INCONCLUSIVE, no redistribution"
+    },
+    "candidate_manifest": "config/browser_candidate_r08.json",
+    "release": "R07E unchanged until checked native start",
+    "rollback": "0b06a38c2cfe723ce5931a40ac39d94e50f3e5c3",
+    "evidence": "tools/evidence_r08.json",
+    "native": "NOT_RUN"
   }
 }

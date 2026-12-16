@@ -2,6 +2,6 @@
 
 Repo `cmon87/CC6`, branch `candidate/migration-r00`. Geen aparte CC6.1 repo/branch vastgesteld. Controleer werkelijke HEAD; lees AGENTS.md, DECISIONS.md, STATUS.md, EXECUTION_PLAN.md en relevante SOURCES.json entries. PARALLEL_WORK.md bepaalt eigenaarschap. STORYBOARD_R01.md bij camera/route. Lees relevante Drive bewijsinhoud, niet standaard volledige historie.
 
-Volg de eerstvolgende mijlpaal uit STATUS en actuele plan. Hergebruik het R07L herstelcontract, bronherstel R04 (boom-, infrastructuur- en pandgegevens), bestaande native R07E bewijs en gebouwen/gevelkandidaten voor zover toepasselijk. Waterhoogte: DECISIONS. R02 opschoning niet bewezen; geen opslagwinst aannemen. D2 mesh volgt van Simon.
+R08 is als samengestelde kandidaat gebouwd. Lees [WORLD_R08.md](WORLD_R08.md), SOURCES.r08_integrated_world en tools/evidence_r08.json. Controleer eerst of nieuw CC6_R08_NATIVE bewijs op Drive bestaat en vergelijk Git, wereldhash, code en beide backends. Geen GPU proef herhalen zonder aanleiding. R07E blijft actieve release en rollback. De strikte interne naad, fysieke hoogtes, peilgebieden, modelmatching, rechten en beeldacceptatie blijven open. D2 volgt van Simon. Geen scheepsintegratie, algemene bronronde of opschoning.
 
-Eén betekenisvolle integratiebatch met meetbare gates, lokaal herstel, gebundelde native proef en rollback; onafhankelijke werkstromen volgens PARALLEL_WORK. Geen nieuwe algemene inventarisatie of losse wereldpilot. Geen nieuwe installatie voor documentatiewijzigingen. Historische overdrachten: [history/INDEX.md](history/INDEX.md).
+Historische overdrachten: [history/INDEX.md](history/INDEX.md).

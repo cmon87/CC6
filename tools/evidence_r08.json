@@ -1,0 +1,141 @@
+{
+  "parent_git": "2ba1e1f08ad0b2465309097eb31a73b0782ff0da",
+  "asset_sha256": "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b",
+  "environment": {
+    "gdal": "GDAL 3.10.3, released 2025/04/01",
+    "geos": [
+      3,
+      13,
+      1
+    ],
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3"
+  },
+  "tests_environment": "Linux scratch, Node 24.24.0, Python 3.12.16 for server contract, temporary vendor/space/battery/Drive fixtures, no render",
+  "native": "NOT_RUN",
+  "visual": "NOT_RUN",
+  "server": "PASS contract fixtures and actual restored asset routes",
+  "vendor": "6 hashes match R07E WebGPU report 60bd225fbc7e354176ce3ed0f7ef0c5c3280789ae28ffc0bc925e386259fa443. Local native lock not rechecked.",
+  "checks": [
+    "/usr/bin/python3 tools/validate_world_r08.py inputs/back.zip",
+    "python tools/test_world_r08.py inputs/back.zip",
+    "node --check labs/babylon_geo_r08/app.js",
+    "node tools/test_ui_r08.cjs",
+    "node tools/validate_documentation.cjs --self-test"
+  ],
+  "readback": {
+    "status": "PASS",
+    "area_m2": 48999999.99441902,
+    "texture_sizes": [
+      3500,
+      2400
+    ],
+    "triangles": 1245465,
+    "archive_crc": "PASS",
+    "layers": {
+      "banks": 120036,
+      "central": 723554,
+      "region": 240318,
+      "roofs": 28032,
+      "walls": 62662,
+      "water": 48131,
+      "windows": 22732
+    }
+  },
+  "terrain": {
+    "bank_segments": 60018,
+    "bank_vertices_below_estimate": 0,
+    "central_land_m2": 1326847.2519167461,
+    "cores": 104,
+    "inferred_20m_background_cells": 8132,
+    "known_internal_delta_m": 0.00010854005813598633,
+    "nonmanifold_projected_edges": 0,
+    "other_unpaired_m": 0.0,
+    "previous_unmatched": 364,
+    "prior_edges_paired_xyz": 363,
+    "prior_low_bank_endpoints": 706,
+    "prior_unresolved_xyz": [
+      [
+        [
+          461.072998046875,
+          -0.339908242225647,
+          -63.2130012512207
+        ],
+        [
+          463.072998046875,
+          -0.34766173362731934,
+          -63.2130012512207
+        ]
+      ]
+    ],
+    "regional_m2": 47560000.0,
+    "residual_exact_length_m": 0,
+    "status": "INCONCLUSIVE absolute height, internal seam and background estimates",
+    "still_unpaired_exact_edges": 0,
+    "tiles": 49,
+    "total_projected_m2": 49000000.00661496,
+    "transition_cells": 244
+  },
+  "water": {
+    "connected_groups": 32,
+    "objects": 98,
+    "official": "INCONCLUSIVE"
+  },
+  "buildings": {
+    "catalog_auto_placed": 0,
+    "catalog_candidates": 4,
+    "count": 1554,
+    "methods": {
+      "3DBAG_lod11_fallback": 1,
+      "DSM70": 1501,
+      "proxy": 52
+    },
+    "scope": "BGT level0 clipped, roof proxies without model acceptance, deterministic window proxies, skip subpixel",
+    "windows": 11366
+  },
+  "placements": {
+    "counts": {
+      "clusters": 691,
+      "lights": 26334,
+      "lines": 1435,
+      "poles": 489,
+      "signals": 105,
+      "trees": 8551
+    },
+    "legacy_xz_offset_m": [
+      20.663728713989258,
+      -57.49958038330078
+    ],
+    "light_matches_2cm": 1172,
+    "method": "triangle interpolation; drop unsupported; Amsterdam/BGT before real legacy only within 1.5m; tree proxy spacing 0.8m; no legacy Y; unmatched canopy clusters only; traffic heads, no moving vehicles",
+    "status": "INCONCLUSIVE identity, legacy nonlight transform and model heights",
+    "tree_records_central": 2323
+  },
+  "ground": {
+    "bag": "0363100012112975",
+    "bag_cells": 73585,
+    "bag_ground_m": -1.125,
+    "gate": "INCONCLUSIVE",
+    "intersection_over_union": 0.9993732721190877,
+    "max_support_m": 50.82568248435037,
+    "method": "3DBAG only inside joint footprint and DTM void with local AHN support; remaining preview grid nearest support with gaussian blend, not surveyed",
+    "other_inferred_grid_cells": 1775851,
+    "ring_n": 26376,
+    "ring_quantile_m": [
+      -1.078787922859192,
+      -0.526613175868988,
+      0.47582364082336426
+    ]
+  },
+  "gates": {
+    "prior_3d_seams": "INCONCLUSIVE",
+    "native_both": "NOT_RUN",
+    "asset_restore_drive": "PASS",
+    "gpu_performance": "NOT_RUN",
+    "vr180": "NOT_RUN",
+    "physical_identity": "INCONCLUSIVE",
+    "water_levels": "INCONCLUSIVE",
+    "acceptance": "INCONCLUSIVE"
+  }
+}
