@@ -4,11 +4,11 @@ Lees AGENTS, DECISIONS, STATUS en EXECUTION_PLAN. Dit document verdeelt eigenaar
 
 | Werkstroom | Eigenaarschap | Eerstvolgend resultaat |
 |---|---|---|
-| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | Strategische audit R09.0 en daarna centrale integratie volgens de vastgelegde uitvoeringsvolgorde. Behoud bronbasis, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
+| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | R09A WebGPU en VR180-proef volgens de vastgelegde uitvoeringsvolgorde. Behoud bronbasis, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
 | Architectural Building Factory | Afzonderlijke afgebakende modelproductie; Drive CC6/Architectural_Building_Factory | Simon levert gebouwmodellen later. Alleen onafhankelijke benodigde modellevering, geverifieerde schaal/footprint/pivot, versie en rechten, gekoppeld via de bestaande CC6/BAG/BGT sleutels. Geen centrale plaatsing of runtimewijziging. |
 | Facade & Lighting Lab | cmon87/CC6-Facade-Lab, candidate/lab | Gevels, glas, ramen, interieur, verlichting, gedeelde materialen en catalogus; compatibele assetlevering. Geen parallelle centrale runtimewijziging. |
 | CHOREO | labs/choreography_r01 of expliciet afgebakende opvolger | Onafhankelijke route-, zichtlijn-, camera- en soundtrackanalyse. Behoud 8/8 numerieke fixture als beperkt bewijs. |
-| VR/EXPORT / audio | Afgebakende proef, neutrale scène | Vroege korte echte stereo VR180 proef, decoder/projectie/metadata, comfort, deterministische frames, audio/hoofdrotatie. |
+| VR/EXPORT / audio | Afgebakende proef, neutrale scène | Vroege korte echte stereo VR180 proef uitsluitend WebGPU, decoder/projectie/metadata, comfort, deterministische frames, audio/hoofdrotatie op S25 Ultra. |
 | ATMOS / VFX / schepen / VIL | Afgebakende onafhankelijke voorbereiding, bestaande assets en labs | Alleen werk met aantoonbare opbrengst; compositie in gezamenlijke wereld. D1, hero en dropship bounds/rechten; D2 wacht op Simon, R36 referentie behouden. VIL blijft onafhankelijk. |
 
 Centrale REGIE beheert één kandidaatbranch, runtime, assetcontract en actuele status. Specialisten leveren getoetste bestanden en metadata met stabiele model-ID, bron/hash/rechten, lokale herstelroute, afmetingen, footprint/pivot/assen/LOD, materiaal/licht, acceptatie en beperkingen. Centrale repo beheert geografische matching, native integratie, releasepointer en rollback. Geen twee schrijvers in dezelfde bestanden en geen main-promotie zonder acceptatie.

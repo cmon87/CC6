@@ -2,7 +2,7 @@
 
 ## Actuele regiepositie — 17 december 2026
 
-- Volgende mijlpaal: R09.0
+- Volgende mijlpaal: R09A
 - Browserrelease: R08B
 - Babylon.js: 9.40.0
 - Opslagreserve: 30000000000 bytes
@@ -29,7 +29,7 @@
 
 **R09.0 strategische audit uitgevoerd:** [STRATEGIC_AUDIT_RESULT_R09.md](STRATEGIC_AUDIT_RESULT_R09.md) op geverifieerde oudercommit 0c40638d91d52398d664f3ab803ecfd73ca5c3e6. Repo/branch, raw releasehashes, drie Drive manager-JSONs en oorspronkelijke R08A native ZIP inclusief native.json en beelden teruggelezen (SOURCES.strategic_audit_r09). R08A beeld PROJECT_FAIL voor vegetatie; Grondspots INCONCLUSIVE. R08B serverinstallatie PASS, native GPU/beeld/contextverlies NOT_RUN. De eerste Windows checkout had CRLF-hashafwijkingen; schone LF-checkout documentatiecontrole PASS. Geen productie- of releasewijziging, nieuwe render, telefoonactie, acquisitie, opruiming of promotie.
 
-**Volgende gate binnen R09.0:** Simon beslist over het voorgestelde selectieve R08 hergebruik, zichtgestuurde wereld, vroege route/VR exportketen en testscope (beslissingen B1–B5 in de audit). De bestaande 49 km² bronbasis, zones en productkwaliteit blijven behouden. WebGPU-only niet besloten; eerst gerichte native proef met beide actieve backends, daarna keuze. Geen aanpassing van DECISIONS, definitief EXECUTION_PLAN, technische contracts/gates of productie vóór de benodigde instemming; eerstvolgende implementatie na akkoord R09A. Geen audit-PASS gelijkstellen aan productacceptatie.
+**R09A gestart:** Simon kiest WebGPU-only, zonder WebGL2-tests of fallback in nieuwe productie, en stemt in met de vroege echte VR180-proef voor afspelen bij voorkeur op S25 Ultra in een smartphone-VR-bril. Zie [VR_PROBE_R09A.md](VR_PROBE_R09A.md). CPU-fixture PASS: 120 tijdstippen, 240 afzonderlijke oogposities, hemisfeerrichtingen en deterministische hervatting (SOURCES.vr_probe_r09a). B1/B2/B5 blijven onbevestigd; bronbasis, geo-gates en Drive-rechten ongewijzigd. B3/B4 zijn vervangen/vastgelegd in DECISIONS; R08B/R07E code en releasepointer intact. Native WebGPU-proef en daadwerkelijk VR-afspelen NOT_RUN; geen GPU- of VR-acceptatie. De fysieke pasvorm en speler/codec/ambisonic-ondersteuning zijn nog niet geverifieerd op het toestel.
 
 ## Lokale herstelcontrole R01 (16 december 2026)
 

@@ -3465,5 +3465,20 @@
     },
     "technical_references": "Official Babylon, Chrome, GDAL, Web APIs and Google Spatial Media links in audit section 10; current docs are not proof for pinned runtime/device.",
     "status": "Audit performed, proposals B1-B5 await explicit decisions; no architecture, release pointer, product decision, asset or final acceptance change."
+  },
+  "vr_probe_r09a": {
+    "parent_git": "d60e9e70c54dc17278f738d18accb3f9abda34d5",
+    "scope": "Simon approved WebGPU-only new production/tests, no WebGL2 fallback, and early VR180 proof targeting S25 Ultra smartphone viewer. CPU geometry/time reference only.",
+    "contract": "docs/VR_PROBE_R09A.md",
+    "reference": "tools/vr_probe_r09a/reference.cjs",
+    "reference_sha256": "1d85a95f7eb0bf4516a14754362b7d5542660466d9b39078a4d43eb870c3d089",
+    "test": "tools/vr_probe_r09a/test_reference.cjs",
+    "test_sha256": "76898eff0c2a9575a54598b18d55c990096d01eb820a4f29c00d1a7b0234d264",
+    "environment": "Windows, Node 22.17.1, CPU only",
+    "criteria": {"frame_count": 120,"eye_pose_count": 240,"hemisphere_reference": "PASS","checkpoint_reference": "PASS","native_webgpu": "NOT_RUN","render_encode_playback_audio_comfort": "NOT_RUN"},
+    "headset_candidates": ["ELECOM VRG-M02BK", "ELECOM VRG-2D3D02BK"],
+    "player_candidates": ["Tidox VR 360 Video Player", "Ultra VR Player"],
+    "compatibility": "Vendor specs and app descriptions only; physical fit and player/codec/spatial-audio support unverified. No purchase.",
+    "release": "R08B unchanged; R07E preserved"
   }
 }
