@@ -1,0 +1,1107 @@
+{
+  "schema": "cc6.bridge.support.r09b/1",
+  "status": "PASS CPU geometry; height and visuals INCONCLUSIVE",
+  "inputs": [
+    "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b",
+    "ccb1e41b3770c6555d29900a24914f0b0a5dd8530a2c188f076300784e969d57",
+    "f4cee98fb10bb25095023025b350ec7dbd0acd93caa872c6555a437e2791f25c"
+  ],
+  "rail_samples": {
+    "B": 27,
+    "A": 11
+  },
+  "decks": [
+    {
+      "id": "G0363.7c4a403c6c644e4884b127abacd46ca3",
+      "version": "d0fd9fa8-8231-2131-a73b-d8120d7d8ee1",
+      "zone_counts": {
+        "B": 13
+      },
+      "footprint_m2": 117.05918,
+      "positions": [
+        [
+          -332.709,
+          -1.651138,
+          -100.686
+        ],
+        [
+          -332.813,
+          -1.732475,
+          -110.712
+        ],
+        [
+          -332.822,
+          -1.731022,
+          -111.02
+        ],
+        [
+          -342.75,
+          -1.642709,
+          -110.906
+        ],
+        [
+          -342.764,
+          -1.638628,
+          -110.639
+        ],
+        [
+          -342.731,
+          -1.307274,
+          -108.798
+        ],
+        [
+          -342.639,
+          -1.788112,
+          -99.446
+        ],
+        [
+          -342.644,
+          -2.050585,
+          -99.145
+        ],
+        [
+          -332.698,
+          -1.489548,
+          -99.23
+        ],
+        [
+          -342.652,
+          -1.847,
+          -101.929
+        ],
+        [
+          -332.773,
+          -1.837,
+          -102.485
+        ],
+        [
+          -334.749,
+          -1.839,
+          -102.374
+        ],
+        [
+          -336.725,
+          -1.841,
+          -102.263
+        ],
+        [
+          -338.7,
+          -1.843,
+          -102.151
+        ],
+        [
+          -340.676,
+          -1.845,
+          -102.04
+        ],
+        [
+          -342.69,
+          -1.424,
+          -105.778
+        ],
+        [
+          -340.703,
+          -1.512,
+          -105.893
+        ],
+        [
+          -338.716,
+          -1.6,
+          -106.009
+        ],
+        [
+          -336.73,
+          -1.689,
+          -106.124
+        ],
+        [
+          -334.743,
+          -1.777,
+          -106.24
+        ]
+      ],
+      "top_indices": [
+        0,
+        7,
+        8,
+        0,
+        6,
+        7,
+        0,
+        9,
+        6,
+        6,
+        9,
+        5,
+        5,
+        12,
+        0,
+        0,
+        14,
+        9,
+        13,
+        14,
+        0,
+        9,
+        14,
+        12,
+        12,
+        14,
+        13,
+        12,
+        13,
+        0,
+        9,
+        15,
+        5,
+        5,
+        16,
+        12,
+        12,
+        16,
+        15,
+        15,
+        16,
+        5,
+        12,
+        15,
+        9,
+        0,
+        11,
+        5,
+        5,
+        17,
+        4,
+        4,
+        17,
+        11,
+        11,
+        17,
+        5,
+        4,
+        11,
+        0,
+        0,
+        3,
+        4,
+        0,
+        10,
+        3,
+        3,
+        18,
+        2,
+        2,
+        19,
+        10,
+        10,
+        19,
+        18,
+        18,
+        19,
+        2,
+        10,
+        18,
+        3,
+        2,
+        10,
+        0,
+        2,
+        0,
+        1
+      ],
+      "boundary_count": 9,
+      "boundary_height_sources": [
+        "land_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy",
+        "land_proxy",
+        "rail_interpolation_proxy",
+        "land_proxy",
+        "land_proxy"
+      ],
+      "thickness_m": 0.25,
+      "controls": [
+        {
+          "track": "G0363.7609d7c94208489fbe60f8b88e53779d",
+          "index": 0,
+          "zone": "B",
+          "xyz": [
+            -342.652,
+            -1.847,
+            -101.929
+          ],
+          "water_clearance_m": 1.031000020980835,
+          "rail_level": 0
+        },
+        {
+          "track": "G0363.8fcd85f2d6be463085cecac48bf54985",
+          "index": 1,
+          "zone": "B",
+          "xyz": [
+            -332.773,
+            -1.837,
+            -102.485
+          ],
+          "water_clearance_m": 1.041000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.8fcd85f2d6be463085cecac48bf54985",
+          "index": 2,
+          "zone": "B",
+          "xyz": [
+            -334.749,
+            -1.839,
+            -102.374
+          ],
+          "water_clearance_m": 1.039000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.8fcd85f2d6be463085cecac48bf54985",
+          "index": 3,
+          "zone": "B",
+          "xyz": [
+            -336.725,
+            -1.841,
+            -102.263
+          ],
+          "water_clearance_m": 1.037000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.8fcd85f2d6be463085cecac48bf54985",
+          "index": 4,
+          "zone": "B",
+          "xyz": [
+            -338.7,
+            -1.843,
+            -102.151
+          ],
+          "water_clearance_m": 1.035000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.8fcd85f2d6be463085cecac48bf54985",
+          "index": 5,
+          "zone": "B",
+          "xyz": [
+            -340.676,
+            -1.845,
+            -102.04
+          ],
+          "water_clearance_m": 1.033000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.8fcd85f2d6be463085cecac48bf54985",
+          "index": 6,
+          "zone": "B",
+          "xyz": [
+            -342.652,
+            -1.847,
+            -101.929
+          ],
+          "water_clearance_m": 1.031000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.d526ac400e434e96b1ee82e7e7e21b29",
+          "index": 0,
+          "zone": "B",
+          "xyz": [
+            -342.69,
+            -1.424,
+            -105.778
+          ],
+          "water_clearance_m": 1.454000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.d526ac400e434e96b1ee82e7e7e21b29",
+          "index": 1,
+          "zone": "B",
+          "xyz": [
+            -340.703,
+            -1.512,
+            -105.893
+          ],
+          "water_clearance_m": 1.366000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.d526ac400e434e96b1ee82e7e7e21b29",
+          "index": 2,
+          "zone": "B",
+          "xyz": [
+            -338.716,
+            -1.6,
+            -106.009
+          ],
+          "water_clearance_m": 1.2780000209808349,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.d526ac400e434e96b1ee82e7e7e21b29",
+          "index": 3,
+          "zone": "B",
+          "xyz": [
+            -336.73,
+            -1.689,
+            -106.124
+          ],
+          "water_clearance_m": 1.189000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.d526ac400e434e96b1ee82e7e7e21b29",
+          "index": 4,
+          "zone": "B",
+          "xyz": [
+            -334.743,
+            -1.777,
+            -106.24
+          ],
+          "water_clearance_m": 1.101000020980835,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.f8fd15b3806648d38b7c191afa9be66b",
+          "index": 1735,
+          "zone": "B",
+          "xyz": [
+            -342.69,
+            -1.424,
+            -105.778
+          ],
+          "water_clearance_m": 1.454000020980835,
+          "rail_level": 0
+        }
+      ],
+      "clearance_min_m": 1.031
+    },
+    {
+      "id": "G0363.9dd27ba4e7d6499c8349e74c359f90f9",
+      "version": "06839986-efba-4159-a402-c6eba6645e03",
+      "zone_counts": {
+        "A": 11
+      },
+      "footprint_m2": 118.90706,
+      "positions": [
+        [
+          144.394,
+          -0.644355,
+          -162.333
+        ],
+        [
+          144.357,
+          -0.645057,
+          -165.332
+        ],
+        [
+          104.716,
+          -0.638494,
+          -164.658
+        ],
+        [
+          104.737,
+          -0.638202,
+          -161.66
+        ],
+        [
+          125.616,
+          -0.642,
+          -165.013
+        ],
+        [
+          125.348,
+          -0.606,
+          -162.01
+        ],
+        [
+          125.507,
+          -0.624,
+          -163.216
+        ],
+        [
+          129.564,
+          -0.694,
+          -165.08
+        ],
+        [
+          129.407,
+          -0.614,
+          -162.079
+        ],
+        [
+          129.534,
+          -0.667,
+          -164.079
+        ],
+        [
+          129.503,
+          -0.641,
+          -163.079
+        ]
+      ],
+      "top_indices": [
+        0,
+        5,
+        3,
+        3,
+        5,
+        2,
+        2,
+        10,
+        0,
+        0,
+        10,
+        6,
+        6,
+        10,
+        2,
+        0,
+        8,
+        5,
+        5,
+        8,
+        6,
+        6,
+        8,
+        0,
+        5,
+        6,
+        2,
+        2,
+        4,
+        1,
+        1,
+        7,
+        0,
+        0,
+        7,
+        4,
+        4,
+        7,
+        1,
+        0,
+        9,
+        2,
+        2,
+        9,
+        4,
+        4,
+        9,
+        0
+      ],
+      "boundary_count": 4,
+      "boundary_height_sources": [
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy"
+      ],
+      "thickness_m": 0.25,
+      "controls": [
+        {
+          "track": "G0363.14960c22003445cba9792ed2938f1ba3",
+          "index": 1015,
+          "zone": "A",
+          "xyz": [
+            125.616,
+            -0.642,
+            -165.013
+          ],
+          "water_clearance_m": 1.49500008392334,
+          "rail_level": 0
+        },
+        {
+          "track": "G0363.3c15669d231a4eaaad85cfea5ec266f0",
+          "index": 0,
+          "zone": "A",
+          "xyz": [
+            125.348,
+            -0.606,
+            -162.01
+          ],
+          "water_clearance_m": 1.53100008392334,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.3c15669d231a4eaaad85cfea5ec266f0",
+          "index": 1,
+          "zone": "A",
+          "xyz": [
+            125.507,
+            -0.624,
+            -163.216
+          ],
+          "water_clearance_m": 1.5130000839233397,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.3c15669d231a4eaaad85cfea5ec266f0",
+          "index": 2,
+          "zone": "A",
+          "xyz": [
+            125.616,
+            -0.642,
+            -165.013
+          ],
+          "water_clearance_m": 1.49500008392334,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.7c71cae620d7454ba95c39234a807237",
+          "index": 1114,
+          "zone": "A",
+          "xyz": [
+            129.564,
+            -0.694,
+            -165.08
+          ],
+          "water_clearance_m": 1.44300008392334,
+          "rail_level": 0
+        },
+        {
+          "track": "G0363.af14f36c9eac4136a210b845df49ff21",
+          "index": 0,
+          "zone": "A",
+          "xyz": [
+            129.407,
+            -0.614,
+            -162.079
+          ],
+          "water_clearance_m": 1.52300008392334,
+          "rail_level": 0
+        },
+        {
+          "track": "G0363.fe83c98fd078497d86b220c9ed48ed91",
+          "index": 0,
+          "zone": "A",
+          "xyz": [
+            129.564,
+            -0.694,
+            -165.08
+          ],
+          "water_clearance_m": 1.44300008392334,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.fe83c98fd078497d86b220c9ed48ed91",
+          "index": 1,
+          "zone": "A",
+          "xyz": [
+            129.534,
+            -0.667,
+            -164.079
+          ],
+          "water_clearance_m": 1.4700000839233398,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.fe83c98fd078497d86b220c9ed48ed91",
+          "index": 2,
+          "zone": "A",
+          "xyz": [
+            129.503,
+            -0.641,
+            -163.079
+          ],
+          "water_clearance_m": 1.4960000839233398,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.fe83c98fd078497d86b220c9ed48ed91",
+          "index": 3,
+          "zone": "A",
+          "xyz": [
+            129.407,
+            -0.614,
+            -162.079
+          ],
+          "water_clearance_m": 1.52300008392334,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.487c7d96dc3844a3be60640ef3ff4e20",
+          "index": 415,
+          "zone": "A",
+          "xyz": [
+            125.348,
+            -0.606,
+            -162.01
+          ],
+          "water_clearance_m": 1.53100008392334,
+          "rail_level": 0
+        }
+      ],
+      "clearance_min_m": 1.443
+    },
+    {
+      "id": "G0363.c0d3e8ea246e42d78b79d1a7574f2e63",
+      "version": "c9bbfe40-0545-6789-1a2d-fba75bdb7655",
+      "zone_counts": {
+        "B": 8
+      },
+      "footprint_m2": 136.1372,
+      "positions": [
+        [
+          541.766,
+          -0.464144,
+          -664.001
+        ],
+        [
+          541.726,
+          -0.561152,
+          -666.856
+        ],
+        [
+          537.687,
+          -0.553961,
+          -666.813
+        ],
+        [
+          538.136,
+          -0.612808,
+          -633.204
+        ],
+        [
+          542.198,
+          -0.61472,
+          -633.246
+        ],
+        [
+          542.123,
+          -0.621488,
+          -638.511
+        ],
+        [
+          540.638,
+          -0.801,
+          -649.026
+        ],
+        [
+          539.287,
+          -0.683,
+          -649.011
+        ],
+        [
+          537.937,
+          -0.564,
+          -648.997
+        ],
+        [
+          537.9,
+          -0.496,
+          -651.762
+        ],
+        [
+          539.25,
+          -0.518,
+          -651.777
+        ],
+        [
+          540.599,
+          -0.541,
+          -651.792
+        ]
+      ],
+      "top_indices": [
+        5,
+        3,
+        4,
+        0,
+        6,
+        5,
+        5,
+        6,
+        3,
+        3,
+        11,
+        0,
+        0,
+        11,
+        6,
+        6,
+        11,
+        3,
+        0,
+        7,
+        3,
+        3,
+        8,
+        2,
+        2,
+        9,
+        7,
+        7,
+        9,
+        8,
+        8,
+        9,
+        2,
+        7,
+        8,
+        3,
+        2,
+        10,
+        0,
+        0,
+        10,
+        7,
+        7,
+        10,
+        2,
+        2,
+        0,
+        1
+      ],
+      "boundary_count": 6,
+      "boundary_height_sources": [
+        "land_proxy",
+        "land_proxy",
+        "land_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy"
+      ],
+      "thickness_m": 0.25,
+      "controls": [
+        {
+          "track": "G0363.d26bc89c77e54eaabe975c8b4ca2b1fa",
+          "index": 1,
+          "zone": "B",
+          "xyz": [
+            540.638,
+            -0.801,
+            -649.026
+          ],
+          "water_clearance_m": 1.3360000839233397,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.d26bc89c77e54eaabe975c8b4ca2b1fa",
+          "index": 2,
+          "zone": "B",
+          "xyz": [
+            539.287,
+            -0.683,
+            -649.011
+          ],
+          "water_clearance_m": 1.4540000839233398,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.d26bc89c77e54eaabe975c8b4ca2b1fa",
+          "index": 3,
+          "zone": "B",
+          "xyz": [
+            537.937,
+            -0.564,
+            -648.997
+          ],
+          "water_clearance_m": 1.5730000839233398,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.e180e68fccc646418d6b085156cabfc9",
+          "index": 0,
+          "zone": "B",
+          "xyz": [
+            537.9,
+            -0.496,
+            -651.762
+          ],
+          "water_clearance_m": 1.6410000839233398,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.e180e68fccc646418d6b085156cabfc9",
+          "index": 1,
+          "zone": "B",
+          "xyz": [
+            539.25,
+            -0.518,
+            -651.777
+          ],
+          "water_clearance_m": 1.6190000839233398,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.e180e68fccc646418d6b085156cabfc9",
+          "index": 2,
+          "zone": "B",
+          "xyz": [
+            540.599,
+            -0.541,
+            -651.792
+          ],
+          "water_clearance_m": 1.59600008392334,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.14960c22003445cba9792ed2938f1ba3",
+          "index": 0,
+          "zone": "B",
+          "xyz": [
+            537.9,
+            -0.496,
+            -651.762
+          ],
+          "water_clearance_m": 1.6410000839233398,
+          "rail_level": 0
+        },
+        {
+          "track": "G0363.7c71cae620d7454ba95c39234a807237",
+          "index": 0,
+          "zone": "B",
+          "xyz": [
+            537.937,
+            -0.564,
+            -648.997
+          ],
+          "water_clearance_m": 1.5730000839233398,
+          "rail_level": 0
+        }
+      ],
+      "clearance_min_m": 1.336
+    },
+    {
+      "id": "G0363.e872e932e84b4d4298c1da8561a8eea1",
+      "version": "22054ba2-e7c6-13b0-5201-a65abd9e83d0",
+      "zone_counts": {
+        "B": 6
+      },
+      "footprint_m2": 133.27557,
+      "positions": [
+        [
+          628.656,
+          -0.441913,
+          -636.809
+        ],
+        [
+          628.338,
+          -0.57246,
+          -667.747
+        ],
+        [
+          624.347,
+          -0.548588,
+          -667.708
+        ],
+        [
+          624.735,
+          -0.439821,
+          -634.133
+        ],
+        [
+          628.684,
+          -0.440826,
+          -634.181
+        ],
+        [
+          624.533,
+          -0.386,
+          -652.701
+        ],
+        [
+          626.519,
+          -0.427,
+          -652.723
+        ],
+        [
+          624.565,
+          -0.412,
+          -649.934
+        ],
+        [
+          626.549,
+          -0.517,
+          -649.956
+        ]
+      ],
+      "top_indices": [
+        0,
+        3,
+        4,
+        0,
+        7,
+        3,
+        3,
+        7,
+        5,
+        5,
+        7,
+        0,
+        3,
+        5,
+        2,
+        2,
+        8,
+        0,
+        0,
+        8,
+        5,
+        5,
+        8,
+        2,
+        2,
+        6,
+        1,
+        1,
+        6,
+        0,
+        0,
+        6,
+        2
+      ],
+      "boundary_count": 5,
+      "boundary_height_sources": [
+        "rail_interpolation_proxy",
+        "land_proxy",
+        "land_proxy",
+        "rail_interpolation_proxy",
+        "rail_interpolation_proxy"
+      ],
+      "thickness_m": 0.25,
+      "controls": [
+        {
+          "track": "G0363.0460d0a9ca7b4e4e97c04d3e54459533",
+          "index": 0,
+          "zone": "B",
+          "xyz": [
+            624.533,
+            -0.386,
+            -652.701
+          ],
+          "water_clearance_m": 1.7410000934600829,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.0460d0a9ca7b4e4e97c04d3e54459533",
+          "index": 1,
+          "zone": "B",
+          "xyz": [
+            626.519,
+            -0.427,
+            -652.723
+          ],
+          "water_clearance_m": 1.700000093460083,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.4c63df1e00044d52ad8c35b1e7bc6a17",
+          "index": 0,
+          "zone": "B",
+          "xyz": [
+            624.565,
+            -0.412,
+            -649.934
+          ],
+          "water_clearance_m": 1.715000093460083,
+          "rail_level": 0
+        },
+        {
+          "track": "G0363.9126f633aca8494188f85c2d674d3972",
+          "index": 1,
+          "zone": "B",
+          "xyz": [
+            626.549,
+            -0.517,
+            -649.956
+          ],
+          "water_clearance_m": 1.610000093460083,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.9126f633aca8494188f85c2d674d3972",
+          "index": 2,
+          "zone": "B",
+          "xyz": [
+            624.565,
+            -0.412,
+            -649.934
+          ],
+          "water_clearance_m": 1.715000093460083,
+          "rail_level": 1
+        },
+        {
+          "track": "G0363.e03bb9f9a78f4c96b7253fddfa19217e",
+          "index": 11,
+          "zone": "B",
+          "xyz": [
+            624.533,
+            -0.386,
+            -652.701
+          ],
+          "water_clearance_m": 1.7410000934600829,
+          "rail_level": 0
+        }
+      ],
+      "clearance_min_m": 1.61
+    }
+  ],
+  "offsets": [
+    {
+      "id": "G0363.272d828a35a0407e8e92603538bdf7ec",
+      "kind": "path",
+      "old_y": -2.335,
+      "terrain_y": -2.118862,
+      "dy_m": -0.216138,
+      "matches": [],
+      "decision": "HOLD"
+    },
+    {
+      "id": "G0363.6524ae5a559a41a7aaea7fb52ffa6396",
+      "kind": "local",
+      "old_y": -1.359,
+      "terrain_y": -1.668357,
+      "dy_m": 0.309357,
+      "matches": [],
+      "decision": "HOLD"
+    },
+    {
+      "id": "G0363.a376b37d172240ea9ff814a60d2a0ba5",
+      "kind": "local",
+      "old_y": -1.309,
+      "terrain_y": -1.713939,
+      "dy_m": 0.404939,
+      "matches": [],
+      "decision": "HOLD"
+    },
+    {
+      "id": "G0363.ad9c21ce7644406896af433ab20dff5e",
+      "kind": "path",
+      "old_y": -0.772,
+      "terrain_y": -0.705546,
+      "dy_m": -0.066454,
+      "matches": [],
+      "decision": "HOLD"
+    },
+    {
+      "id": "G0363.2e54596028c4495d91f6a217b736c6a1",
+      "kind": "abri",
+      "old_y": -0.317,
+      "terrain_y": -0.609312,
+      "dy_m": 0.292312,
+      "matches": [
+        {
+          "id": "G0363.7bed9b7c6ae942e086e2fdd87f7fc0ec",
+          "kind": "voetpad",
+          "level": 0
+        }
+      ],
+      "decision": "candidate_height_to_existing_ground",
+      "new_y": -0.609,
+      "footprint_y_range": [
+        -0.6300691677224832,
+        -0.5914099906004093
+      ]
+    }
+  ],
+  "native": "NOT_RUN",
+  "scope": "Actual BGT footprints and existing rail proxies; not surveyed heights. No changes outside A/B."
+}

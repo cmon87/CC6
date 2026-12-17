@@ -3580,5 +3580,37 @@
       "native_webgpu": "NOT_RUN",
       "visual": "NOT_RUN"
     }
+  },
+  "world_infrastructure_r09e": {
+    "parent_git": "af2c6067236b7bfc701471770e77b11a73133f83",
+    "revision": "R09E",
+    "scope": "R09B + R09D candidate: four actual A/B BGT deck outlines, existing rail height approximation, one abri adjusted to existing terrain",
+    "source": {
+      "drive_id": "1UgpFhBUAvgNLYbm8pUGH7R3rS3mFrRR_",
+      "path": "drive:CC6/evidence/CC6_R09B_INFRA_SOURCE_f4cee98fb10b.zip",
+      "bytes": 814460,
+      "sha256": "f4cee98fb10bb25095023025b350ec7dbd0acd93caa872c6555a437e2791f25c",
+      "md5": "1980859e28bbff6a4715f0b0bacac765",
+      "drive_metadata": "PASS",
+      "coverage": "INCONCLUSIVE no independent numberMatched"
+    },
+    "inputs": [
+      "r08_integrated_world",
+      "r08a_world",
+      "world_surface_r09b",
+      "world_vegetation_r09d"
+    ],
+    "candidate_manifest": "config/browser_candidate_r09e.json",
+    "contract": "docs/WORLD_INFRASTRUCTURE_R09E.md",
+    "evidence": "tools/evidence_infrastructure_r09b.json",
+    "runtime_evidence": "tools/evidence_infrastructure_runtime_r09e.json",
+    "checks": {
+      "CPU": "PASS",
+      "native_webgpu": "NOT_RUN",
+      "visual": "NOT_RUN",
+      "height": "INCONCLUSIVE"
+    },
+    "release": "R08B unchanged",
+    "rollback": "R07E preserved"
   }
 }

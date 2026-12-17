@@ -1,0 +1,128 @@
+{
+  "parent_git": "af2c6067236b7bfc701471770e77b11a73133f83",
+  "revision": "R09E",
+  "environment": "Node 24.24.0, Babylon 9.40.0 NullEngine and Python 3.12 NumPy, CPU-only",
+  "input_sha256": [
+    "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b",
+    "ccb1e41b3770c6555d29900a24914f0b0a5dd8530a2c188f076300784e969d57",
+    "f4cee98fb10bb25095023025b350ec7dbd0acd93caa872c6555a437e2791f25c"
+  ],
+  "code_sha256": {
+    "app.js": "ef7a77825077ded4c3281e73ce8b0cbd61392cc3fe025a89bf6795f9432689e6",
+    "index.html": "7d1d9ae02e4c44e27ecfe237e9c725278b1ddc349e4f0304b1256ae7162d3b0d",
+    "style.css": "c09a8f23150895b77d352845e5d326c6bab18dcf3cebe5e34b6b54dd2e941c08",
+    "serve.py": "e2e23ba42915ce5b9ed6b2cbbd6ad10726b06cf28e74fb52554ddb3855ae6589"
+  },
+  "tests": {
+    "bridge_geometry": "PASS 4 decks, 120 triangles, 38 controls, exact footprint & topology, one abri -0.292m",
+    "vegetation_regression": {
+      "status": "PASS",
+      "scope": "CPU geometry & numeric assertions only",
+      "node": "v24.24.0",
+      "babylon": "9.40.0",
+      "counts": {
+        "A": [
+          599,
+          1717,
+          3121
+        ],
+        "B": [
+          4340,
+          5131,
+          10742
+        ],
+        "outer": [
+          3612,
+          0,
+          0
+        ]
+      },
+      "zoneA_max_registered_triangles": 8345045,
+      "atlas": {
+        "opaque": 257680,
+        "brightened": 257680,
+        "mean_rgb_ratio": 1.384403117666111
+      },
+      "lighting": {
+        "lamps": 344,
+        "vertices": {
+          "central": 31689,
+          "roofs": 714,
+          "walls": 1434
+        },
+        "method": "warm vertex modulation, not measured photometry"
+      },
+      "cameras": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "near": 848,
+          "far": 28414,
+          "scrub": 13863,
+          "canopy": 6848,
+          "registered": 8551,
+          "triangles": 11929456,
+          "zoneA_registered": 599,
+          "zoneA_near": 599,
+          "zoneA_eligible": 599
+        },
+        {
+          "position": [
+            -100,
+            90,
+            -470
+          ],
+          "near": 173,
+          "far": 29089,
+          "scrub": 13863,
+          "canopy": 6848,
+          "registered": 8551,
+          "triangles": 2525557,
+          "zoneA_registered": 599,
+          "zoneA_near": 173,
+          "zoneA_eligible": 173
+        },
+        {
+          "position": [
+            -400,
+            100,
+            0
+          ],
+          "near": 352,
+          "far": 28910,
+          "scrub": 13863,
+          "canopy": 6848,
+          "registered": 8551,
+          "triangles": 5018908,
+          "zoneA_registered": 599,
+          "zoneA_near": 344,
+          "zoneA_eligible": 344
+        },
+        {
+          "position": [
+            1000,
+            0,
+            1000
+          ],
+          "near": 0,
+          "far": 29262,
+          "scrub": 13863,
+          "canopy": 6848,
+          "registered": 8551,
+          "triangles": 117048,
+          "zoneA_registered": 599,
+          "zoneA_near": 0,
+          "zoneA_eligible": 0
+        }
+      ],
+      "native_webgpu": "NOT_RUN",
+      "visual": "NOT_RUN"
+    },
+    "native_webgpu": "NOT_RUN",
+    "visual": "NOT_RUN"
+  },
+  "limits": "estimated deck heights, no physical accuracy or visual performance accepted"
+}
