@@ -1,0 +1,172 @@
+{
+  "revision": "R09F C fixture CPU R01",
+  "parent_git": "a61e9a436cfe58c7d3ee02d13f76d68a1661654d",
+  "scope": "Private isolated 250x250m source-backed C fixture; no runtime/production changes",
+  "asset": {
+    "drive_id": "1urX0RM360JLB4YbadjkQiiyLOVhomCzb",
+    "path": "drive:CC6/evidence/CC6_R09F_C_FIXTURE_CPU_R01.zip",
+    "bytes": 852535,
+    "sha256": "d88777008dc0d028d56221b0487d8ea5773700090fc8a3b0a911e4848367b369",
+    "readback": "PASS byte-identical and ZIP CRC",
+    "glb": {
+      "bytes": 1837020,
+      "sha256": "75ee3367c41d78845945a4a490fd7c70ebb40216468a2d566c9fd433fc668be9"
+    }
+  },
+  "sources": {
+    "DTM": "432df8a4c8ae189d496e734e8d2c2b7ac47becd69d2b864f0c1f4b216df60384",
+    "RGB": "a921bf9d1ca6c08af690b597bb146305bd107206a1bb2c26cac44560653c5530",
+    "waterdeel": "6c020032b797d4f012b85e5c99a460982749b2e97a62ae935833f8cbf6995020",
+    "DSM": "810e7366b81a97218d1f682a34561522a75f3c18d37c4d8dbf6e5aa7936273db",
+    "pand": "0862d17c59abfa0e85e9510f3350591ed3141c370e4140c5ebfe46ea27f0b2cf"
+  },
+  "source_gate": {
+    "source_bytes": "PASS",
+    "metadata_probe": "PASS",
+    "readback_environment": "cloud workspace GDAL, not phone",
+    "inputs": [
+      {
+        "kind": "DTM",
+        "sha256": "432df8a4c8ae189d496e734e8d2c2b7ac47becd69d2b864f0c1f4b216df60384",
+        "bytes": 3879713,
+        "status": "PASS",
+        "detail_status": "PASS",
+        "metadata_checks": {
+          "epsg_28992": true,
+          "size": true,
+          "geoTransform": true,
+          "bands": true
+        }
+      },
+      {
+        "kind": "RGB",
+        "sha256": "a921bf9d1ca6c08af690b597bb146305bd107206a1bb2c26cac44560653c5530",
+        "bytes": 2546237,
+        "status": "PASS",
+        "detail_status": "PASS",
+        "metadata_checks": {
+          "epsg_28992": true,
+          "size": true,
+          "geoTransform": true,
+          "bands": true
+        }
+      },
+      {
+        "kind": "waterdeel",
+        "sha256": "6c020032b797d4f012b85e5c99a460982749b2e97a62ae935833f8cbf6995020",
+        "bytes": 502199,
+        "status": "PASS",
+        "detail_status": "PASS"
+      },
+      {
+        "kind": "DSM",
+        "sha256": "810e7366b81a97218d1f682a34561522a75f3c18d37c4d8dbf6e5aa7936273db",
+        "bytes": 5095674,
+        "status": "PASS",
+        "detail_status": "PASS",
+        "metadata_checks": {
+          "epsg_28992": true,
+          "size": true,
+          "geoTransform": true,
+          "bands": true
+        }
+      },
+      {
+        "kind": "pand",
+        "sha256": "0862d17c59abfa0e85e9510f3350591ed3141c370e4140c5ebfe46ea27f0b2cf",
+        "bytes": 1094494,
+        "status": "PASS",
+        "detail_status": "PASS"
+      }
+    ]
+  },
+  "builder_sha256": "933b6cb5a3023c7106a593833eb53ab6dca75056385e80e9d4c67e5f4e3a7f20",
+  "validator_sha256": "3cb6c394e6fb33366cd30f364c1a09ce0ccf8e548c88626375a73c075d02122f",
+  "geometry": {
+    "bbox_rd": [
+      115500,
+      484250,
+      115750,
+      484500
+    ],
+    "origin_rd": [
+      116736.927,
+      484336.787
+    ],
+    "axes": "RH X east, Y source vertical (NAP unresolved), Z south",
+    "bbox_candidates": 118,
+    "built_count": 118,
+    "skipped_count": 0,
+    "triangles": 22556,
+    "cut_boundary_edges": 56,
+    "relative_height_range_m": [
+      2.192909,
+      21.992576
+    ],
+    "ground_radius_m": 3,
+    "ground_samples_min": 42,
+    "clipped_area_m2": 13637.585512719608,
+    "method": "valid DTM median outside building/water + valid DSM p70 inside source footprint; roof flat proxy, not 3DBAG LoD2",
+    "absolute_vertical_crs": "INCONCLUSIVE"
+  },
+  "readback": {
+    "status": "PASS",
+    "nodes": 118,
+    "triangles": 22556,
+    "bad_edges": 0,
+    "degenerate_triangles": 0,
+    "normal_mismatches": 0,
+    "max_roof_area_error_m2": 0.00001900291704259871,
+    "serialized_bounds_y": [
+      -1.3315496444702148,
+      21.216934204101562
+    ],
+    "source_crop_masks": {
+      "DTM": {
+        "valid": 174124,
+        "total": 250000,
+        "valid_fraction": 0.696496
+      },
+      "DSM": {
+        "valid": 242421,
+        "total": 250000,
+        "valid_fraction": 0.969684
+      }
+    },
+    "scope": "GLB structure/geometry and source crops only; no native visual, height truth or production"
+  },
+  "regression": {
+    "initial_global_float32_positions": "PROJECT_FAIL: one node six roof triangles flipped/degenerate after serialization; detected by independent readback",
+    "fix": "per-building local origin with node translation; same source topology and bounds, independent serialized validation PASS"
+  },
+  "outputs": {
+    "DSM_reference.tif": {
+      "bytes": 231334,
+      "sha256": "27e3b4cd455fb8ba168659ab99f2b2e5e488ab0a51d80ec1a13995619d22306e"
+    },
+    "DTM_reference.tif": {
+      "bytes": 175358,
+      "sha256": "b7078e7fb70cf10d9bed36bc764cb3f3b4feaddcee8e35f3bf79002fb50f97fa"
+    },
+    "RGB_reference.tif": {
+      "bytes": 164014,
+      "sha256": "7972c4cd232ca45b8d27233ee5ce390ffab669b8e3760f6d3c58fcce104bc91b"
+    },
+    "C_fixture_buildings.glb": {
+      "bytes": 1837020,
+      "sha256": "75ee3367c41d78845945a4a490fd7c70ebb40216468a2d566c9fd433fc668be9"
+    }
+  },
+  "criteria": {
+    "source_hashes": "PASS",
+    "clipped_geometry_and_roof_area": "PASS for emitted meshes",
+    "closed_manifold_edge_counts": "PASS for emitted meshes",
+    "ground_contact": "INCONCLUSIVE absolute alignment with R08 terrain and reference not validated",
+    "roof_height": "INCONCLUSIVE DSM p70 proxy, no 3DBAG or physical ground truth",
+    "seams": "INCONCLUSIVE artificial boundary walls for isolated fixture must be reconciled before adjacent tile integration",
+    "coverage": "PASS for all 118 bbox candidates emitted; geographic/height accuracy INCONCLUSIVE",
+    "native_blender": "NOT_RUN",
+    "native_webgpu": "NOT_RUN",
+    "visual": "NOT_RUN"
+  }
+}

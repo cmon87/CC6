@@ -3701,5 +3701,37 @@
       "native": "NOT_RUN"
     },
     "release": "R08B unchanged; R07E preserved"
+  },
+  "c_fixture_cpu_r09f": {
+    "parent_git": "a61e9a436cfe58c7d3ee02d13f76d68a1661654d",
+    "revision": "R09F C fixture CPU R01",
+    "scope": "Private isolated 250x250m source-backed C fixture; no runtime/production changes",
+    "status": "INCONCLUSIVE beyond CPU functional and serialized geometry",
+    "manifest": "config/background_fixture_r09f.json",
+    "evidence": "tools/evidence_c_fixture_cpu_r09f.json",
+    "builder": "tools/build_c_fixture_r09f.py",
+    "validator": "tools/validate_c_fixture_r09f.py",
+    "asset": {
+      "drive_id": "1urX0RM360JLB4YbadjkQiiyLOVhomCzb",
+      "path": "drive:CC6/evidence/CC6_R09F_C_FIXTURE_CPU_R01.zip",
+      "bytes": 852535,
+      "sha256": "d88777008dc0d028d56221b0487d8ea5773700090fc8a3b0a911e4848367b369",
+      "readback": "PASS byte-identical and ZIP CRC",
+      "glb": {
+        "bytes": 1837020,
+        "sha256": "75ee3367c41d78845945a4a490fd7c70ebb40216468a2d566c9fd433fc668be9"
+      }
+    },
+    "checks": {
+      "source_bytes": "PASS 5/5 Drive readback, actual workspace",
+      "source_metadata": "PASS EPSG/grid/bands and valid two-band masks",
+      "serialized_glb": "PASS 118 nodes, 22556 triangles, zero bad edges, degeneracy and normal errors",
+      "boundary": "INCONCLUSIVE 56 artificial cut edges for isolated fixture",
+      "ground_and_height": "INCONCLUSIVE absolute vertical reference and R08 terrain contact, DSM proxy",
+      "native_blender": "NOT_RUN",
+      "webgpu": "NOT_RUN",
+      "visual": "NOT_RUN"
+    },
+    "release": "R08B and R09E candidate unchanged; R07E preserved"
   }
 }

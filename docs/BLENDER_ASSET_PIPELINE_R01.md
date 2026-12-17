@@ -52,4 +52,4 @@ C proefvak RD [115500,484250,115750,484500], 250×250 m geheel in C; keuze door 
 - Compositor glare: https://docs.blender.org/manual/en/5.3/compositing/types/filter/glare.html
 - EEVEE sampling: https://docs.blender.org/manual/en/5.0/render/eevee/render_settings/sampling.html
 
-Status: onderzoek/plan en gerichte bronmetadata plus C pandreadback gereed; lokale vijf-bronnenpoort, CPU geometry, echte Blender baking, native WebGPU-fixture, visuele en finale acceptatie NOT_RUN. Geen productie- of architectuurwijziging.
+Status: onderzoek/plan en gerichte bronmetadata plus C pandreadback gereed. Vijf bestaande bronbestanden byte-identiek teruggelezen in cloud; geïsoleerde C CPU fixture met 118 gesloten pandvolumes en 22556 driehoeken opgeslagen/Drive-readback PASS (SOURCES.c_fixture_cpu_r09f). Een aanvankelijke exportprecisiefout is hersteld met lokale gebouwcoördinaten/node translation; onafhankelijke GLB test PASS. Hoogte/grondcontact/tegelnaad INCONCLUSIVE. Volgende echte Blender baking/atlasvergelijking; native Blender/WebGPU-fixture en visuele/finale acceptatie NOT_RUN. Geen productie- of architectuurwijziging.

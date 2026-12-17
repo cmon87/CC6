@@ -29,7 +29,7 @@ Benchmark R02 bewust gestopt: geen nieuwe extreme synthetische resolutietests. [
 
 ## Volgende uitvoering na techniekkeuze
 
-1. Bestaande R08/R07L/regionale broninventaris en 63.022 identifiers benutten. C bronpreflight is gereed binnen beschreven bewijsgrenzen (config/background_fixture_r09f.json); volgende lokale vijf-bronnenpoort en hoogte/geometry-gate, geen downloadherhaling. Zichtbaarheid van high reveal, duik, cirkel en horizon bepalen; pas dan ontbrekende relevante bronvlakken gericht ophalen. 3DBAG publiceert getegelde LoD1.2/1.3/2.2; specifieke bronbeschikbaarheid en rechten controleren.
+1. Bestaande R08/R07L/regionale broninventaris en 63.022 identifiers benutten. C bronpreflight is gereed binnen beschreven bewijsgrenzen (config/background_fixture_r09f.json); vijf bronnen teruggelezen in cloud en CPU fixture met 118 panden gebouwd (SOURCES.c_fixture_cpu_r09f); volgende Blender assetvergelijking, resterend hoogte/grondcontact/naadbewijs expliciet, geen downloadherhaling. Zichtbaarheid van high reveal, duik, cirkel en horizon bepalen; pas dan ontbrekende relevante bronvlakken gericht ophalen. 3DBAG publiceert getegelde LoD1.2/1.3/2.2; specifieke bronbeschikbaarheid en rechten controleren.
 2. Eén representatieve C/D-sector met echte footprintvolumes en een E-achtergrondsector als vergelijkingskandidaat. Eerst CPU bewijs (projectie, aantallen, gaten, bounds, bron/assetidentiteit, triangle/texture/geheugenbegroting), daarna één gebundelde native WebGPU-toets. Beoordeel dakzicht, stadsschaal, bewegende parallax, emissie, mistovergang, skyline en 4:3 master/PAL leesbaarheid. Meet frametijd, geheugen, temperatuur volgens bestaande regels; geen nieuwe realtime fps eis voor film. Houd R09E intact.
 3. Pas na bewijs opschalen naar zichtbare C–F delen, bijzondere gebouwen A/B vervolgens koppelen. Niet automatisch main/release wijzigen.
 
@@ -40,4 +40,4 @@ Benchmark R02 bewust gestopt: geen nieuwe extreme synthetische resolutietests. [
 - Vergelijking impostor/parallax: https://dev.epicgames.com/documentation/unreal-engine/impostor-baker-plugin-in-unreal-engine
 - Babylon KTX2: https://github.com/BabylonJS/Documentation/blob/master/content/features/featuresDeepDive/materials/using/ktx2Compression.md
 
-Status: ontwerp, bronverkenning en beperkte C-bronpreflight gereed; implementatie, CPU bouwfixture, native, beeld en prestatie NOT_RUN. Geen productie- of architectuurwijziging.
+Status: ontwerp, bronverkenning, C bronpreflight en geïsoleerde CPU bouwfixture gereed binnen bewijsgrenzen; productie-implementatie, echte Blender baking, native, beeld en prestatie NOT_RUN. Geen productie- of architectuurwijziging.
