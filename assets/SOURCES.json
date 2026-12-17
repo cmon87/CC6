@@ -3475,9 +3475,22 @@
     "test": "tools/vr_probe_r09a/test_reference.cjs",
     "test_sha256": "76898eff0c2a9575a54598b18d55c990096d01eb820a4f29c00d1a7b0234d264",
     "environment": "Windows, Node 22.17.1, CPU only",
-    "criteria": {"frame_count": 120,"eye_pose_count": 240,"hemisphere_reference": "PASS","checkpoint_reference": "PASS","native_webgpu": "NOT_RUN","render_encode_playback_audio_comfort": "NOT_RUN"},
-    "headset_candidates": ["ELECOM VRG-M02BK", "ELECOM VRG-2D3D02BK"],
-    "player_candidates": ["Tidox VR 360 Video Player", "Ultra VR Player"],
+    "criteria": {
+      "frame_count": 120,
+      "eye_pose_count": 240,
+      "hemisphere_reference": "PASS",
+      "checkpoint_reference": "PASS",
+      "native_webgpu": "NOT_RUN",
+      "render_encode_playback_audio_comfort": "NOT_RUN"
+    },
+    "headset_candidates": [
+      "ELECOM VRG-M02BK",
+      "ELECOM VRG-2D3D02BK"
+    ],
+    "player_candidates": [
+      "Tidox VR 360 Video Player",
+      "Ultra VR Player"
+    ],
     "compatibility": "Vendor specs and app descriptions only; physical fit and player/codec/spatial-audio support unverified. No purchase.",
     "release": "R08B unchanged; R07E preserved"
   },
@@ -3733,5 +3746,38 @@
       "visual": "NOT_RUN"
     },
     "release": "R08B and R09E candidate unchanged; R07E preserved"
+  },
+  "c_fixture_material_r09f": {
+    "parent_git": "731ef11dfa421fef8ebf399928f67f8cb1be00a3",
+    "revision": "R09F C material R01",
+    "scope": "isolated C 250×250m offline material candidate; no production changes",
+    "status": "INCONCLUSIVE beyond offline export and independent GLB checks",
+    "evidence": "tools/evidence_c_material_r09f.json",
+    "source": "SOURCES.c_fixture_cpu_r09f",
+    "scripts": [
+      "tools/prepare_c_material_r09f.py",
+      "tools/blender_c_material_r09f.py",
+      "tools/validate_c_material_r09f.py"
+    ],
+    "asset": {
+      "drive_id": "1na5jCem2su7Ueu5mZdoxQFEYKgbX4CKU",
+      "path": "drive:CC6/evidence/CC6_R09F_C_MATERIAL_R01.zip",
+      "bytes": 1299102,
+      "sha256": "a048f9d28ed915100bb02161de98f8398880f93f62a1ad46ac983e6775d6a5c5",
+      "readback": "PASS byte-identical and ZIP CRC",
+      "glb": {
+        "sha256": "fb4fe3fa665eaf4af3c388321025d04c68dfaa17f03c6f6f240172d1b41e32d6",
+        "bytes": 2954060
+      }
+    },
+    "checks": {
+      "geometry_and_provenance": "PASS exact triangle multiset rounded 5 decimals local, translations and extras identical",
+      "texture_and_uv": "PASS finite UV, roof registration, embedded PNG decode and emissive range",
+      "native_webgpu": "NOT_RUN",
+      "visual": "NOT_RUN",
+      "ground_height_boundary": "INCONCLUSIVE"
+    },
+    "notes": "Synthetic facade typology and snow blend, no surveyed facades or roof snow; no measured performance or visual acceptance. Facade Lab pack is 81MB and not transferred or reused for this background test; may be reused at closer distances. RGB rights retained from original source; private fixture, no external distribution.",
+    "release": "R08B, R09E candidate and R07E rollback unchanged"
   }
 }

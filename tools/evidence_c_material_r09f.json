@@ -1,0 +1,117 @@
+{
+  "parent_git": "731ef11dfa421fef8ebf399928f67f8cb1be00a3",
+  "revision": "R09F C material R01",
+  "environment": {
+    "blender": "4.3.2",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "mode": "offline CPU asset preparation, no rendering"
+  },
+  "inputs": {
+    "fixture": "SOURCES.c_fixture_cpu_r09f",
+    "rgb_sha256": "7972c4cd232ca45b8d27233ee5ce390ffab669b8e3760f6d3c58fcce104bc91b",
+    "facade_review_commit": "65c4794860af3c912efe84cbed1faebbf0650a47"
+  },
+  "script_sha256": {
+    "prepare": "434650cb1eb997bbabdd45ace14b12fffb27e6349c0e6364543f8eb1f66b4cbb",
+    "blender": "1312df8e9e84f7203acd12c5f4db166a11b2c97ade99c1c9c59fd156449eba5b",
+    "validate": "c855d3ad61f6a1d61ea190d934f9b3d656879839a262b08a402fc9bf5d8f6ed6"
+  },
+  "blender": {
+    "blender": "4.3.2",
+    "objects": 118,
+    "triangles_by_surface": {
+      "roof": 5498,
+      "wall": 11448,
+      "bottom": 5498,
+      "cut": 112
+    },
+    "elapsed_seconds": 1.171,
+    "render": "NOT_RUN",
+    "export": [
+      "FINISHED"
+    ]
+  },
+  "validation": {
+    "status": "PASS",
+    "source": {
+      "sha256": "75ee3367c41d78845945a4a490fd7c70ebb40216468a2d566c9fd433fc668be9",
+      "bytes": 1837020
+    },
+    "output": {
+      "sha256": "fb4fe3fa665eaf4af3c388321025d04c68dfaa17f03c6f6f240172d1b41e32d6",
+      "bytes": 2954060
+    },
+    "triangles": 22556,
+    "buildings": 118,
+    "surfaces": {
+      "C roof": 5498,
+      "C wall 0": 1852,
+      "C underside": 5610,
+      "C wall 1": 9596
+    },
+    "images": [
+      {
+        "name": "roof",
+        "size": [
+          250,
+          250
+        ],
+        "sha256": "239b0fb5d7056d80c6efae6861a5aee837c886df9b45fbc9410bfe56e636e38e",
+        "bytes": 92850
+      },
+      {
+        "name": "emission0",
+        "size": [
+          512,
+          512
+        ],
+        "sha256": "df9c5bab72bc022eba213748ea3ad78f72b7a9dea32d9d775b40555fc5f75001",
+        "bytes": 1527
+      },
+      {
+        "name": "wall0",
+        "size": [
+          512,
+          512
+        ],
+        "sha256": "467d80bcd10051a2d253adb27a2638377bea1a8b6bb0605d2a77670fc8f81fe0",
+        "bytes": 150462
+      },
+      {
+        "name": "emission1",
+        "size": [
+          512,
+          512
+        ],
+        "sha256": "b1ef15a4f4951e82f7f22f66a280eea44868a3abe3702679d7bd7b39d042f521",
+        "bytes": 1527
+      },
+      {
+        "name": "wall1",
+        "size": [
+          512,
+          512
+        ],
+        "sha256": "5c16da54473f73406a7034ff3d5d9556a25b48840c09fb588696799ed4d56eb3",
+        "bytes": 137718
+      }
+    ],
+    "estimated_rgba8_mip_bytes": 5925739,
+    "checks": {
+      "geometry_and_provenance": "PASS exact triangle multiset rounded 5 decimals local, translations and extras identical",
+      "texture_and_uv": "PASS finite UV, roof registration, embedded PNG decode and emissive range",
+      "native_webgpu": "NOT_RUN",
+      "visual": "NOT_RUN",
+      "ground_height_boundary": "INCONCLUSIVE"
+    }
+  },
+  "archive": {
+    "drive_id": "1na5jCem2su7Ueu5mZdoxQFEYKgbX4CKU",
+    "path": "drive:CC6/evidence/CC6_R09F_C_MATERIAL_R01.zip",
+    "bytes": 1299102,
+    "sha256": "a048f9d28ed915100bb02161de98f8398880f93f62a1ad46ac983e6775d6a5c5",
+    "readback": "PASS byte-identical and ZIP CRC"
+  },
+  "limits": "Synthetic facade typology and snow blend, no surveyed facades or roof snow; no measured performance or visual acceptance. Facade Lab pack is 81MB and not transferred or reused for this background test; may be reused at closer distances. RGB rights retained from original source; private fixture, no external distribution."
+}
