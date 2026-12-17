@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "scope": "CPU geometry & numeric assertions only",
+  "node": "v24.24.0",
+  "babylon": "9.40.0",
+  "counts": {
+    "A": [
+      599,
+      1717,
+      3121
+    ],
+    "B": [
+      4340,
+      5131,
+      10742
+    ],
+    "outer": [
+      3612,
+      0,
+      0
+    ]
+  },
+  "zoneA_max_registered_triangles": 8345045,
+  "atlas": {
+    "opaque": 257680,
+    "brightened": 257680,
+    "mean_rgb_ratio": 1.384403117666111
+  },
+  "lighting": {
+    "lamps": 344,
+    "vertices": {
+      "central": 31689,
+      "roofs": 714,
+      "walls": 1434
+    },
+    "method": "warm vertex modulation, not measured photometry"
+  },
+  "cameras": [
+    {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "near": 848,
+      "far": 28414,
+      "scrub": 13863,
+      "canopy": 6848,
+      "registered": 8551,
+      "triangles": 11929456,
+      "zoneA_registered": 599,
+      "zoneA_near": 599,
+      "zoneA_eligible": 599
+    },
+    {
+      "position": [
+        -100,
+        90,
+        -470
+      ],
+      "near": 173,
+      "far": 29089,
+      "scrub": 13863,
+      "canopy": 6848,
+      "registered": 8551,
+      "triangles": 2525557,
+      "zoneA_registered": 599,
+      "zoneA_near": 173,
+      "zoneA_eligible": 173
+    },
+    {
+      "position": [
+        -400,
+        100,
+        0
+      ],
+      "near": 352,
+      "far": 28910,
+      "scrub": 13863,
+      "canopy": 6848,
+      "registered": 8551,
+      "triangles": 5018908,
+      "zoneA_registered": 599,
+      "zoneA_near": 344,
+      "zoneA_eligible": 344
+    },
+    {
+      "position": [
+        1000,
+        0,
+        1000
+      ],
+      "near": 0,
+      "far": 29262,
+      "scrub": 13863,
+      "canopy": 6848,
+      "registered": 8551,
+      "triangles": 117048,
+      "zoneA_registered": 599,
+      "zoneA_near": 0,
+      "zoneA_eligible": 0
+    }
+  ],
+  "native_webgpu": "NOT_RUN",
+  "visual": "NOT_RUN",
+  "parent_git": "f77feabebc2741d43cb65ee469b38ad1904cd88a",
+  "inputs": {
+    "world": "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b",
+    "overlay": "ccb1e41b3770c6555d29900a24914f0b0a5dd8530a2c188f076300784e969d57"
+  },
+  "source_sha256": "902c5ba8496cd2a8d6bcf4b8c4827a2b553aa4acd011b91ef03f6b4f72be4575",
+  "tests_sha256": "c1f8536614d6fb2744a44ecf011d3be479fd781cd582e6eb5201a41b617fc29a"
+}

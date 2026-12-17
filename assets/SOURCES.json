@@ -3554,5 +3554,31 @@
       "native": "NOT_RUN"
     },
     "release": "R08B unchanged; R07E preserved"
+  },
+  "world_vegetation_r09d": {
+    "parent_git": "f77feabebc2741d43cb65ee469b38ad1904cd88a",
+    "revision": "R09D",
+    "scope": "A registered tree LOD 500m, AB cross atlas and scrub, A local lighting",
+    "status": "INCONCLUSIVE",
+    "inputs": [
+      "r08_integrated_world",
+      "r08a_world",
+      "world_zones_r09a"
+    ],
+    "cc51_reference": {
+      "drive_id": "1TFU4CjfgEn_IKqtofcjzyjrEiD9h2fME",
+      "sha256": "85beac43fc5f171e7bf1cd4a87b3d69d6c24e4c601da924d34368ebeb2cf435d",
+      "bytes": 23629690,
+      "member": "labs/world/r25/web/details_r30.js"
+    },
+    "candidate_manifest": "config/browser_candidate_r09d.json",
+    "evidence": "tools/evidence_vegetation_r09d.json",
+    "contract": "docs/WORLD_VEGETATION_R09D.md",
+    "release": "R08B unchanged",
+    "checks": {
+      "CPU": "PASS",
+      "native_webgpu": "NOT_RUN",
+      "visual": "NOT_RUN"
+    }
   }
 }

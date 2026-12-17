@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "revision": "R09D",
+  "path": "labs/babylon_geo_r09d",
+  "files": {
+    "app.js": "902c5ba8496cd2a8d6bcf4b8c4827a2b553aa4acd011b91ef03f6b4f72be4575",
+    "index.html": "ffdb3f8019c38389b4e75febe2413be4a97883be86bd1a5131e72c53c2d9c589",
+    "style.css": "c09a8f23150895b77d352845e5d326c6bab18dcf3cebe5e34b6b54dd2e941c08",
+    "serve.py": "de367daf3000c03008f75a88470c2c881b9b496fa4aef9b3569441557cd6202a"
+  }
+}
