@@ -1,6 +1,6 @@
 # CC6 storyboard R01 — werkdocument
 
-Datum: 15 december 2026. Productbesluiten uitsluitend in DECISIONS.md, inclusief de nieuwe aanvulling over afdaling en dropships. Dit document operationaliseert die besluiten; de scène-indeling en timing zijn kandidaat, geen nieuwe acceptatie. Eén doorlopend third-personshot voor film en vooraf gerenderde stereo-VR180.
+Datum: 15 december 2026. Productbesluiten uitsluitend in DECISIONS.md, inclusief de nieuwe aanvulling over afdaling en dropships. Dit document operationaliseert die besluiten; de scène-indeling en timing zijn kandidaat, geen nieuwe acceptatie. Eén doorlopend third-personshot voor 4:3-film op Denver CRT.
 
 | Scène | Werkindeling | Status |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Scènes kunnen in de uiteindelijke tijdlijn overlappen. S06 is geen kort los sho
 
 - Maak eerst een bovenaanzicht, hoogteprofiel en tijdlijn van hero, camera, dropships, D1, D2 en wolken. Steile gemiddelde daling en beperkte horizontale verplaatsing aantonen; exacte grenzen met Simon vastleggen vóór routeacceptatie. Lokaal RD-metersysteem, NAP/dakhoogtes en zichtafstand expliciet.
 - Voor iedere geselecteerde inhaalactie vastleggen: begin/einde, relatieve snelheid, afstand hero/schip/camera, silhouet- en schermdekking en duur van leesbaar zicht. Twee of drie afzonderlijke near misses, geen doorsnijding van volumes; geometrische en temporele speling toetsen met werkelijke modelschaal. Zachte relatieve inhaalsnelheid waar nodig om schip goed te tonen.
-- Hero-beweging en camerabeweging afzonderlijk ontwerpen. Zigzag en rollende hero moeten leesbaar zijn; geen verplichte camerarroll, geen cuts, botsingsvrije camerapaden, vloeiende overgangen. Filmframing en stereoscopische VR180-comfortproef afzonderlijk; nog geen vaste numerieke grenzen.
+- Hero-beweging en camerabeweging afzonderlijk ontwerpen. Zigzag en rollende hero moeten leesbaar zijn; geen verplichte camerarroll, geen cuts, botsingsvrije camerapaden, vloeiende overgangen. Filmframing en leesbaarheid op 4:3 CRT; nog geen vaste numerieke grenzen.
 - Wolken als ruimtelijke structuur, zichtvensters voor onthullingen en inhalen; geen vastgelegde hoogte of aantal lagen. D2 en wolken mogen de hero/dropshipmomenten niet onbedoeld verbergen.
 - Afremmen en overgang naar cirkelvlucht controleren op continuïteit van positie/snelheid, gebouwvrijheid, zicht op RADION en cameraframing. Definitieve hoogte/straal/aanvliegzijde nog kiezen.
 
@@ -33,4 +33,4 @@ CC5.1 vastgepinde referentie: commit 31adfd94c91cfa845e84c31d5ac4f09c08b3981f, l
 
 ## Open
 
-Start rond 5 km volgens het aanvullende zonebesluit; exacte doorbraakhoogte, eerste zicht op RADION, wolkenopbouw, posities D1/D2, hoogte- en snelheidsprofiel, aantal gewone inhaalacties, near-miss-afstanden, finale hoogte/straal/aantal rondes, timing en camera. De gebruiker hoeft deze nu niet allemaal te kiezen. Gebruik de goedgekeurde detailzones uit DECISIONS als uitgangspunt voor de R09.0 zichtanalyse. Geen nieuwe geografische rasterpilot. Toets cirkel, zichtlijnen, 180° stereodekking en horizon voordat de nieuwe detailpipeline wordt vastgelegd.
+Start rond 5 km volgens het aanvullende zonebesluit; exacte doorbraakhoogte, eerste zicht op RADION, wolkenopbouw, posities D1/D2, hoogte- en snelheidsprofiel, aantal gewone inhaalacties, near-miss-afstanden, finale hoogte/straal/aantal rondes, timing en camera. De gebruiker hoeft deze nu niet allemaal te kiezen. Gebruik de goedgekeurde detailzones uit DECISIONS als uitgangspunt voor de R09.0 zichtanalyse. Geen nieuwe geografische rasterpilot. Toets cirkel, zichtlijnen, 4:3 camerabeeld en horizon voordat de nieuwe detailpipeline wordt vastgelegd.

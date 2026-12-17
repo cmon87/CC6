@@ -3480,5 +3480,24 @@
     "player_candidates": ["Tidox VR 360 Video Player", "Ultra VR Player"],
     "compatibility": "Vendor specs and app descriptions only; physical fit and player/codec/spatial-audio support unverified. No purchase.",
     "release": "R08B unchanged; R07E preserved"
+  },
+  "crt_probe_r09a": {
+    "parent_git": "3434965b4444a0021be2364f4f65b8b13afd6172",
+    "scope": "User cancels VR entirely; Denver TVD-1401UOC PAL 4:3 film, WebGPU-only preserved",
+    "contract": "docs/CRT_PROBE_R09A.md",
+    "device_data": "User supplied; exact connector unverified; related TVD-1401 manual differs in power rating",
+    "references": [
+      "https://www.itu.int/rec/R-REC-BT.601",
+      "https://www.manualslib.com/manual/3647944/Denver-Tvd-1401.html?page=26"
+    ],
+    "master_proposal": "1440x1080 25p square pixels",
+    "delivery_target": "720x576 4:3 PAL 25 frames/50 fields, Rec.601",
+    "criteria": {
+      "native_webgpu": "NOT_RUN",
+      "render_encode": "NOT_RUN",
+      "physical_connection": "INCONCLUSIVE",
+      "crt_playback": "NOT_RUN"
+    },
+    "release": "R08B unchanged; R07E preserved"
   }
 }

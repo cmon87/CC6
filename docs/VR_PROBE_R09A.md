@@ -1,3 +1,5 @@
+> **HISTORISCH / VERVALLEN:** Simon heeft VR volledig geschrapt op 17 december 2026. Geen actuele uitvoeringsopdracht; zie CRT_PROBE_R09A.md en DECISIONS.md.
+
 # R09A — kleine WebGPU VR180 uitvoerproef
 
 ## Doel en grens

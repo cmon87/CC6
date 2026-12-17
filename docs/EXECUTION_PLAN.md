@@ -4,9 +4,9 @@
 
 Deze sectie operationaliseert de bestaande besluiten en vervangt eerdere volgordeadviezen waar nodig; historische gegevens/acceptatiecriteria blijven behouden. De geografische pilot is gepasseerd binnen bewezen scope. R07L/R08 input en R08A lagen blijven herstelbasis; R07E blijft rollback. Geen herstart; nieuwe productie en tests volgen het WebGPU-only besluit in DECISIONS.
 
-### R09A — WebGPU en vroege VR180-proef (kritiek pad)
+### R09A — WebGPU en vroege CRT-filmproef (kritiek pad)
 
-R09.0 is afgerond: [STRATEGIC_AUDIT_RESULT_R09.md](STRATEGIC_AUDIT_RESULT_R09.md). Simon kiest WebGPU-only en de vroege VR180-proef. Volg [VR_PROBE_R09A.md](VR_PROBE_R09A.md) voor de afgebakende verticale uitvoerproef op S25 Ultra en afspeelvalidatie. Eén primaire backend; geen WebGL2-init, test, vergelijkingsrun of fallback in nieuwe code. Eerst de kleine lokale WebGPU-proef, deterministiciteit, stereo/decoder/audio/comfort; geen nieuw terrein of volledige wereldexport. Bundel relevante R08B WebGPU-beeldtoets waar dit zonder dubbele start kan. Houd R08B en R07E ongewijzigd als historische herstelpunten. Nieuwe productiecode pas als scoped kandidaat; pas releasepointer wijzigen bij gecontroleerde compatibele release. B1/B2/B5 uit de audit nog open; geen wijziging aan bestaande geo-architectuurbesluiten, decodegate of Drive-rechten zonder instemming.
+R09.0 is afgerond: [STRATEGIC_AUDIT_RESULT_R09.md](STRATEGIC_AUDIT_RESULT_R09.md). Simon kiest WebGPU-only en uitsluitend 4:3-film voor Denver TVD-1401UOC. Volg [CRT_PROBE_R09A.md](CRT_PROBE_R09A.md) voor de korte uitvoerproef met één camera op S25 Ultra en PAL/CRT-validatie. Geen WebGL2-init, test, vergelijkingsrun of fallback; geen VR-proef, nieuwe wereldbouw of volledige wereldexport. Bundel relevante R08B WebGPU-beeldtoets waar dit zonder dubbele start kan. Houd R08B en R07E ongewijzigd als historische herstelpunten. Nieuwe productiecode pas als scoped kandidaat; pas releasepointer wijzigen bij gecontroleerde compatibele release. B1/B2/B5 uit de audit nog open; geen wijziging aan bestaande geo-architectuurbesluiten, decodegate of Drive-rechten zonder instemming.
 
 ### R08 — behouden werk en open technische punten (geen opdracht tot herhaling)
 
@@ -20,7 +20,7 @@ De basis R08 is op beide backends functioneel beoordeeld. [R08A](WORLD_R08A.md) 
 
 ### Parallel werk met aantoonbare onafhankelijkheid
 
-- Vroege route- en zichtlijnanalyse op tijdelijke geometrie; timing/soundtrack/near misses en vrije camera los van hero. Geen nieuwe D2-selectie. Klein VR180 testfragment vóór zware productie: stereo-projectie, metadata, decoder, comfort, deterministische framecadans, audio en hoofdrotatie. Dit is een risicoproef, geen filmacceptatie.
+- Vroege route- en zichtlijnanalyse op tijdelijke geometrie; timing/soundtrack/near misses en vrije camera los van hero. Geen nieuwe D2-selectie. Klein 4:3-testfragment vóór zware productie: compositie, bewegingscadans, kleur, overscan, audio en fysieke PAL-weergave. Dit is een risicoproef, geen filmacceptatie.
 - Gebouwfabriek en Facade Lab leveren waar onafhankelijk nodig versiegebonden gedeelde catalogus en materiaalresultaten. Simon levert de gebouwmodellen later; geen nieuwe modelproductie in de audit. Geen nieuwe modelviewer tenzij bestaande tooling een bewezen blokkade heeft. Review noodzakelijke nieuwe beelden in gebundelde native sessie.
 
 ### R09B — cinematografische winternacht (voorlopig na audit)
@@ -30,7 +30,7 @@ Gedeelde wereldmaterialen, sneeuwverdeling, glas/ramen, stadslicht, waterreflect
 Centrale tijdlijn, D1 onthulling, steile afdaling, leesbare dropshippassages met twee/drie near misses, hero-roll en onafhankelijke camera, afremming en cirkelvlucht, wolkenvensters. Routeonderzoek al parallel aan R08. Exacte creatieve keuzes en grenzen volgens STORYBOARD en DECISIONS; geen definitieve timing zonder bewijs.
 
 ### R11 — filmproductie
-D2 mesh van Simon koppelen aan bewezen R36 fysicareferentie pas na compatibiliteitstoets; VFX, audio en finale stereoscopische uitvoer. Filmkwaliteit leidend, native/VR/export/visuele acceptatie apart. Deze nummers zijn werkmijlpalen, geen garantie van een bepaald aantal commits.
+D2 mesh van Simon koppelen aan bewezen R36 fysicareferentie pas na compatibiliteitstoets; VFX, audio en finale 4:3-filmuitvoer. Filmkwaliteit leidend, native/export/CRT/visuele acceptatie apart. Deze nummers zijn werkmijlpalen, geen garantie van een bepaald aantal commits.
 
 ### Rendement en stopregels
 Gebruik gewone ChatGPT voor regie en kleine analyses, Codex voor coherente code/integratie en regressies, Work voor complexe multibestandverwerking, ImageGen/Meshy voor gerichte unieke referenties/modellen, Termux voor lokale geodata/installatie/bewijs, S25 voor native GPU, Blender op pc voor modelbewerking/baking waar rendabel. Externe GPU uitsluitend bij meetbaar voordeel, betaald alleen na toestemming. Babylon-versie volgens STATUS en actuele release gepind laten tenzij bewezen noodzaak.
@@ -40,7 +40,7 @@ Geen algemene nieuwe bronrondes: ontbrekende bron uitsluitend gericht op blokkad
 - Bestaande volledige decodegate voor 98 originele RGB/CIR-tegels vóór volledige geo-acceptatie; B2 uit de audit is niet goedgekeurd; geen stilzwijgende versoepeling. Kandidaat gebruikt bewezen inputtegels; geen volledig ongecomprimeerd mozaïek (117,6 GB). Verwerk blokgewijs, bronresolutie behouden. 25 cm werkresolutie voorlopig, 5 cm bron geen verplichte runtime-resolutie. Bevestig AHN-jaargang, verticale CRS/NAP en 2-bandsemantiek; controleer maskers/NaN, holdout en water-/gebouwgrenzen. Behoud gemeten DTM; geen nulvulling of DSM als maaiveld.
 - Scheid brondekking, actuele selectie, fysieke volledigheid, geometrie/topologie, bronrechten, afgeleide output, native backend, beeld/UX en export. BGT pand/waterdekking binnen getoetste snapshot niet herhalen zonder aanleiding. Andere lagen apart. Rechten vóór externe verspreiding. Herstelpaden CC5 behouden tot geverifieerd alternatief.
 - Eén metrische RD/NAP-transformatie; assen RH X oost, Y boven, Z zuid; oorsprong/bbox volgens config/region_r01.json. Roundtrip, bekende afstanden, grondcontact/pivot, schaal en camera controleren; absolute hoogte afzonderlijke gate.
-- Eén tijdreferentie in seconden, vaste simstap los van preview/output fps; render frame t=n/fps, audio sample-clock; markers, deterministisch hervatten en stereo oogcamera's toetsen. Exportresolutie/fps pas na proef. Hoofdrotatie-afhankelijke audio niet bewezen door vooraf gemixte binaurale audio; spelercompatibiliteit toetsen, geen stille downgrade. Vrije inspectie is niet vrije translatie in VR180.
+- Eén tijdreferentie in seconden, vaste simstap los van preview/output fps; render frame t=n/fps, audio sample-clock; markers, één filmcamera en deterministisch hervatten toetsen. PAL 25 fps en 4:3 zijn doel; masterresolutie, codec en signaalvorm na proef bevestigen. Vrije inspectie blijft uitsluitend ontwikkelfunctie.
 - D2 R36 is referentie tot body mapping, rest pose, pivot, schaal, massa/inertie, timing en nieuwe mesh/VFX-compatibiliteit bewezen zijn. Geen selectie voor Simon overnemen.
 - Browser manager R01 accepteert vier bestanden per release volgens manifest en allowlist. Behoud beveiligingscontract; R08B past in de bestaande vier bestanden en heeft een apart kandidaatmanifest. Bij latere incompatibiliteit: afzonderlijk ontworpen en geteste expliciete managerupgrade met rollback; geen stilzwijgende uitbreiding, browsergestuurde shell of verborgen runtime downloads.
 - Migratie/opschoning volgens AGENTS en MIGRATION; per gescopeerde overdracht acceptatie, geen verwijdering CC5.1 voor volledige migratieacceptatie. Huidige geo- en lichtkandidaten niet als filmacceptatie behandelen.

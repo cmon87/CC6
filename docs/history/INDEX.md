@@ -30,3 +30,7 @@ Vóór R08B staan de vervangen actuele status, planning en overdracht in [Git op
 ## Overgang naar R09.0 (17 december 2026)
 
 De geverifieerde oudercommit `118ffef39369920f01a9cf09f0faf1775d3918a4` bewaart de eerdere [projectdocumentatie](https://github.com/cmon87/CC6/tree/118ffef39369920f01a9cf09f0faf1775d3918a4/docs), AGENTS.md en assets/SOURCES.json. Historische zoneadviezen, R08 installatiestarters en de vorige volgorde zijn geen actuele opdrachten. De R08B releasepointer, runtime en wereldbestanden blijven onveranderd; nieuwe managerbewijzen zijn geregistreerd in SOURCES. Het zonebesluit en auditopdracht zijn vastgelegd, nog geen nieuwe rendererarchitectuur of implementatie.
+
+## Overgang van VR naar CRT (17 december 2026)
+
+De exacte oudercommit [3434965b4444a0021be2364f4f65b8b13afd6172](https://github.com/cmon87/CC6/tree/3434965b4444a0021be2364f4f65b8b13afd6172) bewaart de eerdere VR-keuzes, CPU-fixture en volledige plan/status. De VR-proef is ingetrokken, geen nieuwe uitvoering. Historische auditresultaten blijven bewijs, geen huidige opdracht.
