@@ -2,7 +2,7 @@
 
 ## Actuele regiepositie — 17 december 2026
 
-**R09F ontwerpprioriteit:** [achtergrondstad C–F](WORLD_BACKGROUND_R09F.md). Hybride 3D, HLOD, 2.5D en horizon als werkvoorstel, bijzondere gebouwen uitgesteld. Blender Android offline gereedschapsproef R02/R03 functioneel PASS voor synthetische LOD, bake, transparant billboard en geïsoleerde GLB roundtrip (SOURCES.blender_android_probe_r03). Werkelijke stadsasset, nieuwe bronverwerving, runtime en beeldacceptatie NOT_RUN. R09E blijft laatste runtimecodekandidaat.
+**R09F ontwerpprioriteit:** [achtergrondstad C–F](WORLD_BACKGROUND_R09F.md). Hybride 3D, HLOD, 2.5D en horizon als werkvoorstel, bijzondere gebouwen uitgesteld. Blender Android offline gereedschapsproef R02/R03 functioneel PASS voor synthetische LOD, bake, transparant billboard en geïsoleerde GLB roundtrip (SOURCES.blender_android_probe_r03). EEVEE filmproef R01 op S25 Ultra/Vulkan: drie 720×540 PNG's (66 objecten, 32 samples), 8,439/2,040/1,543 s, bestand/beeldreadback PASS voor synthetische functie (SOURCES.blender_android_render_r01). Werkelijke stadsasset, duurzame prestaties, nieuwe bronverwerving, Babylon-runtime en filmbeeldacceptatie NOT_RUN. R09E blijft laatste runtimecodekandidaat.
 
 - Volgende mijlpaal: R09B
 - Browserrelease: R08B

@@ -1,0 +1,133 @@
+{
+  "report": {
+    "revision": "Render R01",
+    "utc": "2026-12-17T07:19:32.015611+00:00",
+    "blender": "5.3.0",
+    "build": "ee5957e36dc9",
+    "gpu": "Adreno (TM) 830",
+    "backend": "VULKAN",
+    "script_sha256": "4ed94728ea0eaf41fd64d4d7a951063e85b99458b3d7bd82965ce5ccf1e94487",
+    "scope": "Synthetic night city; not CC6 production assets or Babylon WebGPU",
+    "frames": [
+      {
+        "frame": 1,
+        "file": "frame_001.png",
+        "seconds": 8.439,
+        "status": "PASS",
+        "size": [
+          720,
+          540
+        ],
+        "sample_luminance_range": [
+          0.02222222291554014,
+          0.8366013765335083
+        ],
+        "sample_luminance_mean": 0.21100049998941917,
+        "bytes": 378388,
+        "sha256": "50ca09ff503fecc6c71a509fcb0e3da18bc5f98355ed33f0fd7fbcda81e3a4a1"
+      },
+      {
+        "frame": 2,
+        "file": "frame_002.png",
+        "seconds": 2.04,
+        "status": "PASS",
+        "size": [
+          720,
+          540
+        ],
+        "sample_luminance_range": [
+          0.019607844452063244,
+          0.8209150830904642
+        ],
+        "sample_luminance_mean": 0.21196550322367028,
+        "bytes": 372645,
+        "sha256": "b36041a4f9ef7bdab40a5f6b5cad8bb4465f6359b5abc4f0c0c42b2dd0d7a5c8"
+      },
+      {
+        "frame": 3,
+        "file": "frame_003.png",
+        "seconds": 1.543,
+        "status": "PASS",
+        "size": [
+          720,
+          540
+        ],
+        "sample_luminance_range": [
+          0.02222222291554014,
+          0.8235294620196024
+        ],
+        "sample_luminance_mean": 0.2122852849440248,
+        "bytes": 366983,
+        "sha256": "21613a60fa43b2ccdfba152ef60424b3db10f5a00ac31de6bfcb15d2fcec445e"
+      }
+    ],
+    "completed": true,
+    "status": "PASS",
+    "visual_acceptance": "NOT_RUN",
+    "settings": {
+      "engine": "BLENDER_EEVEE",
+      "resolution": [
+        720,
+        540
+      ],
+      "aspect": "4:3 square pixels",
+      "fps": 25,
+      "samples": 32,
+      "objects": 66,
+      "window_quads": 511
+    },
+    "cleanup": "PASS",
+    "elapsed_seconds": 12.295,
+    "battery_before": {
+      "status": "PASS",
+      "utc": "2026-12-17T07:19:29.465416+00:00",
+      "data": {
+        "present": true,
+        "technology": "Li-ion",
+        "health": "GOOD",
+        "plugged": "PLUGGED_AC",
+        "status": "CHARGING",
+        "temperature": 29.7,
+        "voltage": 4128,
+        "current": 3203125,
+        "current_average": 3322656,
+        "percentage": 44,
+        "level": 44,
+        "scale": 100,
+        "charge_counter": 2175600,
+        "cycle": 0
+      }
+    },
+    "battery_after": {
+      "status": "NOT_RUN",
+      "utc": "2026-12-17T07:19:44.339608+00:00"
+    },
+    "transport_cleanup": "PASS: original installation ZIP removed",
+    "temporary_script_cleanup": "PASS"
+  },
+  "readback": {
+    "archive": {
+      "library_file_id": "libfile_2c628ead36548191aa9ac457c519ea95",
+      "name": "CC6_Blender_Render_R01_20261217_081932_014712_BEWIJS.zip",
+      "bytes": 1120639,
+      "sha256": "b0a02c7220e8490f6b2902cb28583cedbe8f86e0a3d6f026f6a161a5fd4510c4",
+      "local_readback": "PASS CRC, all PNG sizes and SHA256, script SHA256; visually inspected all three"
+    },
+    "verified_png_count": 3,
+    "decoded_dimensions": [
+      720,
+      540
+    ],
+    "distinct_png_sha256": true,
+    "script_sha256_matches": true,
+    "visual_observation": "All frames visible, coherent night geometry, lit windows and ground illumination/reflections; blocky artificial test scene with short horizon, no film quality acceptance."
+  },
+  "acceptance": {
+    "functional_render": "PASS",
+    "visual_function": "PASS visible geometry, window emissive, road light reflections, distinct views",
+    "film_quality": "NOT_RUN",
+    "production_performance": "NOT_RUN",
+    "battery_after": "NOT_RUN",
+    "cleanup": "PASS reported"
+  }
+}

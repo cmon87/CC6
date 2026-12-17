@@ -3637,5 +3637,28 @@
       "cleanup": "PASS original scene restored; transport cleanup NOT_RUN on phone"
     },
     "provenance": "User supplied R02/R03 JSON transcripts; artifact bytes not independently transferred; script hashes checked locally."
+  },
+  "blender_android_render_r01": {
+    "parent_git": "fb1b9145b55ece1d3a2a36bbfca5c1532275ba3b",
+    "revision": "Blender Render R01",
+    "scope": "Synthetic 66-object EEVEE city with 511 window quads; three 720x540 PNGs on S25 Ultra. Not production rendering.",
+    "evidence": "tools/evidence_blender_render_r01.json",
+    "script": "tools/blender_android/render_r01/CC6_Blender_Render_R01.py",
+    "archive": {
+      "library_file_id": "libfile_2c628ead36548191aa9ac457c519ea95",
+      "name": "CC6_Blender_Render_R01_20261217_081932_014712_BEWIJS.zip",
+      "bytes": 1120639,
+      "sha256": "b0a02c7220e8490f6b2902cb28583cedbe8f86e0a3d6f026f6a161a5fd4510c4",
+      "local_readback": "PASS CRC, all PNG sizes and SHA256, script SHA256; visually inspected all three"
+    },
+    "checks": {
+      "functional_render": "PASS",
+      "visual_function": "PASS visible geometry, window emissive, road light reflections, distinct views",
+      "film_quality": "NOT_RUN",
+      "production_performance": "NOT_RUN",
+      "battery_after": "NOT_RUN",
+      "cleanup": "PASS reported"
+    },
+    "notes": "EEVEE Vulkan offline; no change to WebGPU-only Babylon production. No extrapolation to full world or sustained performance."
   }
 }
