@@ -4340,5 +4340,79 @@
       ]
     },
     "assessment": "D HLOD preferred; E 5m candidate keeps broad footprint but roof changes visible, no performance gain established on this fixture. Low view nearly invisible; no final horizon or route acceptance. Renderer identifier unavailable; no GPU timing claim."
+  },
+  "f_regional_r09f": {
+    "revision": "R09F_F_REGIONAL_R01",
+    "scope": "F CPU regional ring prototype; no production or separate native test",
+    "sources": {
+      "repo": "cmon87/cutscene-creator",
+      "ref": "cac813d81697bb03ff0e4ef387cf9cc5053f8b35",
+      "world_blob": "da25a898dc5773284bfdb50eef5e2b09cdea1173",
+      "lod_blob": "df6ef2329c5b2db4a6e2b72ce7ef65641ab4400b",
+      "drive_ids": {
+        "height.json": "1CB-BRWKSIrgjGzhUw5qQRnCfdElew9H8",
+        "regional-albedo.jpg": "1rjRmczWN7VQ1EwanPT7OiTjfi-Q-izfa",
+        "aerial-lightfield.png": "1dAhIlssaxc6iwVMFcXvdZW-CmjP8E3E4",
+        "PINS.json": "1ekL_PAxcJxKH9Oc2pS3QvldzQ2YnzPWA",
+        "data-audit.json": "1m_ehcd_3Y-mCvCnaCdisRCQPBrs9pc1Q"
+      }
+    },
+    "source_sha256": {
+      "height.json": "c5b2afc04c8b3fb0a14d232b9d111cb6d40d0edbbaf9df6b361b5749915c289c",
+      "regional-albedo.jpg": "c92e31c2a748f85ca4fc0d67bd3aacf718dd54365a378ef67ca2aa1e9172d310",
+      "aerial-lightfield.png": "23ef8c3dbd1a8c23463efadef952ff4dbc0c66bb9967a7843d3a1c9eb079f3de"
+    },
+    "archive": {
+      "path": "drive:CC6/evidence/CC6_R09F_F_REGIONAL_R01.zip",
+      "id": "1K3ksyI0ioWyoNQS7cRPN70r1iKCdtRjO",
+      "bytes": 9816320,
+      "sha256": "b8958ec49d0fabcbd6e6f90671492d6911bc9009928897f937074b93628181e1",
+      "readback": "PASS"
+    },
+    "glb": {
+      "bytes": 10708800,
+      "sha256": "d4f241210eaead72fa2a9a777f69570e193db8d3460568d870759cbcf36b1ec6",
+      "vertices": 20592,
+      "triangles": 40392
+    },
+    "local_height_source_check": {
+      "source": "existing pinned D/E R04 DTM 0.5m band1 and band2 valid mask; sample every 25m",
+      "east_increasing_index": true,
+      "datum_shift_m": 0,
+      "tiles": [
+        {
+          "tile": "114000_484000",
+          "samples": 1058,
+          "median_abs_m": 0.2202,
+          "p95_abs_m": 1.1867
+        },
+        {
+          "tile": "113000_484000",
+          "samples": 1003,
+          "median_abs_m": 0.227,
+          "p95_abs_m": 1.3517
+        }
+      ],
+      "limits": "local only; no NAP or F survey acceptance"
+    },
+    "atlas_water_check": {
+      "method": "BGT water polygon raster at 5m vs regional atlas dark intensity <65",
+      "legacy_uv_orientation": "west increases U, south increases V",
+      "iou": [
+        0.032,
+        0.095
+      ],
+      "status": "INCONCLUSIVE low overlap; no close-range use; coarse artistic atlas, NOT geographic acceptance"
+    },
+    "builder": "tools/build_f_background_r09f.py",
+    "builder_sha256": "dacb8ecfe3e61292e5142d76924745c57b38a9c2e1e03acb31e321825c6f896d",
+    "checks": {
+      "cpu_geometry": "PASS",
+      "drive_readback": "PASS",
+      "atlas_georegistration": "INCONCLUSIVE",
+      "native": "NOT_RUN",
+      "world_seams": "INCONCLUSIVE"
+    },
+    "next": "single combined integrated world review, no individual F rerender"
   }
 }
