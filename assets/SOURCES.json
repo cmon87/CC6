@@ -4243,23 +4243,31 @@
       "native_webgpu": "NOT_RUN",
       "quality_actual": "NOT_RUN",
       "visual": "NOT_RUN",
-      "performance": "NOT_RUN"
+      "performance": "NOT_RUN",
+      "download_export_mock_drive": "PASS"
     },
     "sources": [
       "SOURCES.d_hlod_r09f",
       "SOURCES.e_heightfield_r09f"
     ],
     "files": {
-      "labs/background_de_r09f/app.js": "e47c89ac206c3213062b36d1b7ccc39ce6f6ac59a5b9df69ad0bcd53bbe3690d",
+      "labs/background_de_r09f/app.js": "63f6579a8fcb06ac27895126cb2fc4d9a66e1bf4cf5e41b511e85b035ce3c2bd",
       "labs/background_de_r09f/index.html": "015ea118faa4724e0d154fc22824eb026f4e46fb9e5b9948c887118caf3f20b8",
       "labs/background_de_r09f/terrain.json": "7cbbd7afb769b74ba1f4174f9ca2dc4b4652f10a538ffd51eed212486cfacbe0",
-      "labs/background_de_r09f/serve.py": "05910b892e8b121bdf70b256ad6000826eeae3ccccb81742180429a168aa09c1",
-      "labs/background_de_r09f/test_runner.py": "5495e9b3f5baefbb5f27eaedfcc3839ce2087d98e59a0aa25be48a1d28eea907",
+      "labs/background_de_r09f/serve.py": "61d49149196d9510ee6905e7fa0dd6ba2ca0565718e78d30d27fe98cbb3ea3ea",
+      "labs/background_de_r09f/test_runner.py": "08975d85861fa4994a16e3d12757061d2fb713a689bde6f9863441a77205c6c4",
       "labs/c_material_r09f/app.js": "d8f1b837671cee93ff4d9c94e58950c2833149994b43c00592cd4bfcb5ef579c",
       "labs/c_material_r09f/style.css": "c61957659a6367f1a2bde192baed8426eb0017bcc17a0c70e060ff5d07ff30d2",
       "labs/c_material_r09f/serve.py": "84cb81f25cc5e14ad4d281b12ae30dc721cca5636776f0a29d1ba416d367d377"
     },
-    "limits": "Provisional directional/ambient lighting, fog and sparse 10m DTM, fixed high/oblique diagnostic and approximate RADION low view, no actual full route or seam. No GPU runtime executed on host."
+    "limits": "Provisional directional/ambient lighting, fog and sparse 10m DTM, fixed high/oblique diagnostic and approximate RADION low view, no actual full route or seam. No GPU runtime executed on host.",
+    "export_patch": {
+      "parent_git": "d03c6c5749aea8a4043856a98c9480315fc29c26",
+      "local_output": "/storage/emulated/0/Download",
+      "drive_backup": "drive:CC6/evidence",
+      "native_storage_permission": "NOT_RUN",
+      "note": "Export only; local ZIP retained even when Drive backup fails. Host tests use temporary directory and simulated Drive."
+    }
   },
   "building_lod1_report_20261217": {
     "revision": "LOD1_rapport_R01",

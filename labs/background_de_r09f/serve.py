@@ -1,5 +1,5 @@
 """One isolated high-quality D/E WebGPU run; reuse verified C server transport."""
-import argparse,base64,datetime,hashlib,http.server,importlib.util,io,json,pathlib,re,shutil,struct,subprocess,sys,threading,time,urllib.request,uuid,zipfile
+import argparse,base64,datetime,hashlib,http.server,importlib.util,io,json,pathlib,re,shutil,struct,subprocess,sys,tempfile,threading,time,urllib.request,uuid,zipfile
 ROOT=pathlib.Path(__file__).resolve().parent;BASE=ROOT.parent/'c_material_r09f'
 spec=importlib.util.spec_from_file_location('cc6_c_base',BASE/'serve.py');C=importlib.util.module_from_spec(spec);spec.loader.exec_module(C)
 REV='R09F_DE_AB_R01';TRI={'DA':28376,'DB':28376,'EA':7888,'EB':3670};VIEWS=('high','oblique','low')
@@ -8,6 +8,11 @@ ASSETS={'da':(DA,DH,'d_material/D_individual.glb','e4192f65133e35ede6bf1069c8043
 TERRAIN='7cbbd7afb769b74ba1f4174f9ca2dc4b4652f10a538ffd51eed212486cfacbe0'
 C.ROOT=ROOT;C.ASSETS=ASSETS;C.TERRAIN=TERRAIN
 need=C.need;sha=C.sha;LOCK=threading.Lock()
+DOWNLOAD=pathlib.Path('/storage/emulated/0/Download')
+def check_download():
+    need(DOWNLOAD.is_dir(),'Download ontbreekt: voer termux-setup-storage uit en geef toegang')
+    with tempfile.NamedTemporaryFile(dir=DOWNLOAD,prefix='.cc6_write_probe_') as probe:
+        probe.write(b'CC6');probe.flush()
 FILES={'index.html':(ROOT/'index.html','text/html; charset=utf-8'),'style.css':(BASE/'style.css','text/css'),'app.js':(ROOT/'app.js','text/javascript'),'base.js':(BASE/'app.js','text/javascript'),'terrain.json':(ROOT/'terrain.json','application/json')}
 QUALITY={'preset':'HOOG','width':960,'height':720,'samples':4,'shadowMap':2048,'fxaa':True,'bloom':True,'fog':True}
 def parse_frames(d):
@@ -31,7 +36,7 @@ def validate_report(r,frames):
 def record(d):
     C.space();r=d['report'];frames=parse_frames(d['frames']);validate_report(r,frames)
     proof=dict(git=GIT,code={n:sha(f.read_bytes()) for n,(f,_) in FILES.items()}|{'serve.py':sha((ROOT/'serve.py').read_bytes()),'base_serve.py':sha((BASE/'serve.py').read_bytes())},assets={k:{'archive':a[1],'glb':a[3]} for k,a in ASSETS.items()},vendor=C.DEPENDENCIES,after=C.battery(),python=sys.version,report=r,images={n:sha(b) for n,b in frames.items()},limitations='Isolated D/E diagnostics, local high/oblique and approximate RADION low view; not final lighting, route, NAP or terrain seam. Frame interval and CPU submit are not GPU time; battery temperature only.')
-    folder=C.DATA/'evidence';folder.mkdir(exist_ok=True);name='CC6_R09F_DE_AB_'+time.strftime('%Y%m%dT%H%M%SZ',time.gmtime())+'_'+uuid.uuid4().hex[:8]+'.zip';p=folder/name
+    folder=DOWNLOAD;name='CC6_R09F_DE_AB_'+time.strftime('%Y%m%dT%H%M%SZ',time.gmtime())+'_'+uuid.uuid4().hex[:8]+'.zip';p=folder/name
     with zipfile.ZipFile(p,'x',zipfile.ZIP_DEFLATED) as z:
         z.writestr('native.json',json.dumps(proof,allow_nan=False,indent=2))
         for n,b in frames.items():z.writestr(n,b)
@@ -40,7 +45,7 @@ def record(d):
     try:
         remote='drive:CC6/evidence/'+name;C.rc('copyto',str(p),remote,'--immutable');need(sha(C.rc('cat',remote))==h,'Drive readback');backup='PASS'
     except Exception as e:backup='INCONCLUSIVE: '+str(e)[:300]
-    print('Bewijs '+str(p)+' · Drive '+backup,flush=True);return dict(file=name,backup=backup,sha256=h)
+    print('Bewijs '+str(p)+' · Drive '+backup,flush=True);return dict(file=name,local_path=str(p),backup=backup,sha256=h)
 class Handler(C.Handler):
     def do_GET(self):
         try:
@@ -65,6 +70,7 @@ class Handler(C.Handler):
 def main():
     global GIT,ASSET_BYTES
     p=argparse.ArgumentParser();p.add_argument('--git',required=True);a=p.parse_args();need(re.fullmatch('[a-f0-9]{40}',a.git),'pinned Git revision');GIT=a.git
+    check_download();print('Bewijsmap: '+str(DOWNLOAD),flush=True)
     ASSET_BYTES=C.preflight()
     with http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler) as server:
         url='http://127.0.0.1:'+str(server.server_port)+'/';threading.Thread(target=server.serve_forever,daemon=True).start()

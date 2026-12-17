@@ -1,5 +1,6 @@
 """Host static test: actual archives, loopback and malformed reports, no browser/GPU."""
-import json,pathlib,struct,sys,threading,urllib.request,urllib.error,unittest
+import json,pathlib,struct,sys,threading,urllib.request,urllib.error,unittest,tempfile,zipfile
+from unittest.mock import patch
 import serve as s
 class Test(unittest.TestCase):
     def test_assets_and_http(self):
@@ -20,6 +21,33 @@ class Test(unittest.TestCase):
                 with self.assertRaises(urllib.error.HTTPError) as ctx:urllib.request.urlopen(req)
                 self.assertEqual(ctx.exception.code,400)
             finally:server.shutdown();t.join()
+    def test_download_export(self):
+        r=dict(revision=s.REV,backend='webgpu',dimensions=[960,720],quality=s.QUALITY,status='INCONCLUSIVE')
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(s,'DOWNLOAD',pathlib.Path(tmp)),patch.object(s.C,'space'),patch.object(s.C,'battery',return_value={}):
+                s.check_download()
+                self.assertEqual(list(s.DOWNLOAD.iterdir()),[])
+                def rc(*args):
+                    if args[0]=='copyto':
+                        self.assertEqual(pathlib.Path(args[1]).parent,s.DOWNLOAD)
+                        self.assertEqual(args[2],'drive:CC6/evidence/'+pathlib.Path(args[1]).name)
+                        return b''
+                    if args[0]=='cat':return (s.DOWNLOAD/args[1].rsplit('/',1)[1]).read_bytes()
+                    raise AssertionError(args)
+                s.GIT='0'*40
+                with patch.object(s.C,'rc',side_effect=rc):
+                    result=s.record(dict(report=r,frames={}))
+                p=pathlib.Path(result['local_path'])
+                self.assertEqual(p.parent,s.DOWNLOAD);self.assertEqual(result['backup'],'PASS')
+                self.assertEqual(result['sha256'],s.sha(p.read_bytes()))
+                with zipfile.ZipFile(p) as z:
+                    self.assertIsNone(z.testzip())
+                    self.assertEqual(json.loads(z.read('native.json'))['report'],r)
+                with patch.object(s.C,'rc',side_effect=OSError('offline')):
+                    failed=s.record(dict(report=r,frames={}))
+                self.assertTrue(pathlib.Path(failed['local_path']).is_file())
+                self.assertTrue(failed['backup'].startswith('INCONCLUSIVE'))
+                self.assertEqual(len(list(s.DOWNLOAD.glob('*.zip'))),2)
     def test_bad_reports(self):
         for r in [{'backend':'webgl2'},{'revision':s.REV,'backend':'webgpu','dimensions':[960,720],'quality':s.QUALITY,'status':'PASS','version':'9.40.0','secureContext':True,'probe':{'status':'PASS'},'errors':[],'variants':{}}]:
             with self.assertRaises((ValueError,KeyError)):s.validate_report(r,{})
