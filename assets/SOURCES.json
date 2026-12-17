@@ -3660,5 +3660,46 @@
       "cleanup": "PASS reported"
     },
     "notes": "EEVEE Vulkan offline; no change to WebGPU-only Babylon production. No extrapolation to full world or sustained performance."
+  },
+  "blender_android_benchmark_r02": {
+    "parent_git": "3177a5e66c0259fd49496e5bb25bba3c0db6cc6d",
+    "revision": "Blender Benchmark R02",
+    "scope": "Synthetic 66-object EEVEE city; progressive settings; user stopped, no final results archive",
+    "evidence": "tools/evidence_blender_benchmark_r02.json",
+    "script": "tools/blender_android/benchmark_r02/CC6_Blender_Benchmark_R02.py",
+    "screenshot": {
+      "library_file_id": "libfile_ed4b02e474a4819198302da19791984c",
+      "provenance": "User supplied visible Termux dashboard screenshot; no independent source PNG/readback."
+    },
+    "status": "INCONCLUSIVE",
+    "checks": {
+      "first_four_level_dashboard": "PASS completion displays only; image hashes NOT_RUN",
+      "sample_feedback": "PASS visible sample counter 200/512 (39.1%)",
+      "level_5": "INCONCLUSIVE interrupted/user stopped",
+      "level_6": "NOT_RUN",
+      "supersampling": "NOT_RUN",
+      "film_quality": "NOT_RUN"
+    },
+    "decision": "No further synthetic high resolution benchmark; CRT-size real asset comparison only when warranted."
+  },
+  "background_fixture_preflight_r09f": {
+    "parent_git": "3177a5e66c0259fd49496e5bb25bba3c0db6cc6d",
+    "revision": "R09F fixture preflight",
+    "scope": "Read-only existing source inventory and technical C-sector selection per Blender pipeline plan; no new source acquisition or production",
+    "contract": "docs/BLENDER_ASSET_PIPELINE_R01.md",
+    "manifest": "config/background_fixture_r09f.json",
+    "evidence": "tools/evidence_background_preflight_r09f.json",
+    "gate_script": "tools/background_source_gate_r09f.py",
+    "status": "INCONCLUSIVE beyond source metadata and C pand byte readback",
+    "checks": {
+      "R04_R06_source_report_readback": "PASS SHA256",
+      "drive_metadata": "PASS 15/15 SHA256 and bytes",
+      "c_pand_byte_readback": "PASS",
+      "c_bbox_broad_phase": "PASS 118 unique current BGT IDs, 66 wholly within bbox, 52 boundary candidates",
+      "local_phone_gate": "NOT_RUN",
+      "height_and_topology": "NOT_RUN",
+      "native": "NOT_RUN"
+    },
+    "release": "R08B unchanged; R07E preserved"
   }
 }

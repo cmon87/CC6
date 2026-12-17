@@ -25,9 +25,11 @@ S25 Ultra met Blender 5.3.0 Android (ee5957e36dc9), Adreno 830/Vulkan. R02/R03 g
 
 EEVEE filmproef R01: 3 afzonderlijke camerabeelden 720×540, 32 samples, 66 objecten en 511 raamquads. Native S25 Ultra/Vulkan, 8,439/2,040/1,543 s; PNG's, SHA256 en visuele functie onafhankelijk teruggelezen. Voorbeeld toont verlichte ramen, weglicht en verschillende camera's; geen fotorealisme/film- of langdurige prestatieacceptatie. Zie SOURCES.blender_android_render_r01. Eerst realistische representatieve sector met bestaande assets testen, niet nog een synthetische demo of architectuurwisseling. Babylon WebGPU blijft leidend.
 
+Benchmark R02 bewust gestopt: geen nieuwe extreme synthetische resolutietests. [BLENDER_ASSET_PIPELINE_R01.md](BLENDER_ASSET_PIPELINE_R01.md) legt extra Blender technieken, prioriteiten, rendement en uitvoeringsgates vast. Bronpreflight C-sector: 15 Drive metadata matches over C/D/E brontegels, C pand byte-readback PASS en 118 actuele bbox-kandidaten. Zie SOURCES.background_fixture_preflight_r09f. Dit is geen fysieke hoogte of geometrieacceptatie.
+
 ## Volgende uitvoering na techniekkeuze
 
-1. Bestaande R08/R07L/regionale broninventaris en 63.022 identifiers controleren op beschikbare footprints/hoogtes/DTM/DSM; geen downloadherhaling. Zichtbaarheid van high reveal, duik, cirkel en horizon bepalen; pas dan ontbrekende relevante bronvlakken gericht ophalen. 3DBAG publiceert getegelde LoD1.2/1.3/2.2; specifieke bronbeschikbaarheid en rechten controleren.
+1. Bestaande R08/R07L/regionale broninventaris en 63.022 identifiers benutten. C bronpreflight is gereed binnen beschreven bewijsgrenzen (config/background_fixture_r09f.json); volgende lokale vijf-bronnenpoort en hoogte/geometry-gate, geen downloadherhaling. Zichtbaarheid van high reveal, duik, cirkel en horizon bepalen; pas dan ontbrekende relevante bronvlakken gericht ophalen. 3DBAG publiceert getegelde LoD1.2/1.3/2.2; specifieke bronbeschikbaarheid en rechten controleren.
 2. Eén representatieve C/D-sector met echte footprintvolumes en een E-achtergrondsector als vergelijkingskandidaat. Eerst CPU bewijs (projectie, aantallen, gaten, bounds, bron/assetidentiteit, triangle/texture/geheugenbegroting), daarna één gebundelde native WebGPU-toets. Beoordeel dakzicht, stadsschaal, bewegende parallax, emissie, mistovergang, skyline en 4:3 master/PAL leesbaarheid. Meet frametijd, geheugen, temperatuur volgens bestaande regels; geen nieuwe realtime fps eis voor film. Houd R09E intact.
 3. Pas na bewijs opschalen naar zichtbare C–F delen, bijzondere gebouwen A/B vervolgens koppelen. Niet automatisch main/release wijzigen.
 
@@ -38,4 +40,4 @@ EEVEE filmproef R01: 3 afzonderlijke camerabeelden 720×540, 32 samples, 66 obje
 - Vergelijking impostor/parallax: https://dev.epicgames.com/documentation/unreal-engine/impostor-baker-plugin-in-unreal-engine
 - Babylon KTX2: https://github.com/BabylonJS/Documentation/blob/master/content/features/featuresDeepDive/materials/using/ktx2Compression.md
 
-Status: ontwerp en bronverkenning gereed; implementatie, CPU fixture, native, beeld en prestatie NOT_RUN. Geen productie- of architectuurwijziging.
+Status: ontwerp, bronverkenning en beperkte C-bronpreflight gereed; implementatie, CPU bouwfixture, native, beeld en prestatie NOT_RUN. Geen productie- of architectuurwijziging.

@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "revision": "R09F candidate fixture",
+  "status": "DESIGN_ONLY",
+  "source_root": "/storage/emulated/0/Documents/CC6",
+  "scope": "private technical fixture only, no runtime or source acquisition",
+  "epsg": 28992,
+  "origin_rd": [
+    116736.927,
+    484336.787
+  ],
+  "zone": "C",
+  "bbox_rd": [
+    115500,
+    484250,
+    115750,
+    484500
+  ],
+  "tile": "115000_484000",
+  "required_inputs": [
+    {
+      "tile": "115000_484000",
+      "kind": "DTM",
+      "id": "17LDEQf5Ofgk4aODhjqbvIHFWdHt9aJRB",
+      "file": "DTM.tif",
+      "size": 3879713,
+      "sha256": "432df8a4c8ae189d496e734e8d2c2b7ac47becd69d2b864f0c1f4b216df60384",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/115000_484000/DTM/DTM.tif"
+    },
+    {
+      "tile": "115000_484000",
+      "kind": "RGB",
+      "id": "1l80LCRw0PIY7gI4qfKVVxyB-CeATjl3z",
+      "file": "RGB.tif",
+      "size": 2546237,
+      "sha256": "a921bf9d1ca6c08af690b597bb146305bd107206a1bb2c26cac44560653c5530",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/115000_484000/RGB/RGB.tif"
+    },
+    {
+      "tile": "115000_484000",
+      "kind": "waterdeel",
+      "id": "1PCf2Bw_kY6sxHIZ8yjvogMvHTHnsp0vh",
+      "file": "waterdeel.json.gz",
+      "size": 502199,
+      "sha256": "6c020032b797d4f012b85e5c99a460982749b2e97a62ae935833f8cbf6995020",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/115000_484000/waterdeel/waterdeel.json.gz"
+    },
+    {
+      "tile": "115000_484000",
+      "kind": "DSM",
+      "id": "14jdEXqHdbc4rCK2ZVhZXupJxybocW8gg",
+      "file": "DSM.tif",
+      "size": 5095674,
+      "sha256": "810e7366b81a97218d1f682a34561522a75f3c18d37c4d8dbf6e5aa7936273db",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/115000_484000/DSM/DSM.tif"
+    },
+    {
+      "tile": "115000_484000",
+      "kind": "pand",
+      "id": "1G4LdZzTLPMntL1ghiTuIzrhQwnQY5tR2",
+      "file": "pand.json.gz",
+      "size": 1094494,
+      "sha256": "0862d17c59abfa0e85e9510f3350591ed3141c370e4140c5ebfe46ea27f0b2cf",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/115000_484000/pand/pand.json.gz"
+    }
+  ],
+  "deferred_metadata_inputs": [
+    {
+      "tile": "113000_484000",
+      "kind": "DTM",
+      "id": "1-hlQmW56ZhAPyzSmMdsDpvrKPyq3CM9V",
+      "file": "DTM.tif",
+      "size": 3692366,
+      "sha256": "323d2c97ff3dbf5c58616ddcc14fb51d0210668efb98e3a91677fa2a5928b7a9",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/113000_484000/DTM/DTM.tif"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "RGB",
+      "id": "1PUtBTRn8QrkC8J962hIJZzzL4weo4_bT",
+      "file": "RGB.tif",
+      "size": 2567055,
+      "sha256": "3fdb2cbb75e87cd9f9aa553a60da3fc6cddb66a7c2cb4b3c9a1d256980a343ee",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/113000_484000/RGB/RGB.tif"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "DTM",
+      "id": "1DDDjkwevSbacFXQutfqcSSRVl7SJVE63",
+      "file": "DTM.tif",
+      "size": 3890619,
+      "sha256": "a78eb322918bfcc5a1c38fe8da894b32cca98f28cacd464fac6044805430c0f4",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/114000_484000/DTM/DTM.tif"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "RGB",
+      "id": "1JDhmivQrki3JrXuyZtxst5b-JX9hlMa9",
+      "file": "RGB.tif",
+      "size": 2542635,
+      "sha256": "120c57635b6ff6c601f832004a2dd059ae46a4634fd6c7ba8ba3a5d32a72092d",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/114000_484000/RGB/RGB.tif"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "waterdeel",
+      "id": "1AOwQvx7aGytnWVkMt6QTEQA9gzVqy-ZG",
+      "file": "waterdeel.json.gz",
+      "size": 1828753,
+      "sha256": "fd19b6c7d9d50332f5d599fa4442168404066c2a2d4da3528e1f17d48205cd20",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/113000_484000/waterdeel/waterdeel.json.gz"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "DSM",
+      "id": "1qTayTpvXbY-8i6_lrUuU_529kpfcpVRE",
+      "file": "DSM.tif",
+      "size": 4940121,
+      "sha256": "8651a3f0f873a7a47d1051484d4f58923a244145db2021cb8054def937969966",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/113000_484000/DSM/DSM.tif"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "pand",
+      "id": "137rnDeWbTC4s3-URnRz3roxI3_oAoNzi",
+      "file": "pand.json.gz",
+      "size": 725938,
+      "sha256": "13f7c62e674c40e3a5face116320901ee5e3345622f80372dd89e7be3f2d68f3",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/113000_484000/pand/pand.json.gz"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "waterdeel",
+      "id": "1XwfPkZE2jpvbL2Zf4_JI2tLYBZBgSXqc",
+      "file": "waterdeel.json.gz",
+      "size": 2327508,
+      "sha256": "9ae0a8b542cdcbacf49c6c9bd538240dd9367fed94d83a77cad17d4f0d7c4da8",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/114000_484000/waterdeel/waterdeel.json.gz"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "DSM",
+      "id": "1SQ1SwsiAoIH2QedRQiaJKUT7iWcpgga7",
+      "file": "DSM.tif",
+      "size": 5006523,
+      "sha256": "b75c8eb2d1af5e44e742c96249a5bb4d48aa9666ca149a39fad5a726576cd097",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/114000_484000/DSM/DSM.tif"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "pand",
+      "id": "1lCkYMOf8DwN3OlZNPL_ylfKAT6BSlemX",
+      "file": "pand.json.gz",
+      "size": 602799,
+      "sha256": "f7e240d5e17d27fbe2bc6776e690f2fdf8b23c087384457543b86021efb3ab5c",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/114000_484000/pand/pand.json.gz"
+    }
+  ],
+  "asset_outputs": "NOT_RUN",
+  "gates": {
+    "source_bytes_and_hash": "required before build",
+    "geo": "exact current predicate, masked DTM and DSM, height provenance, ownership, no duplicate IDs, topology and seam check",
+    "runtime": "separate WebGPU candidate only after CPU and user visual acceptance"
+  }
+}

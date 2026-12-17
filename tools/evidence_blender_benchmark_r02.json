@@ -1,0 +1,82 @@
+{
+  "revision": "Benchmark R02",
+  "source": "User supplied screenshot and message that benchmark was stopped; no final report or frame files supplied",
+  "script_sha256": "6dab00f195c6a7381383947ffc8ecde2e38738fc8e29a80843ae438357520e28",
+  "zip_sha256": "5409f029e7ddef66a9bba4ffda6021e95b4a56ea1b823cab1041fec735a4d3a2",
+  "screenshot": {
+    "library_file_id": "libfile_ed4b02e474a4819198302da19791984c",
+    "provenance": "User supplied visible Termux dashboard screenshot; no independent source PNG/readback."
+  },
+  "levels": [
+    {
+      "resolution": [
+        720,
+        540
+      ],
+      "samples": 32,
+      "seconds": 8.71,
+      "dashboard_status": "GEREED"
+    },
+    {
+      "resolution": [
+        1280,
+        960
+      ],
+      "samples": 64,
+      "seconds": 3.73,
+      "dashboard_status": "GEREED"
+    },
+    {
+      "resolution": [
+        1920,
+        1440
+      ],
+      "samples": 128,
+      "seconds": 11.9,
+      "dashboard_status": "GEREED"
+    },
+    {
+      "resolution": [
+        2880,
+        2160
+      ],
+      "samples": 256,
+      "seconds": 48.51,
+      "dashboard_status": "GEREED"
+    },
+    {
+      "resolution": [
+        3840,
+        2880
+      ],
+      "samples": 512,
+      "dashboard_status": "ACTIEF",
+      "samples_done": 200,
+      "sample_percent": 39.1
+    },
+    {
+      "resolution": [
+        3840,
+        2880
+      ],
+      "samples": 1024,
+      "dashboard_status": "WACHT"
+    }
+  ],
+  "measurement_snapshot": {
+    "battery_temperature_c": 30.3,
+    "battery_percent": 49,
+    "ram_available_gib": 2.34,
+    "ram_total_gib": 10.85,
+    "gpu_utilization": "NOT_RUN"
+  },
+  "checks": {
+    "first_four_level_dashboard": "PASS completion displays only; image hashes NOT_RUN",
+    "sample_feedback": "PASS visible sample counter 200/512 (39.1%)",
+    "level_5": "INCONCLUSIVE interrupted/user stopped",
+    "level_6": "NOT_RUN",
+    "supersampling": "NOT_RUN",
+    "film_quality": "NOT_RUN"
+  },
+  "stop": "User opted to stop and avoid long synthetic high-resolution tests for CRT. No final cleanup or Blender process state independently verified."
+}
