@@ -3499,5 +3499,29 @@
       "crt_playback": "NOT_RUN"
     },
     "release": "R08B unchanged; R07E preserved"
+  },
+  "world_zones_r09a": {
+    "parent_git": "a7305505754c1bdda4642a1c7dceb57fbd1a2be0",
+    "contract": "docs/WORLD_ZONES_R09A.md",
+    "inputs": [
+      "r08_integrated_world.asset",
+      "r08a_world.asset"
+    ],
+    "input_readback": "PASS SHA256 bytes and ZIP CRC",
+    "index": "config/world_zones_r09a.zip",
+    "index_sha256": "e783347e23bfbd6e6ac3504fc5d9fe5677b2ff63a988c8d9e50f60b02949fa64",
+    "index_bytes": 25374,
+    "script": "tools/world_zones_r09a.py",
+    "script_sha256": "fb982140d7b41ea11462769172b8680d00f31e2682d44d97e120f1225d9b586d",
+    "report": "tools/evidence_zones_r09a.json",
+    "report_sha256": "3136933a4f22cabfb67f6f6682b0f6a7736ea83e5336183cd45d8ce98ea9e367",
+    "test": "tools/test_world_zones_r09a.py",
+    "criteria": {
+      "boundary": "PASS 3 tests",
+      "archive": "PASS CRC, all zone bytes and counts, 49 km2 partition",
+      "native": "NOT_RUN",
+      "actual_lod": "NOT_RUN"
+    },
+    "release": "R08B unchanged; R07E preserved"
   }
 }

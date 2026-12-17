@@ -4,9 +4,9 @@
 
 Deze sectie operationaliseert de bestaande besluiten en vervangt eerdere volgordeadviezen waar nodig; historische gegevens/acceptatiecriteria blijven behouden. De geografische pilot is gepasseerd binnen bewezen scope. R07L/R08 input en R08A lagen blijven herstelbasis; R07E blijft rollback. Geen herstart; nieuwe productie en tests volgen het WebGPU-only besluit in DECISIONS.
 
-### R09A — WebGPU en vroege CRT-filmproef (kritiek pad)
+### R09A — Wereldzonering en integratie (kritiek pad)
 
-R09.0 is afgerond: [STRATEGIC_AUDIT_RESULT_R09.md](STRATEGIC_AUDIT_RESULT_R09.md). Simon kiest WebGPU-only en uitsluitend 4:3-film voor Denver TVD-1401UOC. Volg [CRT_PROBE_R09A.md](CRT_PROBE_R09A.md) voor de korte uitvoerproef met één camera op S25 Ultra en PAL/CRT-validatie. Geen WebGL2-init, test, vergelijkingsrun of fallback; geen VR-proef, nieuwe wereldbouw of volledige wereldexport. Bundel relevante R08B WebGPU-beeldtoets waar dit zonder dubbele start kan. Houd R08B en R07E ongewijzigd als historische herstelpunten. Nieuwe productiecode pas als scoped kandidaat; pas releasepointer wijzigen bij gecontroleerde compatibele release. B1/B2/B5 uit de audit nog open; geen wijziging aan bestaande geo-architectuurbesluiten, decodegate of Drive-rechten zonder instemming.
+Simon geeft wereldontwikkeling prioriteit boven de CRT-proef. De [zonering](WORLD_ZONES_R09A.md) van bestaande R08/R08A geometrie en objectlagen is offline aangemaakt en gecontroleerd; nog geen runtime-LOD. Vervolg: gecontroleerde aansluiting van terrein, water en infrastructuur, eerst zone A en direct aangrenzende B; gebruik de index en bestaande bron/gates, geen nieuwe losse demonstratie. Daarna gebouwen en plaatsing (R09C), vegetatie en sneeuw (R09D), verlichting en reflecties (R09E), wolken/atmosfeer/horizon (R09F) en integrale WebGPU-validatie (R09G). R09B is terrein/water/infrastructuur. Houd R08B/R07E intact; WebGPU-only, geen VR/WebGL2 of CRT-proef in deze fase. B1/B2/B5 blijven onbevestigd.
 
 ### R08 — behouden werk en open technische punten (geen opdracht tot herhaling)
 
@@ -20,17 +20,17 @@ De basis R08 is op beide backends functioneel beoordeeld. [R08A](WORLD_R08A.md) 
 
 ### Parallel werk met aantoonbare onafhankelijkheid
 
-- Vroege route- en zichtlijnanalyse op tijdelijke geometrie; timing/soundtrack/near misses en vrije camera los van hero. Geen nieuwe D2-selectie. Klein 4:3-testfragment vóór zware productie: compositie, bewegingscadans, kleur, overscan, audio en fysieke PAL-weergave. Dit is een risicoproef, geen filmacceptatie.
+- Vroege route- en zichtlijnanalyse op tijdelijke geometrie; timing/soundtrack/near misses en vrije camera los van hero. Geen nieuwe D2-selectie. CRT-filmproef uitgesteld tot filmproductie, geen blokkerende wereldgate.
 - Gebouwfabriek en Facade Lab leveren waar onafhankelijk nodig versiegebonden gedeelde catalogus en materiaalresultaten. Simon levert de gebouwmodellen later; geen nieuwe modelproductie in de audit. Geen nieuwe modelviewer tenzij bestaande tooling een bewezen blokkade heeft. Review noodzakelijke nieuwe beelden in gebundelde native sessie.
 
-### R09B — cinematografische winternacht (voorlopig na audit)
+### R09B–G — wereldintegratie en cinematografische winternacht
 Gedeelde wereldmaterialen, sneeuwverdeling, glas/ramen, stadslicht, waterreflectie, wolken, nevel, horizon en atmosferisch perspectief gezamenlijk op vaste beelden beoordelen. Visuele samenhang vóór extra driehoeken. Houd dag/diagnoseprofiel en filmprofiel gescheiden, behoud WebGPU-compatibiliteit en eerdere acceptatie.
 
 ### R10 — choreografie
 Centrale tijdlijn, D1 onthulling, steile afdaling, leesbare dropshippassages met twee/drie near misses, hero-roll en onafhankelijke camera, afremming en cirkelvlucht, wolkenvensters. Routeonderzoek al parallel aan R08. Exacte creatieve keuzes en grenzen volgens STORYBOARD en DECISIONS; geen definitieve timing zonder bewijs.
 
 ### R11 — filmproductie
-D2 mesh van Simon koppelen aan bewezen R36 fysicareferentie pas na compatibiliteitstoets; VFX, audio en finale 4:3-filmuitvoer. Filmkwaliteit leidend, native/export/CRT/visuele acceptatie apart. Deze nummers zijn werkmijlpalen, geen garantie van een bepaald aantal commits.
+Uitgestelde CRT-proef volgens CRT_PROBE_R09A.md pas bij filmproductie. D2 mesh van Simon koppelen aan bewezen R36 fysicareferentie pas na compatibiliteitstoets; VFX, audio en finale 4:3-filmuitvoer. Filmkwaliteit leidend, native/export/CRT/visuele acceptatie apart. Deze nummers zijn werkmijlpalen, geen garantie van een bepaald aantal commits.
 
 ### Rendement en stopregels
 Gebruik gewone ChatGPT voor regie en kleine analyses, Codex voor coherente code/integratie en regressies, Work voor complexe multibestandverwerking, ImageGen/Meshy voor gerichte unieke referenties/modellen, Termux voor lokale geodata/installatie/bewijs, S25 voor native GPU, Blender op pc voor modelbewerking/baking waar rendabel. Externe GPU uitsluitend bij meetbaar voordeel, betaald alleen na toestemming. Babylon-versie volgens STATUS en actuele release gepind laten tenzij bewezen noodzaak.

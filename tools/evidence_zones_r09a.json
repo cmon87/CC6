@@ -1,0 +1,324 @@
+{
+  "aliases": {
+    "overlay_roofs": "base_buildings (corrected R08A roof ranges; base pre-degenerate ranges not used)",
+    "overlay_trees": "base_trees"
+  },
+  "center_rd": [
+    116737.0,
+    484337.0
+  ],
+  "coverage": {
+    "A": {
+      "bbox_rd": [
+        116487.0,
+        484087.0,
+        116987.0,
+        484587.0
+      ],
+      "ring_area_m2": 250000,
+      "source_intersection_ring_m2": 250000.0,
+      "square_area_m2": 250000
+    },
+    "B": {
+      "bbox_rd": [
+        115987.0,
+        483587.0,
+        117487.0,
+        485087.0
+      ],
+      "ring_area_m2": 2000000,
+      "source_intersection_ring_m2": 2000000.0,
+      "square_area_m2": 2250000
+    },
+    "C": {
+      "bbox_rd": [
+        115237.0,
+        482837.0,
+        118237.0,
+        485837.0
+      ],
+      "ring_area_m2": 6750000,
+      "source_intersection_ring_m2": 6750000.0,
+      "square_area_m2": 9000000
+    },
+    "D": {
+      "bbox_rd": [
+        113237.0,
+        480837.0,
+        120237.0,
+        487837.0
+      ],
+      "ring_area_m2": 40000000,
+      "source_intersection_ring_m2": 37238631.0,
+      "square_area_m2": 49000000
+    },
+    "E": {
+      "bbox_rd": [
+        110737.0,
+        478337.0,
+        122737.0,
+        490337.0
+      ],
+      "ring_area_m2": 95000000,
+      "source_intersection_ring_m2": 2761369.0,
+      "square_area_m2": 144000000
+    },
+    "F": {
+      "source_intersection_ring_m2": 0
+    }
+  },
+  "encoding": "Each u8 byte is 0=A to 5=F, in original triangle/row order; no geometry changed. Crossing bbox retains highest priority. Point layers are anchors, not full extents.",
+  "geometry": {
+    "mesh_banks": {
+      "boundary_crossing_bbox": 28,
+      "counts": {
+        "A": 17194,
+        "B": 102842,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 120036
+    },
+    "mesh_central": {
+      "boundary_crossing_bbox": 1981,
+      "counts": {
+        "A": 127174,
+        "B": 596380,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 723554
+    },
+    "mesh_region": {
+      "boundary_crossing_bbox": 3160,
+      "counts": {
+        "A": 0,
+        "B": 6870,
+        "C": 34050,
+        "D": 186274,
+        "E": 13124,
+        "F": 0
+      },
+      "total": 240318
+    },
+    "mesh_roofs": {
+      "boundary_crossing_bbox": 81,
+      "counts": {
+        "A": 1739,
+        "B": 26293,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 28032
+    },
+    "mesh_walls": {
+      "boundary_crossing_bbox": 88,
+      "counts": {
+        "A": 4342,
+        "B": 58320,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 62662
+    },
+    "mesh_water": {
+      "boundary_crossing_bbox": 528,
+      "counts": {
+        "A": 7479,
+        "B": 40652,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 48131
+    },
+    "mesh_windows": {
+      "boundary_crossing_bbox": 22,
+      "counts": {
+        "A": 3646,
+        "B": 19086,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 22732
+    }
+  },
+  "inputs": [
+    "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b",
+    "ccb1e41b3770c6555d29900a24914f0b0a5dd8530a2c188f076300784e969d57"
+  ],
+  "limitations": [
+    "Bounding-box priority, not clipped geometry or actual runtime LOD",
+    "Existing R08/R08A only; no native render or geographic acceptance",
+    "E only overlaps existing source border; remaining E and F unacquired"
+  ],
+  "objects": {
+    "base_buildings": {
+      "boundary_crossing_bbox": 18,
+      "counts": {
+        "A": 194,
+        "B": 1360,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 1554
+    },
+    "base_clusters": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 140,
+        "B": 551,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 691
+    },
+    "base_lights": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 328,
+        "B": 1959,
+        "C": 5803,
+        "D": 18244,
+        "E": 0,
+        "F": 0
+      },
+      "total": 26334
+    },
+    "base_lines": {
+      "boundary_crossing_bbox": 10,
+      "counts": {
+        "A": 37,
+        "B": 56,
+        "C": 71,
+        "D": 1271,
+        "E": 0,
+        "F": 0
+      },
+      "total": 1435
+    },
+    "base_poles": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 31,
+        "B": 80,
+        "C": 302,
+        "D": 76,
+        "E": 0,
+        "F": 0
+      },
+      "total": 489
+    },
+    "base_signals": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 10,
+        "B": 20,
+        "C": 61,
+        "D": 14,
+        "E": 0,
+        "F": 0
+      },
+      "total": 105
+    },
+    "base_trees": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 599,
+        "B": 4340,
+        "C": 3612,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 8551
+    },
+    "overlay_cables": {
+      "boundary_crossing_bbox": 9,
+      "counts": {
+        "A": 22,
+        "B": 34,
+        "C": 35,
+        "D": 1521,
+        "E": 78,
+        "F": 0
+      },
+      "total": 1690
+    },
+    "overlay_extra": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 4838,
+        "B": 15873,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 20711
+    },
+    "overlay_items": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 11,
+        "B": 25,
+        "C": 67,
+        "D": 395,
+        "E": 22,
+        "F": 0
+      },
+      "total": 520
+    },
+    "overlay_lights": {
+      "boundary_crossing_bbox": 0,
+      "counts": {
+        "A": 344,
+        "B": 2127,
+        "C": 6825,
+        "D": 29003,
+        "E": 2358,
+        "F": 0
+      },
+      "total": 40657
+    },
+    "overlay_rails": {
+      "boundary_crossing_bbox": 8,
+      "counts": {
+        "A": 14,
+        "B": 28,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 0
+      },
+      "total": 42
+    }
+  },
+  "origin_rd": [
+    116736.927,
+    484336.787
+  ],
+  "outer_sizes_m": [
+    500,
+    1500,
+    3000,
+    7000,
+    12000
+  ],
+  "schema": "cc6.world.zones.r09a/1"
+}

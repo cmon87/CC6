@@ -1,4 +1,4 @@
-# R09A – CRT-filmproef (actueel)
+# R09A – CRT-filmproef (uitgesteld tot filmproductie)
 
 ## Doel en uitgangspunten
 Simon kiest uitsluitend film voor de Denver TVD-1401UOC. Samsung Galaxy S25 Ultra / Termux / Chrome blijft de productieomgeving; uitsluitend WebGPU. Geen VR, stereoscopische camera's of headsetroutes. De eerdere proef blijft als historie, niet opnieuw uitvoeren.

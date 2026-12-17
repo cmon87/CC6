@@ -4,11 +4,11 @@ Lees AGENTS, DECISIONS, STATUS en EXECUTION_PLAN. Dit document verdeelt eigenaar
 
 | Werkstroom | Eigenaarschap | Eerstvolgend resultaat |
 |---|---|---|
-| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | R09A WebGPU en CRT-filmproef volgens de vastgelegde uitvoeringsvolgorde. Behoud bronbasis, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
+| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | R09A wereldzonering en R09B terrein/water/infrastructuur volgens WORLD_ZONES_R09A.md. Behoud bronbasis, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
 | Architectural Building Factory | Afzonderlijke afgebakende modelproductie; Drive CC6/Architectural_Building_Factory | Simon levert gebouwmodellen later. Alleen onafhankelijke benodigde modellevering, geverifieerde schaal/footprint/pivot, versie en rechten, gekoppeld via de bestaande CC6/BAG/BGT sleutels. Geen centrale plaatsing of runtimewijziging. |
 | Facade & Lighting Lab | cmon87/CC6-Facade-Lab, candidate/lab | Gevels, glas, ramen, interieur, verlichting, gedeelde materialen en catalogus; compatibele assetlevering. Geen parallelle centrale runtimewijziging. |
 | CHOREO | labs/choreography_r01 of expliciet afgebakende opvolger | Onafhankelijke route-, zichtlijn-, camera- en soundtrackanalyse. Behoud 8/8 numerieke fixture als beperkt bewijs. |
-| FILM/EXPORT / audio | Afgebakende proef, neutrale scène | Vroege korte 4:3-filmproef uitsluitend WebGPU op S25 Ultra, PAL-export, deterministische frames, audio en fysieke Denver CRT-weergave. |
+| FILM/EXPORT / audio | Afgebakende proef, neutrale scène | Uitgesteld tot filmproductie. Geen CRT-proef als wereldgate. |
 | ATMOS / VFX / schepen / VIL | Afgebakende onafhankelijke voorbereiding, bestaande assets en labs | Alleen werk met aantoonbare opbrengst; compositie in gezamenlijke wereld. D1, hero en dropship bounds/rechten; D2 wacht op Simon, R36 referentie behouden. VIL blijft onafhankelijk. |
 
 Centrale REGIE beheert één kandidaatbranch, runtime, assetcontract en actuele status. Specialisten leveren getoetste bestanden en metadata met stabiele model-ID, bron/hash/rechten, lokale herstelroute, afmetingen, footprint/pivot/assen/LOD, materiaal/licht, acceptatie en beperkingen. Centrale repo beheert geografische matching, native integratie, releasepointer en rollback. Geen twee schrijvers in dezelfde bestanden en geen main-promotie zonder acceptatie.
