@@ -2,6 +2,8 @@
 
 ## Actuele regiepositie — 17 december 2026
 
+**R09F ontwerpprioriteit:** [achtergrondstad C–F](WORLD_BACKGROUND_R09F.md). Hybride 3D, HLOD, 2.5D en horizon als werkvoorstel, bijzondere gebouwen uitgesteld. Geen implementatie, bronverwerving of render; NOT_RUN. R09E blijft laatste codekandidaat.
+
 - Volgende mijlpaal: R09B
 - Browserrelease: R08B
 - Babylon.js: 9.40.0
@@ -31,7 +33,7 @@
 
 **R09A:** [WORLD_ZONES_R09A.md](WORLD_ZONES_R09A.md) / SOURCES.world_zones_r09a: offline zonering van 1.245.465 driehoeken en 1.554 gebouwproxies PASS, echte bronarchieven hash/CRC PASS. A bevat 194 gebouwproxies en 599 boomrecords. D-ring overlapt 37,238631 van 40 km², 2,761369 km² bronrand valt in E; F ontbreekt. Geen runtime-LOD.
 
-**Gerichte R09E kandidaat (R09B + R09D):** [infrastructuur](WORLD_INFRASTRUCTURE_R09E.md) / SOURCES.world_infrastructure_r09e. 38 railpunten aan 4 actuele brugdekken gekoppeld (11 A, 27 B), kandidaat 120 driehoeken inclusief randen, abri aan bestaand terrein gekoppeld; vier lichtankers HOLD. PDOK bronarchief + Drive metadata PASS, CPU geometrie en vegetatieregressie PASS. Native/beeld NOT_RUN; dekhoogtes voorlopig. R08B release intact. Volgende stap: A/B gebouwen waar bron-ID en beschikbare modellen passen; geen volledige wegherbouw.
+**Gerichte R09E kandidaat (R09B + R09D):** [infrastructuur](WORLD_INFRASTRUCTURE_R09E.md) / SOURCES.world_infrastructure_r09e. 38 railpunten aan 4 actuele brugdekken gekoppeld (11 A, 27 B), kandidaat 120 driehoeken inclusief randen, abri aan bestaand terrein gekoppeld; vier lichtankers HOLD. PDOK bronarchief + Drive metadata PASS, CPU geometrie en vegetatieregressie PASS. Native/beeld NOT_RUN; dekhoogtes voorlopig. R08B release intact. Volgende stap: C–F achtergrondtechniekselectie en zichtgerichte vergelijking volgens WORLD_BACKGROUND_R09F.md; bijzondere gebouwen A/B uitgesteld. Geen volledige wegherbouw.
 
 **Gerichte R09D kandidaat:** [vegetatie en lichtval](WORLD_VEGETATION_R09D.md), SOURCES.world_vegetation_r09d. A 599 geregistreerde bomen tot 500 m 3D, A/B lichte kruisatlas en grotere bossages, A warm lichtveld. Echte assets en CPU/NullEngine geometrie PASS; native WebGPU, beeld en prestatie NOT_RUN. R08B-releasepointer blijft, R09B-terreinwerk blijft open; bundel relevante native toets na gecontroleerde installatie.
 

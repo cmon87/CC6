@@ -72,3 +72,7 @@ Simon kiest uitsluitend WebGPU en geen WebGL2-tests, ook niet als vergelijkingsp
 ## Aanvullend besluit Simon — prioriteiten uitsluitend A en B (17 december 2026)
 
 De actieve wereldprioriteiten R09B–G uitsluitend uitvoeren voor zones A en B. Een taak die niet van toepassing is op A of B overslaan; geen acquisitie, bewerking, modelproductie of aparte test voor C–F. Een grensoverschrijdend object of bestaande achtergrondafhankelijkheid alleen verwerken voor zover aantoonbaar noodzakelijk voor de aansluiting of het beeld van A/B; geen uitbreiding van de scope. De bestaande C–F-representaties, 49 km² bronnen, wereldzones, herstelpaden en eerder vastgelegde acceptatiegates blijven intact. Geen nieuwe algemene dekkingstoets voor overgeslagen werk; bestaande open finale criteria niet als PASS aanmerken. WebGPU-only en CRT-film blijven leidend.
+
+## Aanvullend besluit Simon — achtergrondstad eerst (17 december 2026)
+
+Simon stelt bijzondere gebouwen uit en wil eerst de technieken voor C t/m F (achtergrondstad) bepalen. Dit is een expliciete uitzondering op de eerdere beperking A/B voor ontwerp en techniekselectie; geen toestemming voor willekeurige bronverwerving, volledige wereldherbouw of wijziging van de goedgekeurde zonegrenzen. Zie WORLD_BACKGROUND_R09F.md voor technische voorstellen en bewijsgrenzen. Productiewijzigingen volgen na selectie en afgebakende vergelijking; R09E kandidaat, R08B release, WebGPU-only en CRT-film blijven intact.

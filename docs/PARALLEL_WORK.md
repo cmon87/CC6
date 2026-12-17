@@ -1,6 +1,6 @@
 # CC6 actuele werkverdeling
 
-Lees AGENTS, DECISIONS, STATUS en EXECUTION_PLAN. Scope wereldprioriteiten: uitsluitend A/B volgens DECISIONS, overige taken overslaan. Dit document verdeelt eigenaarschap, bevat geen alternatieve productkeuzes en claimt geen autonome achtergrondprocessen. Controleer actuele eigen repo/branch/commit, status en bewijs vóór werk.
+Lees AGENTS, DECISIONS, STATUS en EXECUTION_PLAN. Scope productie: A/B volgens DECISIONS; C–F achtergrondtechniekselectie heeft expliciete ontwerpprioriteit. Bijzondere gebouwen uitgesteld. Dit document verdeelt eigenaarschap, bevat geen alternatieve productkeuzes en claimt geen autonome achtergrondprocessen. Controleer actuele eigen repo/branch/commit, status en bewijs vóór werk.
 
 | Werkstroom | Eigenaarschap | Eerstvolgend resultaat |
 |---|---|---|

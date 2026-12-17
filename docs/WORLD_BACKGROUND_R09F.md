@@ -1,0 +1,35 @@
+# Achtergrondstad C–F: techniekselectie R09F (ontwerp)
+
+Op verzoek Simon eerst de achtergrondtechnieken beoordelen; bijzondere gebouwen worden uitgesteld. Dit document is een ontwerpvoorstel, geen geaccepteerde productiearchitectuur of gewijzigde acceptatiegrens. R09E kandidaat, R08B release, R07E rollback en alle oorspronkelijke zonebesluiten behouden. WebGPU uitsluitend; geen render, nieuwe bronacquisitie of installatie in deze ontwerpstap.
+
+## Geometrie, materiaal en zichtbaarheid
+
+De vierkante zones zijn rond RD 116737,484337 gedefinieerd; werkelijke LOD is camera-afhankelijk, ook tijdens hoge vrijwel verticale afdaling. C 3 km buitenmaat (750–1500 m Chebyshev-afstand centrum), D 7 km (1500–3500 m), E 12 km (3500–6000 m), F daarbuiten. Huidige R08 bronbbox geeft in C 6,75 km², D 37,238631 km², E 2,761369 km², F 0. D heeft een deel zonder bestaande brondekking. C–E bevatten in huidige R08 geen gebouwproxies; de regionale identifierinventaris is géén bewijs van aanwezige 3D geometrie. Geen uitbreiding naar heel E/F zonder zichtbewijs.
+
+| Zone | Hoofdrepresentatie | Werkvoorstel, nog niet gemeten |
+|---|---|---|
+| C | Vereenvoudigd echt 3D: footprint-extrusie en dakvormen waar zichtbaar; 3DBAG LoD1.2/1.3, LoD2.2 alleen bij zichtwinst. Gemeenschappelijke gevel/dak/sneeuwmaterialen, echte hoogtes of expliciete proxy. | Tiles 250 m; terrein 2–5 m steek, grondmateriaal circa 0,5–1 m/texel; dak- en gevelvensters gebakken in atlas. Bomen kruisvlakken of multiview impostors, bossages gebakken clustermasker. |
+| D | HLOD per stadsblok: gebundelde eenvoudige volumes met echte skyline, dakvlak en hoogte; geen afzonderlijke raamgeometrie of individuele lichten. | Tiles 500 m; terrein 5–20 m steek, circa 2–4 m/texel; gebouwgeometrie als eenvoudige geclusterde mesh, nachtverlichting in emissieatlas. Vegetatie als kruinen/vlekken of beperkte silhouetten. |
+| E | Hybride 2.5D stadsdichtheid en hoogteprofiel (grove mesh uit DSM/DTM danwel gebouwclusterhoogte, niet dubbelen). Diepte-/multiview-impostors alleen prominente silhouetten en lage kijkhoeken. | Tiles 1–2 km, grof raster/grond circa 4–8 m/texel waar bron beschikbaar. Hoog beeld: terrein met coarse hoogte/grondpatronen; laag beeld: skylinekaarten en sterk atmosferisch perspectief. |
+| F | Atmosferische horizon, grof georeferentie-landschap met gebakken kleur/emissie, panoramische verre skyline uitsluitend laag zicht. | Geen massale individuele objecten en geen gedetailleerde stad buiten beeld. Voor hoge blik omlaag grove kaart/mesh onder de camera, niet een verticale kaart. |
+
+Niet inzetten: één billboard per gebouw over alle zones; platte kaarten vertonen verkeerde parallax en falen bij bovenaanzicht. Gaussian splats/NeRF niet als hoofdrepresentatie wegens extra acquisitie, veranderlijke sneeuw/licht en voorspelbaar budget; meshlets, virtuele geometrie, compute-driven culling of volledige 3D-Tiles-runtime pas na bewezen nut. Octahedral/multiview impostors zijn kansrijk op geselecteerde vegetatie en verre skylineobjecten, niet voor de hele stad. Bak vooraf lokale nachtkleuren, gevarieerde emissie, sneeuw en weg-/watermaskers uit bestaande bronlagen; behoud gedeelde atmosfeer over alle zones. Gebruik echte emissie met beperkte bloom, geen 40k dynamische lichtbronnen. Geen live satelliet/online tiles tijdens filmrender.
+
+HLOD selectie via schermruimtefout, tegelbounds en camera-route, hysterese en korte overlap/dither alleen als nodig, consistent licht/terreinranden; geen zichtbare gaten of dubbele dekking. Eerst simpele gedeelde GLB tegels met gepind lokaal manifest, geen extra runtime-engine. Vergelijk KTX2 (GPU compressie) en meshopt/containercompressie pas met native laad-/geheugenbewijs; houd losse bronkwaliteit behouden. Babylon ondersteunt afstand en schermdekking-gebaseerde mesh-LOD; OGC 3D Tiles beschrijft hiërarchie en geometrische fout, niet noodzakelijk een nieuwe loader voor CC6.
+
+Illustratie: bij 1080px verticale master, verticale FOV 50°, benaderde schermhoogte van 10 m object op 1/3/6/12 km is 11,6/3,9/1,9/1,0 px. PAL 576 lijnen geeft ongeveer 6,2/2,1/1,0/0,5 px. Werkelijke kijkafstand, hoek, contrast en silhouet bepalen detail. Werkstart voor HLOD-geometriefout 1–2 masterpixels is een onderzoeksparameter, geen vastgesteld acceptatiecriterium. Test via werkelijke route en meerdere hoeken, niet één screenshot.
+
+## Volgende uitvoering na techniekkeuze
+
+1. Bestaande R08/R07L/regionale broninventaris en 63.022 identifiers controleren op beschikbare footprints/hoogtes/DTM/DSM; geen downloadherhaling. Zichtbaarheid van high reveal, duik, cirkel en horizon bepalen; pas dan ontbrekende relevante bronvlakken gericht ophalen. 3DBAG publiceert getegelde LoD1.2/1.3/2.2; specifieke bronbeschikbaarheid en rechten controleren.
+2. Eén representatieve C/D-sector met echte footprintvolumes en een E-achtergrondsector als vergelijkingskandidaat. Eerst CPU bewijs (projectie, aantallen, gaten, bounds, bron/assetidentiteit, triangle/texture/geheugenbegroting), daarna één gebundelde native WebGPU-toets. Beoordeel dakzicht, stadsschaal, bewegende parallax, emissie, mistovergang, skyline en 4:3 master/PAL leesbaarheid. Meet frametijd, geheugen, temperatuur volgens bestaande regels; geen nieuwe realtime fps eis voor film. Houd R09E intact.
+3. Pas na bewijs opschalen naar zichtbare C–F delen, bijzondere gebouwen A/B vervolgens koppelen. Niet automatisch main/release wijzigen.
+
+## Technische bronnen
+- Babylon LOD: https://doc.babylonjs.com/features/featuresDeepDive/mesh/LOD
+- OGC 3D Tiles HLOD/SSE: https://docs.ogc.org/cs/22-025r4/22-025r4.html
+- 3DBAG getegelde downloads: https://3dbag.nl/nl/download
+- Vergelijking impostor/parallax: https://dev.epicgames.com/documentation/unreal-engine/impostor-baker-plugin-in-unreal-engine
+- Babylon KTX2: https://github.com/BabylonJS/Documentation/blob/master/content/features/featuresDeepDive/materials/using/ktx2Compression.md
+
+Status: ontwerp en bronverkenning gereed; implementatie, CPU fixture, native, beeld en prestatie NOT_RUN. Geen productie- of architectuurwijziging.
