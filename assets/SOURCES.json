@@ -4260,5 +4260,29 @@
       "labs/c_material_r09f/serve.py": "84cb81f25cc5e14ad4d281b12ae30dc721cca5636776f0a29d1ba416d367d377"
     },
     "limits": "Provisional directional/ambient lighting, fog and sparse 10m DTM, fixed high/oblique diagnostic and approximate RADION low view, no actual full route or seam. No GPU runtime executed on host."
+  },
+  "building_lod1_report_20261217": {
+    "revision": "LOD1_rapport_R01",
+    "source": "Simon, afzonderlijke gebouwchat",
+    "report": {
+      "library_file_id": "libfile_fa5415cbb0e48191b5f9e1f41c764548",
+      "name": "LOD1_rapport_R01.json",
+      "bytes": 43755,
+      "readback": "Full text 1175 lines read; producer report only, not GLB byte validation"
+    },
+    "encoder": "1.3.0",
+    "model_records": 25,
+    "reported_pass": 19,
+    "reported_hold": 6,
+    "reported_lod0_triangles_pass_subset": 10171814,
+    "reported_lod1_triangles_pass_subset": 5121852,
+    "reported_lod0_bytes_pass_subset": 649881456,
+    "reported_lod1_bytes_pass_subset": 487672448,
+    "reported_texture_bytes_preserved_pass_subset": 19,
+    "reported_hold_reasons": "6 material settings or texture bindings differ; 5 portiekflats and 1 red brick rowhouse with pitched roof",
+    "visual": "NOT_RUN",
+    "native_webgpu": "NOT_RUN",
+    "catalog": "docs/BUILDING_CATALOG_R01.md",
+    "status": "Producer PASS only, no central model files or paths independently verified; previous eight provisional candidates retained. 6 HOLD; no automatic use of LOD1 diagnosis files."
   }
 }
