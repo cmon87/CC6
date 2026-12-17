@@ -3822,5 +3822,208 @@
     "entry": "labs/c_material_r09f/serve.py",
     "status": "INCONCLUSIVE beyond offline checks",
     "release": "R08B, R09E candidate and R07E rollback unchanged"
+  },
+  "housing_interim_20261217": {
+    "revision": "R09F housing interim 20261217",
+    "source": "Simon, separate building development chat",
+    "archive": {
+      "name": "woningen.zip",
+      "library_file_id": "libfile_9c730ac2fc008191a85aa9dad0987826",
+      "sha256": "fded89536ecf0c5b88f9d696ebd9c79b8fe1c9d0221b864e6858e5e4e1b3e2fd",
+      "bytes": 206924904
+    },
+    "models": [
+      {
+        "path": "woningen/woontorens/CC6_WT_01_Snowbound_Heights.glb",
+        "sha256": "eb76409f68a5d1601bd55564c61efbac4473b188f59a608811d507ac2a48dd20",
+        "bytes": 51198532,
+        "triangles": 175548,
+        "primitives": 1,
+        "materials": 1,
+        "textures": 3,
+        "source_sha256": "c4f35908914912afe3252d4f5b89249bf4f67ee6583c90bc69c5549d21e32800"
+      },
+      {
+        "path": "woningen/woontorens/CC6_WT_02_Snowbound_Heights2.glb",
+        "sha256": "2d9da42a8f1c49c537dcd05259fa3d03ff5cb635af25f7ad21657fff83f0d74c",
+        "bytes": 51198532,
+        "triangles": 175548,
+        "primitives": 1,
+        "materials": 1,
+        "textures": 3,
+        "source_sha256": "6e8448ecbc168e3707c37fd1f64f9ed61b4c8c601e8a1efafb7950ff6ef6266f"
+      },
+      {
+        "path": "woningen/woontorens/CC6_WT_03_Winter_Tower_Apartments.glb",
+        "sha256": "1c9056847c126e85843287f4f58d0bd03362200b25b8bc03a43efae3a48b3738",
+        "bytes": 49640252,
+        "triangles": 197368,
+        "primitives": 1,
+        "materials": 1,
+        "textures": 3,
+        "source_sha256": "fa73e23b3d6bb1a3db68bcd632c4fb6729a77d64dc0578f808c8e1322eba099e"
+      },
+      {
+        "path": "woningen/woontorens/CC6_WT_04_Snowbound_Towers.glb",
+        "sha256": "9c6755d8bbaf0e7a549f66ea60a8b3ae78134c904dd9aae4b98dd2fbed4e1c40",
+        "bytes": 49820772,
+        "triangles": 186122,
+        "primitives": 1,
+        "materials": 1,
+        "textures": 3,
+        "source_sha256": "6c2112bb97cb6a542223fe379b7fa237d67fc7d71bc1972fa0092b272e14de88"
+      },
+      {
+        "path": "woningen/rijwoningen/WON_Stadswoning_RodeBaksteen_Platdak_Drieblok/WON_Stadswoning_RodeBaksteen_Platdak_Drieblok_R05.glb",
+        "sha256": "0f1029939e02428a94f797fad9cc705610336a22289ecc4241ee951bb7c14755",
+        "bytes": 7657676,
+        "triangles": 29530,
+        "primitives": 270,
+        "materials": 254,
+        "textures": 1,
+        "source_sha256": "44ed5885f47736d85aa1ec86682a01f52e8b19250e2aabddfe55ccb89b6eab25"
+      },
+      {
+        "path": "woningen/rijwoningen/WON_Rijwoning_GeleBaksteen_Zadeldak_Drieblok/WON_Rijwoning_GeleBaksteen_Zadeldak_Drieblok_R05.glb",
+        "sha256": "5cb63450296509f8ae3ebde4883131891e260b48e650388303600a2f80bb3238",
+        "bytes": 7438336,
+        "triangles": 26452,
+        "primitives": 210,
+        "materials": 198,
+        "textures": 1,
+        "source_sha256": "632a4032e4b458ea9f78315787fcd73ac81453bd091d1984e4aee12a0bd8b686"
+      },
+      {
+        "path": "woningen/vrijstaand/WON_Vrijstaand_Baksteen_Schilddak_Garage/WON_Vrijstaand_Baksteen_Schilddak_Garage_R05.glb",
+        "sha256": "c66f33320e84c9648f3a613bfae825a118f8dc1478d7109bbc3b9e554e792b26",
+        "bytes": 7296088,
+        "triangles": 24856,
+        "primitives": 211,
+        "materials": 178,
+        "textures": 1,
+        "source_sha256": "64b9e82008d25cb65220b346badf0e25e5af8e8cf2e965df841cfd0d319ae057"
+      },
+      {
+        "path": "woningen/rijwoningen/WON_Rijwoning_RodeBaksteen_Zadeldak_Drieblok/WON_Rijwoning_RodeBaksteen_Zadeldak_Drieblok_R05.glb",
+        "sha256": "ac8c6e36dbd462ec4c0fbd7df693fc0e7c76504d249040ca3bbd259a4873be1a",
+        "bytes": 7543096,
+        "triangles": 26729,
+        "primitives": 204,
+        "materials": 198,
+        "textures": 1,
+        "source_sha256": "8755a8328b0aff9c3122fe9a3066d5ddd3151adf37b5ca839f41461f47364d01"
+      }
+    ],
+    "checks": {
+      "archive_crc": "PASS",
+      "output_sha256": "PASS 8/8",
+      "native_webgpu": "NOT_RUN",
+      "placement": "NOT_RUN",
+      "visual": "NOT_RUN",
+      "rights": "INCONCLUSIVE"
+    },
+    "status": "Provisional work models for A/B, use as candidates now, not final; separate model chat owns revision. Six empty portiekflat folders. No runtime import or production acceptance.",
+    "optimization": "WT01/02 identical 3 embedded KTX2 images (43,060,330 bytes duplicated); share texture data when safe. Houses have 204–270 primitives and 178–254 materials; consolidate/bake before final integration. Preserve originals. Validate dimensions, footprint, base pivot, rights, decoder/WebGPU and render high quality; no assumption of LOD0 acceptance."
+  },
+  "c_fixture_ab_native_r09f": {
+    "revision": "R09F_C_AB_R01",
+    "tested_git": "e6b12bcf8b5925d858610b9f6b16d0f5e948d934",
+    "archive": {
+      "drive_id": "1BLxZAbZ16XWVw6ADXvoRcUDJmsyq_xKW",
+      "name": "CC6_R09F_C_AB_20261217T112649Z_2f282e06.zip",
+      "bytes": 498918,
+      "sha256": "855f21640ef014961fa8525f52607988b1032a424a5eb16230d4b4d3417d894b"
+    },
+    "backend": "webgpu",
+    "babylon": "9.40.0",
+    "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+    "renderer": null,
+    "dimensions": [
+      960,
+      720
+    ],
+    "code": {
+      "index.html": "38ed1edbcf5b7bb9b96e0f9d5c307aafaf6ad4115c6d5c4fde9f0b8dafff04e8",
+      "style.css": "c61957659a6367f1a2bde192baed8426eb0017bcc17a0c70e060ff5d07ff30d2",
+      "app.js": "d8f1b837671cee93ff4d9c94e58950c2833149994b43c00592cd4bfcb5ef579c",
+      "terrain.json": "ef08656f701a0d801010d773fc971f2f0abd8f48da0b1b84c1465e59ca33d54e",
+      "serve.py": "84cb81f25cc5e14ad4d281b12ae30dc721cca5636776f0a29d1ba416d367d377"
+    },
+    "assets": {
+      "a": {
+        "archive": "d88777008dc0d028d56221b0487d8ea5773700090fc8a3b0a911e4848367b369",
+        "glb": "75ee3367c41d78845945a4a490fd7c70ebb40216468a2d566c9fd433fc668be9"
+      },
+      "b": {
+        "archive": "a048f9d28ed915100bb02161de98f8398880f93f62a1ad46ac983e6775d6a5c5",
+        "glb": "fb4fe3fa665eaf4af3c388321025d04c68dfaa17f03c6f6f240172d1b41e32d6"
+      }
+    },
+    "images": {
+      "A_high.png": "8e2e366a295edd48c4a35035f7c1bb20cd3840d70d067a911f90db48493c240e",
+      "A_oblique.png": "0a1045b0d8efd2d97ca420f4938daa50fa75632f47a9e5f5e6cc8c92b0126e42",
+      "A_low.png": "eca9ec420c1ccacc074cd6cc70ac89897280ab0a713adb27d1b8e071d701dc30",
+      "B_high.png": "3c916ecbd1fc4716614c282f6324b79d854e24d045c3be64107d3602133a955a",
+      "B_oblique.png": "d3df93d3860f229c3034fec0b8ac68345df76539d5fa54265c5b76c1eaae7caf",
+      "B_low.png": "3b52f35da213ce6249544d8c1418529193615b3724b6ded7aafb1add8e636d47"
+    },
+    "metrics": {
+      "A": {
+        "status": "PASS",
+        "triangles": 22556,
+        "mesh_primitives": 236,
+        "textures": 1,
+        "load_ms": 351.6,
+        "frame_interval_median_ms": 16.5,
+        "frame_interval_max_ms": 21.9,
+        "samples": 36,
+        "cpu_submit_median_ms": 5.75
+      },
+      "B": {
+        "status": "PASS",
+        "triangles": 22556,
+        "mesh_primitives": 354,
+        "textures": 6,
+        "load_ms": 347.8,
+        "frame_interval_median_ms": 16.3,
+        "frame_interval_max_ms": 24.1,
+        "samples": 36,
+        "cpu_submit_median_ms": 5.1
+      }
+    },
+    "checks": {
+      "probe": "PASS",
+      "zip_crc": "PASS",
+      "image_hashes": "PASS 6/6",
+      "readback": "PASS",
+      "errors": 0,
+      "visual_fixture": "Variant B visibly improved facade light from oblique and low angles; darker limited roof difference from high view; final acceptance INCONCLUSIVE",
+      "production_performance": "INCONCLUSIVE",
+      "ground": "INCONCLUSIVE"
+    },
+    "battery_before": {
+      "utc": "2026-12-17T11:26:42.965424+00:00",
+      "status": "PASS",
+      "battery": {
+        "temperature": 36.8,
+        "percentage": 12,
+        "status": "CHARGING",
+        "plugged": "PLUGGED_AC",
+        "health": "GOOD"
+      }
+    },
+    "battery_after": {
+      "utc": "2026-12-17T11:26:47.971682+00:00",
+      "status": "PASS",
+      "battery": {
+        "temperature": 36.8,
+        "percentage": 12,
+        "status": "CHARGING",
+        "plugged": "PLUGGED_AC",
+        "health": "GOOD"
+      }
+    },
+    "limits": "Isolated A/B, provisional diagnostic lighting and sparse DTM, no final world or physical ground acceptance. Accu temperature only; CPU submit and frame intervals not GPU render time.",
+    "next": "B preferred for C; isolated D HLOD by material, no repeat of same test, no production change"
   }
 }
