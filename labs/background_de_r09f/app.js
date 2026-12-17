@@ -57,6 +57,6 @@ async function deRun(){
  const response=await fetch('/terrain.json');check(response.ok,'terrain');const grid=await response.json();
  for(const k of DE_KEYS)await deVariant(engine,c,k,grid[k[0]],r,frames);check(!r.errors.length,r.errors.join('; '));r.status='PASS';
  }catch(e){r.errors.push(String(e));r.failed_phase=phase}
- finally{engine?.dispose();deDisplay(frames);status('Bewijs opslaan · '+r.status);try{const res=await deadline(fetch('/record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({report:r,frames})}),180000,'bewijs');const result=await res.json();check(res.ok,result.error);status(r.status+' · Download/'+result.file+' · Drive '+result.backup)}catch(e){status('Bewijs lokaal niet bevestigd: '+String(e))}deRunning=false;$('run').disabled=false}
+ finally{engine?.dispose();deDisplay(frames);status('Bewijs opslaan en automatisch naar Drive · '+r.status);try{const res=await deadline(fetch('/record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({report:r,frames})}),450000,'bewijs');const result=await res.json();check(res.ok,result.error);status(r.status+' · Download/'+result.file+' · Drive '+result.backup)}catch(e){status('Bewijs lokaal niet bevestigd: '+String(e))}deRunning=false;$('run').disabled=false}
 }
 $('run').onclick=deRun;

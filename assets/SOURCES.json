@@ -4244,18 +4244,19 @@
       "quality_actual": "NOT_RUN",
       "visual": "NOT_RUN",
       "performance": "NOT_RUN",
-      "download_export_mock_drive": "PASS"
+      "download_export_mock_drive": "PASS",
+      "retry_and_upload_only_mock_drive": "PASS"
     },
     "sources": [
       "SOURCES.d_hlod_r09f",
       "SOURCES.e_heightfield_r09f"
     ],
     "files": {
-      "labs/background_de_r09f/app.js": "63f6579a8fcb06ac27895126cb2fc4d9a66e1bf4cf5e41b511e85b035ce3c2bd",
+      "labs/background_de_r09f/app.js": "7b5f326a3015b5f0acd673a7ca445c57fcf0544c0ff98b72cd36f24abb1e9f27",
       "labs/background_de_r09f/index.html": "015ea118faa4724e0d154fc22824eb026f4e46fb9e5b9948c887118caf3f20b8",
       "labs/background_de_r09f/terrain.json": "7cbbd7afb769b74ba1f4174f9ca2dc4b4652f10a538ffd51eed212486cfacbe0",
-      "labs/background_de_r09f/serve.py": "61d49149196d9510ee6905e7fa0dd6ba2ca0565718e78d30d27fe98cbb3ea3ea",
-      "labs/background_de_r09f/test_runner.py": "08975d85861fa4994a16e3d12757061d2fb713a689bde6f9863441a77205c6c4",
+      "labs/background_de_r09f/serve.py": "5d607ed76cdfac5fa553d2813abba911d0a87ff22ccce9484e0b5892963f0ae8",
+      "labs/background_de_r09f/test_runner.py": "e0d2b1f2dffdb6f2fc4c0137c90497c14918c6050037abe87829e9d5ac92ad95",
       "labs/c_material_r09f/app.js": "d8f1b837671cee93ff4d9c94e58950c2833149994b43c00592cd4bfcb5ef579c",
       "labs/c_material_r09f/style.css": "c61957659a6367f1a2bde192baed8426eb0017bcc17a0c70e060ff5d07ff30d2",
       "labs/c_material_r09f/serve.py": "84cb81f25cc5e14ad4d281b12ae30dc721cca5636776f0a29d1ba416d367d377"
@@ -4266,7 +4267,9 @@
       "local_output": "/storage/emulated/0/Download",
       "drive_backup": "drive:CC6/evidence",
       "native_storage_permission": "NOT_RUN",
-      "note": "Export only; local ZIP retained even when Drive backup fails. Host tests use temporary directory and simulated Drive."
+      "note": "Local ZIP retained and validated; 2 bounded upload attempts; Drive SHA256 readback. Host mocked retry/recovery PASS; native automatic Drive transfer not yet verified.",
+      "automatic_retry": 2,
+      "upload_only": "--upload-only ZIP_NAME"
     }
   },
   "building_lod1_report_20261217": {
@@ -4292,5 +4295,50 @@
     "native_webgpu": "NOT_RUN",
     "catalog": "docs/BUILDING_CATALOG_R01.md",
     "status": "Producer PASS only, no central model files or paths independently verified; previous eight provisional candidates retained. 6 HOLD; no automatic use of LOD1 diagnosis files."
+  },
+  "de_ab_native_r09f": {
+    "revision": "R09F_DE_AB_R01",
+    "git": "396fdb90a9b811d2f1efcf33d48c593ce4341484",
+    "archive": {
+      "path": "drive:CC6/evidence/CC6_R09F_DE_AB_20261217T155532Z_7133b178.zip",
+      "id": "1jTqpieIgQPNdwj_ZSRa9fxqNUqVffuw0",
+      "sha256": "b06fa2dc882c095b6913afb17ec2656b4cc14d61887910b0332bdb3a5ace3f6a",
+      "bytes": 1331801,
+      "readback": "PASS via assistant backup of user attachment; automatic upload not found"
+    },
+    "checks": {
+      "native_webgpu": "PASS",
+      "quality_actual": "PASS",
+      "12_images_hash_decode": "PASS",
+      "code_hash": "PASS",
+      "android_download": "PASS",
+      "visual_final": "INCONCLUSIVE",
+      "automatic_drive": "INCONCLUSIVE"
+    },
+    "measurements": {
+      "D_individual": {
+        "meshes": 2472,
+        "triangles": 28376,
+        "median_motion_cpu_submit_ms": 32.25
+      },
+      "D_hlod": {
+        "meshes": 4,
+        "triangles": 28376,
+        "median_motion_cpu_submit_ms": 3.25
+      },
+      "E_reference": {
+        "triangles": 7888,
+        "median_motion_cpu_submit_ms": 2.4
+      },
+      "E_heightfield": {
+        "triangles": 3670,
+        "median_motion_cpu_submit_ms": 2.9
+      },
+      "battery_C_before_after": [
+        31.8,
+        31.8
+      ]
+    },
+    "assessment": "D HLOD preferred; E 5m candidate keeps broad footprint but roof changes visible, no performance gain established on this fixture. Low view nearly invisible; no final horizon or route acceptance. Renderer identifier unavailable; no GPU timing claim."
   }
 }

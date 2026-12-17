@@ -41,11 +41,33 @@ def record(d):
         z.writestr('native.json',json.dumps(proof,allow_nan=False,indent=2))
         for n,b in frames.items():z.writestr(n,b)
     with zipfile.ZipFile(p) as z:need(z.testzip() is None,'proof CRC')
-    h=sha(p.read_bytes());backup='INCONCLUSIVE'
-    try:
-        remote='drive:CC6/evidence/'+name;C.rc('copyto',str(p),remote,'--immutable');need(sha(C.rc('cat',remote))==h,'Drive readback');backup='PASS'
-    except Exception as e:backup='INCONCLUSIVE: '+str(e)[:300]
-    print('Bewijs '+str(p)+' · Drive '+backup,flush=True);return dict(file=name,local_path=str(p),backup=backup,sha256=h)
+    print('Bewijs lokaal gereed: '+str(p),flush=True)
+    return upload_proof(p)
+def upload_proof(p):
+    need(p.parent==DOWNLOAD and re.fullmatch(r'CC6_R09F_DE_AB_[0-9]{8}T[0-9]{6}Z_[a-f0-9]{8}\.zip',p.name),'D/E bewijsnaam of map ongeldig')
+    h=sha(p.read_bytes());backup='INCONCLUSIVE';remote='drive:CC6/evidence/'+p.name
+    with zipfile.ZipFile(p) as z:
+        need(z.testzip() is None,'proof CRC');proof=json.loads(z.read('native.json'))
+        frames={n:z.read(n) for n in z.namelist() if n.endswith('.png')}
+        validate_report(proof['report'],frames)
+        need({n:sha(b) for n,b in frames.items()}==proof['images'],'image hashes')
+        need(set(z.namelist())=={'native.json',*frames},'unexpected proof member')
+    for attempt in (1,2):
+        try:
+            print(f'Drive upload {attempt}/2: {remote}',flush=True)
+            C.rc('copyto',str(p),remote,'--immutable')
+            print('Drive terugleescontrole...',flush=True)
+            need(sha(C.rc('cat',remote))==h,'Drive readback hash mismatch; bron behouden')
+            backup='PASS';break
+        except ValueError as e:
+            backup='INCONCLUSIVE: '+str(e)[:300];break
+        except Exception as e:
+            detail=getattr(e,'stderr',None)
+            if isinstance(detail,bytes):detail=detail.decode(errors='replace')
+            backup='INCONCLUSIVE: '+str(detail or e).strip()[-300:]
+            print('Drive: '+backup,flush=True)
+    print('Bewijs '+str(p)+' · Drive '+backup,flush=True)
+    return dict(file=p.name,local_path=str(p),remote=remote,backup=backup,sha256=h)
 class Handler(C.Handler):
     def do_GET(self):
         try:
@@ -69,7 +91,11 @@ class Handler(C.Handler):
         finally:LOCK.release()
 def main():
     global GIT,ASSET_BYTES
-    p=argparse.ArgumentParser();p.add_argument('--git',required=True);a=p.parse_args();need(re.fullmatch('[a-f0-9]{40}',a.git),'pinned Git revision');GIT=a.git
+    p=argparse.ArgumentParser();p.add_argument('--git');p.add_argument('--upload-only',metavar='ZIP_NAME');a=p.parse_args()
+    if a.upload_only:
+        need(pathlib.Path(a.upload_only).name==a.upload_only,'alleen ZIP-bestandsnaam')
+        result=upload_proof(DOWNLOAD/a.upload_only);return 0 if result['backup']=='PASS' else 1
+    need(a.git and re.fullmatch('[a-f0-9]{40}',a.git),'pinned Git revision');GIT=a.git
     check_download();print('Bewijsmap: '+str(DOWNLOAD),flush=True)
     ASSET_BYTES=C.preflight()
     with http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler) as server:
@@ -79,4 +105,4 @@ def main():
         if shutil.which('termux-open-url'):subprocess.Popen(['termux-open-url',url])
         try:threading.Event().wait()
         except KeyboardInterrupt:server.shutdown()
-if __name__=='__main__':main()
+if __name__=='__main__':sys.exit(main())

@@ -43,9 +43,12 @@ class Test(unittest.TestCase):
                 with zipfile.ZipFile(p) as z:
                     self.assertIsNone(z.testzip())
                     self.assertEqual(json.loads(z.read('native.json'))['report'],r)
-                with patch.object(s.C,'rc',side_effect=OSError('offline')):
+                with patch.object(s.C,'rc',side_effect=OSError('offline')) as failed_rc:
                     failed=s.record(dict(report=r,frames={}))
+                self.assertEqual(failed_rc.call_count,2)
                 self.assertTrue(pathlib.Path(failed['local_path']).is_file())
+                with patch.object(s.C,'rc',side_effect=rc):
+                    self.assertEqual(s.upload_proof(pathlib.Path(failed['local_path']))['backup'],'PASS')
                 self.assertTrue(failed['backup'].startswith('INCONCLUSIVE'))
                 self.assertEqual(len(list(s.DOWNLOAD.glob('*.zip'))),2)
     def test_bad_reports(self):
