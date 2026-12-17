@@ -420,7 +420,7 @@
         2000,
         2000
       ],
-      "horizontal_extent_error_m": 0.00000256348,
+      "horizontal_extent_error_m": 2.56348e-06,
       "sha256": "5206bc5f5bcbbbbce9fa43ed3d0169ef09b5e43805f2d0809c9c9bcdd645d0e4",
       "bytes": 4485848
     },
@@ -1740,7 +1740,7 @@
       "deferred_boundary": 18,
       "deferred_insufficient_samples": 1,
       "glb_readback": "PASS",
-      "max_relative_volume_error": 0.000007018084726083093,
+      "max_relative_volume_error": 7.018084726083093e-06,
       "actual_height_accuracy": "INCONCLUSIVE"
     },
     "water": {
@@ -1794,9 +1794,9 @@
       "vertices": 67783,
       "faces": 126049,
       "land_area_m2": 235003.74905300656,
-      "area_error_m2": 1.3242242857813835e-8,
+      "area_error_m2": 1.3242242857813835e-08,
       "outside_land_triangles": 0,
-      "rounding_tolerance_m": 2e-8,
+      "rounding_tolerance_m": 2e-08,
       "unexpected_open_edges": 0,
       "nonmanifold_edges": 0,
       "unsupported_vertices": 0,
@@ -1804,10 +1804,10 @@
       "glb": {
         "sha256": "726db872c5b3a4b82e139b44d0b5b50faec5e2abca05c447a7331565c8cfe056",
         "readback": "PASS",
-        "tolerance_m": 0.00002,
+        "tolerance_m": 2e-05,
         "outside_tolerance": 0,
         "unexpected_open_edges": 0,
-        "max_position_error_m": 0.000007627997547388077
+        "max_position_error_m": 7.627997547388077e-06
       },
       "three_dimensional_shore_connection": "INCONCLUSIVE",
       "texture_uv": "NOT_RUN",
@@ -1896,9 +1896,9 @@
       "halo_max_m": 0.1,
       "validity_mismatch": 0,
       "unresolved_core_land": 0,
-      "seam_delta_height_m": 0.000001,
-      "seam_glb_xyz_delta_m": 0.00001,
-      "export_geometry_tolerance_m": 0.00003,
+      "seam_delta_height_m": 1e-06,
+      "seam_glb_xyz_delta_m": 1e-05,
+      "export_geometry_tolerance_m": 3e-05,
       "export_area_error_m2": 0.01
     },
     "land": {
@@ -1940,7 +1940,7 @@
       "zero_area_faces": 2,
       "welded_vertices": 1,
       "repair": "PASS on four tested GLBs",
-      "max_position_rounding_m": 0.00001513671304564923,
+      "max_position_rounding_m": 1.513671304564923e-05,
       "max_area_error_m2": 0.0011919125681743026,
       "unexpected_open_edges": 0,
       "nonmanifold_edges": 0
@@ -2009,8 +2009,8 @@
       "unresolved_land": 0,
       "texture_pixel_m": 1,
       "texture_readback": "PASS",
-      "uv_orientation_error_max": 6.347661837935448e-8,
-      "position_error_max_m": 0.000030188122764229774,
+      "uv_orientation_error_max": 6.347661837935448e-08,
+      "position_error_max_m": 3.0188122764229774e-05,
       "rss_mib": 369.6640625,
       "elapsed_s": 2.457527128000038,
       "environment": "CPU analysis; not target device",
@@ -2107,7 +2107,7 @@
       ],
       "jpeg_sha256": "e16171744e24acb74b1925c8db4199d24e1b5b5fdfe66759e1cb7898a9719845",
       "byte_identical": true,
-      "uv_error_max": 5.960464477539063e-8
+      "uv_error_max": 5.960464477539063e-08
     },
     "scripts": {
       "tools/package_preview_r07e.py": {
@@ -2521,7 +2521,7 @@
       "total_adjacent_group_seams": 31,
       "new_changed_vertices": 17,
       "changed_cores": 2,
-      "max_new_y_change_m": 5.960464477539063e-8,
+      "max_new_y_change_m": 5.960464477539063e-08,
       "unresolved_seam": {
         "a": "117000_484400",
         "b": "117200_484400",
@@ -3778,6 +3778,49 @@
       "ground_height_boundary": "INCONCLUSIVE"
     },
     "notes": "Synthetic facade typology and snow blend, no surveyed facades or roof snow; no measured performance or visual acceptance. Facade Lab pack is 81MB and not transferred or reused for this background test; may be reused at closer distances. RGB rights retained from original source; private fixture, no external distribution.",
+    "release": "R08B, R09E candidate and R07E rollback unchanged"
+  },
+  "c_fixture_ab_r09f": {
+    "revision": "R09F_C_AB_R01",
+    "parent_git": "ad051cfb70cc20545b111b148402b46525f65ad4",
+    "scope": "Isolated WebGPU C material comparison, no production release",
+    "source_archives": {
+      "A": "SOURCES.c_fixture_cpu_r09f",
+      "B": "SOURCES.c_fixture_material_r09f"
+    },
+    "files": {
+      "app.js": "d8f1b837671cee93ff4d9c94e58950c2833149994b43c00592cd4bfcb5ef579c",
+      "terrain.json": "ef08656f701a0d801010d773fc971f2f0abd8f48da0b1b84c1465e59ca33d54e",
+      "index.html": "38ed1edbcf5b7bb9b96e0f9d5c307aafaf6ad4115c6d5c4fde9f0b8dafff04e8",
+      "test_runner.py": "18fadb072d547736dc946b7db0a654d02c632b8145530b56d1d46241d2ce6a3f",
+      "prepare_terrain.py": "a22b3e0d9e0b54489caff2f75ba9af6e5f56e8e32a57a55315841b880c373086",
+      "style.css": "c61957659a6367f1a2bde192baed8426eb0017bcc17a0c70e060ff5d07ff30d2",
+      "serve.py": "84cb81f25cc5e14ad4d281b12ae30dc721cca5636776f0a29d1ba416d367d377"
+    },
+    "terrain": {
+      "source_sha256": "b7078e7fb70cf10d9bed36bc764cb3f3b4feaddcee8e35f3bf79002fb50f97fa",
+      "valid_pixels": 174124,
+      "missing_cells": 412,
+      "grid_size": [
+        50,
+        50
+      ]
+    },
+    "checks": {
+      "actual_archives": "PASS SHA256, ZIP CRC, 118 nodes and 22556 tris per variant",
+      "terrain": "PASS grid hash and missing cells",
+      "http": "PASS actual loopback GETs and route/origin rejection",
+      "bad_reports": "PASS malformed record and wrong backend rejected",
+      "syntax": "PASS Node and Python",
+      "webgpu": "NOT_RUN",
+      "visual": "NOT_RUN",
+      "performance": "NOT_RUN",
+      "ground_contact": "INCONCLUSIVE"
+    },
+    "notes": "Fresh host restored exact source and fixture ZIPs from Drive after prior workspace loss. Rebuilt runner and tested independently. Shared diagnostic light and sparse DTM, not full production world; no native rendering.",
+    "evidence": "tools/evidence_c_ab_r09f.json",
+    "entry": "labs/c_material_r09f/serve.py",
+    "status": "INCONCLUSIVE beyond offline checks",
     "release": "R08B, R09E candidate and R07E rollback unchanged"
   }
 }

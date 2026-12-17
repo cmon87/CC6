@@ -1,0 +1,39 @@
+{
+  "revision": "R09F_C_AB_R01",
+  "parent_git": "ad051cfb70cc20545b111b148402b46525f65ad4",
+  "scope": "Isolated WebGPU C material comparison, no production release",
+  "source_archives": {
+    "A": "SOURCES.c_fixture_cpu_r09f",
+    "B": "SOURCES.c_fixture_material_r09f"
+  },
+  "files": {
+    "app.js": "d8f1b837671cee93ff4d9c94e58950c2833149994b43c00592cd4bfcb5ef579c",
+    "terrain.json": "ef08656f701a0d801010d773fc971f2f0abd8f48da0b1b84c1465e59ca33d54e",
+    "index.html": "38ed1edbcf5b7bb9b96e0f9d5c307aafaf6ad4115c6d5c4fde9f0b8dafff04e8",
+    "test_runner.py": "18fadb072d547736dc946b7db0a654d02c632b8145530b56d1d46241d2ce6a3f",
+    "prepare_terrain.py": "a22b3e0d9e0b54489caff2f75ba9af6e5f56e8e32a57a55315841b880c373086",
+    "style.css": "c61957659a6367f1a2bde192baed8426eb0017bcc17a0c70e060ff5d07ff30d2",
+    "serve.py": "84cb81f25cc5e14ad4d281b12ae30dc721cca5636776f0a29d1ba416d367d377"
+  },
+  "terrain": {
+    "source_sha256": "b7078e7fb70cf10d9bed36bc764cb3f3b4feaddcee8e35f3bf79002fb50f97fa",
+    "valid_pixels": 174124,
+    "missing_cells": 412,
+    "grid_size": [
+      50,
+      50
+    ]
+  },
+  "checks": {
+    "actual_archives": "PASS SHA256, ZIP CRC, 118 nodes and 22556 tris per variant",
+    "terrain": "PASS grid hash and missing cells",
+    "http": "PASS actual loopback GETs and route/origin rejection",
+    "bad_reports": "PASS malformed record and wrong backend rejected",
+    "syntax": "PASS Node and Python",
+    "webgpu": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "NOT_RUN",
+    "ground_contact": "INCONCLUSIVE"
+  },
+  "notes": "Fresh host restored exact source and fixture ZIPs from Drive after prior workspace loss. Rebuilt runner and tested independently. Shared diagnostic light and sparse DTM, not full production world; no native rendering."
+}
