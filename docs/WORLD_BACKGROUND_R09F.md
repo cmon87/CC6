@@ -19,6 +19,10 @@ HLOD selectie via schermruimtefout, tegelbounds en camera-route, hysterese en ko
 
 Illustratie: bij 1080px verticale master, verticale FOV 50°, benaderde schermhoogte van 10 m object op 1/3/6/12 km is 11,6/3,9/1,9/1,0 px. PAL 576 lijnen geeft ongeveer 6,2/2,1/1,0/0,5 px. Werkelijke kijkafstand, hoek, contrast en silhouet bepalen detail. Werkstart voor HLOD-geometriefout 1–2 masterpixels is een onderzoeksparameter, geen vastgesteld acceptatiecriterium. Test via werkelijke route en meerdere hoeken, niet één screenshot.
 
+## Lokale Blender assetvoorbereiding: functionele proef
+
+S25 Ultra met Blender 5.3.0 Android (ee5957e36dc9), Adreno 830/Vulkan. R02/R03 gebruikersrapporten: decimate 320→80 driehoeken PASS, Cycles CPU bake 128×128 PASS, EEVEE transparant billboard 128×128 PASS, gecontroleerde GLB export/import PASS. R02 exporteerde ook de standaardkubus uit de andere scène; met `use_selection=True, use_active_scene=True` bevat R03 exact één scène en één mesh; bij import blijven 12 driehoeken en 2×2×2 afmetingen behouden. Gebruik deze expliciete exportselectie en controleer GLB-inhoud. Zie SOURCES.blender_android_probe_r03 en tools/evidence_blender_android_r03.json. Dit bewijst de offline gereedschapsfuncties, niet de echte stadsassets, hoge resolutie, prestaties of Babylon WebGPU. Blender is een optionele voorafberekeningsstap, geen nieuwe runtime. Geen herhaling van de synthetische tests nodig zonder relevante verandering.
+
 ## Volgende uitvoering na techniekkeuze
 
 1. Bestaande R08/R07L/regionale broninventaris en 63.022 identifiers controleren op beschikbare footprints/hoogtes/DTM/DSM; geen downloadherhaling. Zichtbaarheid van high reveal, duik, cirkel en horizon bepalen; pas dan ontbrekende relevante bronvlakken gericht ophalen. 3DBAG publiceert getegelde LoD1.2/1.3/2.2; specifieke bronbeschikbaarheid en rechten controleren.

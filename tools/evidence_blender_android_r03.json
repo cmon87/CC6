@@ -1,0 +1,94 @@
+{
+  "revision": "R03",
+  "parent_git": "d7d0f838873a269b88272ca63f47c3103c2cc008",
+  "provenance": "Summarized from Simon's pasted R02 and R03 JSON reports; no independent phone file or visual artifact readback.",
+  "environment": {
+    "device": "Samsung Galaxy S25 Ultra",
+    "blender": "5.3.0",
+    "build": "ee5957e36dc9",
+    "gpu": "Adreno (TM) 830",
+    "backend": "VULKAN"
+  },
+  "r02": {
+    "utc": "2026-12-17T07:01:25.549618+00:00",
+    "script_sha256": "743015f7df04138c639228281c5b5a9a409ba677d3375900910c3731c4e5e665",
+    "lod": {
+      "status": "PASS",
+      "triangles_before": 320,
+      "triangles_after": 80,
+      "seconds": 0.014
+    },
+    "bake": {
+      "status": "PASS",
+      "size": [
+        128,
+        128
+      ],
+      "colored_pixels": 7484,
+      "bytes": 1404,
+      "device": "CYCLES CPU",
+      "seconds": 0.075
+    },
+    "billboard": {
+      "status": "PASS",
+      "engine": "BLENDER_EEVEE",
+      "size": [
+        128,
+        128
+      ],
+      "foreground_pixels": 5296,
+      "transparent_pixels": 10695,
+      "colored_pixels": 5294,
+      "bytes": 11253,
+      "seconds": 5.815
+    },
+    "glb_roundtrip": {
+      "status": "INCONCLUSIVE",
+      "error": "Import did not create one mesh"
+    }
+  },
+  "r03": {
+    "utc": "2026-12-17T07:10:55.560618+00:00",
+    "script_sha256": "e578e9031865fd1a0cb0efbc7aa88d46c0718725f02996148562a9d7d36d313f",
+    "r02_reimport": {
+      "reported_status": "INCONCLUSIVE",
+      "diagnosis": "R02 export included two scenes and two meshes (80-triangle Icosphere and 12-triangle default Cube); import FINISHED and imported both in target scene.",
+      "file": "lod_probe.glb",
+      "bytes": 10940,
+      "sha256": "496f12e07dbca494e4dc63333e30f26451b08edae097af6aa938337fcdb60739",
+      "seconds": 0.104
+    },
+    "controlled_roundtrip": {
+      "status": "PASS",
+      "options": {
+        "use_selection": true,
+        "use_active_scene": true
+      },
+      "scenes": 1,
+      "meshes": 1,
+      "triangles": 12,
+      "dimensions": [
+        2,
+        2,
+        2
+      ],
+      "export_result": "FINISHED",
+      "import_result": "FINISHED",
+      "all_export_import_checks": true,
+      "bytes": 1776,
+      "sha256": "c1689afd21d99ed92a1d875b19cff93c6e723fa78e42d8878e87e558b141e02b",
+      "seconds": 0.05
+    },
+    "cleanup": "PASS",
+    "completed": true,
+    "transport_cleanup": "NOT_RUN: ZIP retained because wrapper required historical R02 reimport PASS"
+  },
+  "acceptance": {
+    "functional_synthetic": "PASS",
+    "real_asset": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "native_babylon_webgpu": "NOT_RUN",
+    "throughput": "NOT_RUN",
+    "production": "NOT_RUN"
+  }
+}

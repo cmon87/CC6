@@ -2,7 +2,7 @@
 
 ## Actuele regiepositie — 17 december 2026
 
-**R09F ontwerpprioriteit:** [achtergrondstad C–F](WORLD_BACKGROUND_R09F.md). Hybride 3D, HLOD, 2.5D en horizon als werkvoorstel, bijzondere gebouwen uitgesteld. Geen implementatie, bronverwerving of render; NOT_RUN. R09E blijft laatste codekandidaat.
+**R09F ontwerpprioriteit:** [achtergrondstad C–F](WORLD_BACKGROUND_R09F.md). Hybride 3D, HLOD, 2.5D en horizon als werkvoorstel, bijzondere gebouwen uitgesteld. Blender Android offline gereedschapsproef R02/R03 functioneel PASS voor synthetische LOD, bake, transparant billboard en geïsoleerde GLB roundtrip (SOURCES.blender_android_probe_r03). Werkelijke stadsasset, nieuwe bronverwerving, runtime en beeldacceptatie NOT_RUN. R09E blijft laatste runtimecodekandidaat.
 
 - Volgende mijlpaal: R09B
 - Browserrelease: R08B
