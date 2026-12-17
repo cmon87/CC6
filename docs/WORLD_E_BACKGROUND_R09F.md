@@ -1,0 +1,19 @@
+# R09F E 2.5D hoogteveld R01 en gecombineerde native D/E proef
+
+Doel: afgebakende kandidaat uit reeds aanwezige 7 × 7 km bronbasis. Beschikbare westelijke E strook smal; echte 200 × 500m sector RD [113000,484250,113200,484750] geheel E. Vijf bestaande bronnen uit config/background_e_r09f.json daadwerkelijk teruggelezen (hash/bytes PASS). Geen extra bronwerving, geen individuele modelproductie. 478 bbox-kandidaten, 476 bronproxies gebouwd, 2 overgeslagen wegens hoogte/DSM; NAP, grondcontact, randnaad, volledige E open.
+
+## Techniek en screening
+Rasteriseer de bestaande voetafdruk/dakhoogtes op 0,5m (bronproxy, geen grondwaarheid), kies 50% footprintdekking per cel; mediane basis, p70 dak, quantiseer op 0,5m; samengevoegde gelijke daken en uitsluitend blootgestelde verticale wanden. 4 m/texel dakkaart (50×125) uit bestaande RGB met voorlopige sneeuwblend; dezelfde C gevel/emissiemaps als referentie. Dit is een echte 2.5D hoogtefunctie, geen billboard of unieke 3D asset per gebouw. Lage en bovenaanzichten blijven mogelijk. Geen verticale skylinekaart zolang deze kandidaat geen aantoonbaar tekort heeft. Bij lage horizon later afzonderlijk geselecteerde impostors alleen bij zichtwinst.
+
+Screeningcriteria van deze proef (niet productieacceptatie): overlap-IoU ≥0,68; oppervlakteratio 0,8–1,2; p95 dakfout op overlappende pixels ≤3m; p95 orthogonale skylinehoogtefout op wederzijds bezette 5m stroken ≤5m; minder triangles dan exacte referentie. 20m en 10m falen footprint; 2m te veel triangles; 4m en 5m voldoen, 5m gekozen als grofste kandidaat. 763 bezette cellen, IoU 0,6923, oppervlakteratio 0,9495, p95 dakverschil 0,287m, p95 skylineverschil 1,241m binnen beperkte stroken. 7888→3670 triangles; 871972→566680 bytes. 3 primitives, 5 identieke ingebedde textures beide. Onafhankelijke readback roof occupancy/area (19075m²), exposed walls orientation, bronposities max 0,000007571m, corrupt grid afwijzing PASS. Niet verwarren met volledige gebiedsdekking/beeldacceptatie. Bewijs en bronrechten SOURCES.e_heightfield_r09f; Drive archief daadwerkelijk byte-identiek teruggelezen.
+
+```sh
+python tools/build_c_fixture_r09f.py --root SOURCE_ROOT --manifest config/background_e_r09f.json --out E_CPU
+python tools/build_e_background_r09f.py E_CPU C_MATERIAL_ARCHIVE E_MATERIAL
+python tools/validate_e_background_r09f.py E_CPU E_MATERIAL --self-test
+```
+
+## D/E native, één gebruikersactie
+SOURCES.de_ab_runner_r09f; labs/background_de_r09f/serve.py --git EXACTE_COMMIT. Hergebruikt bestaande C WebGPU probe/transport, gepinde Babylon 9.40.0 vendorbestanden op telefoon; C app start niet, D/E handler vervangt klikken. Herstelt uitsluitend gehashte D en E bewijsarchieven uit Drive als lokale kopie ontbreekt, 30GB reserve + 100MB tijdelijke ruimte, loopback/CSP, geen andere backends of stille kwaliteitsverlaging. Vier varianten (DA individueel, DB HLOD, EA exacte gebundelde geometrie, EB hoogteveld), 12 PNGs en GPU readbacks, 36 frame-intervallen/12 CPU submit metingen per variant, werkelijke backend/preset, accu voor/na. HOOG diagnostisch profiel: 960×720, MSAA 4, FXAA, bloom, 2048 PCF schaduwen, mist, materiaal/emissie. Native beschikbaarheid van deze instellingen nog NOT_RUN. Bij fout INCONCLUSIVE met gedeeltelijk bewijs, geen automatische downgrade. Hoge en schuine vaste detailcamera plus lage benadering vanuit RD oorsprong; dit is niet de uiteindelijke filmroute, niet volledig R09E lichtveld. 10m gemaskeerde DTM medians, 103 D/24 E missende cellen niet gevuld; geen definitieve tegelnaad. GPU tijd en VRAM niet uit CPU/heap/accu afleiden.
+
+Host: syntax, actual GLB/triangle checks, HTTP/CSP, verkeerde origin en ongeldige rapporten PASS. Geen browserrender op host. Native WebGPU / werkelijke HOOG preset / visuele en performanceacceptatie NOT_RUN. Na bewijs bepalen of 5m of 4m E visueel rendabel is en D HLOD aanvaardbaar. F horizon pas daarna; geen extra C herhaling, geen productiewijziging of promotie.

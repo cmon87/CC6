@@ -15,4 +15,4 @@ python tools/build_c_fixture_r09f.py --root SOURCE_ROOT --manifest config/backgr
 python tools/build_d_hlod_r09f.py D_CPU C_MATERIAL_ARCHIVE D_MATERIAL
 python tools/validate_d_hlod_r09f.py D_CPU D_MATERIAL --self-test
 ```
-GDAL 3.10.3, GEOS/NumPy volgens CPU-rapport; Pillow 11.1.0, NumPy 2.2.4. Archief bevat beide GLBs, CPU referenties, bron- en ownershiprapport en onafhankelijke validatie. Volgende E achtergrondsector met grove 3D hoogte + geselecteerde 2.5D; daarna gebundelde native WebGPU A/B op HOOG, identieke camera/preset, geen herhaling C proef. Geen nieuwe live bronwerving zonder zichtbewijs; R08B/R07E en R09E ongewijzigd.
+GDAL 3.10.3, GEOS/NumPy volgens CPU-rapport; Pillow 11.1.0, NumPy 2.2.4. Archief bevat beide GLBs, CPU referenties, bron- en ownershiprapport en onafhankelijke validatie. Opvolgende E hoogteveld CPU PASS in WORLD_E_BACKGROUND_R09F.md; gebundelde native WebGPU A/B op HOOG, identieke camera/preset, geen herhaling C proef. Geen nieuwe live bronwerving zonder zichtbewijs; R08B/R07E en R09E ongewijzigd.

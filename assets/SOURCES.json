@@ -4083,5 +4083,182 @@
       "tools/validate_d_hlod_r09f.py": "e13578ce348f3489f561d799767c8d35befd62363d33ef40d9b9acdc94894c00",
       "config/background_hlod_r09f.json": "40cdc315b5e59a36b3d06c27da8c2d046fb09c63acd7b2cf76068ab2feeac229"
     }
+  },
+  "e_heightfield_r09f": {
+    "revision": "R09F_E_HEIGHTFIELD_R01",
+    "parent_git": "bc2fa96c2b2ef70129a1c0d0177658cb30d6b8bd",
+    "scope": "Existing E west strip, 200×500m; no production, no new sources",
+    "source_manifest": "config/background_e_r09f.json",
+    "archive": {
+      "drive_id": "1_D2aR6Q7S9ssc_hObngB29nei3BDMwUa",
+      "name": "CC6_R09F_E_HEIGHTFIELD_R01.zip",
+      "sha256": "6a71817d27aea54970102b01e5048262238312eac1d81fa226886b07ac9f7f4e",
+      "bytes": 2072788,
+      "readback": "PASS byte-identical CRC"
+    },
+    "metrics": {
+      "status": "PASS",
+      "baseline": {
+        "nodes": 1,
+        "primitives": 3,
+        "triangles": 7888,
+        "vertex_records": 14650,
+        "bytes": 871972,
+        "sha256": "68e15364e6e3510a9faad248b8b966b0b2d113205e23b12efb0dd29557f88e4b"
+      },
+      "heightfield": {
+        "nodes": 1,
+        "primitives": 3,
+        "triangles": 3670,
+        "vertex_records": 6698,
+        "bytes": 566680,
+        "sha256": "15ae965145c1bd18189792f7e556ddc48174483ba4553e955ed81ea69a3893bb"
+      },
+      "reference_geometry_error_m": 7.570255547761917e-06,
+      "roof_area_m2": 19075.0,
+      "exposed_wall_triangles": 2958,
+      "metrics_recomputed": "PASS footprint IoU/area/height p95 and serialized roof occupancy",
+      "texture_equality": "PASS 5/5",
+      "limitations": "Single roof/base height per occupied cell, no billboard; screening versus provisional reference only, NAP/terrain joins/visual/performance and whole E coverage open.",
+      "negative_test": "PASS altered grid rejected"
+    },
+    "screening": [
+      {
+        "step_m": 20,
+        "threshold": 0.5,
+        "cells": 21,
+        "iou": 0.21195814012847236,
+        "area_ratio": 0.4181288732920182,
+        "height_mae_m": 0.3282946526196753,
+        "height_p95_m": 1.465764045715332,
+        "skyline_p95_m": 3.866213798522949,
+        "triangles": 196,
+        "screen_pass": false
+      },
+      {
+        "step_m": 10,
+        "threshold": 0.5,
+        "cells": 182,
+        "iou": 0.5273644740516176,
+        "area_ratio": 0.9059458921327062,
+        "height_mae_m": 0.2223819045758609,
+        "height_p95_m": 0.5376110076904297,
+        "skyline_p95_m": 1.929080390930176,
+        "triangles": 1348,
+        "screen_pass": false
+      },
+      {
+        "step_m": 5,
+        "threshold": 0.5,
+        "cells": 763,
+        "iou": 0.6922827636866439,
+        "area_ratio": 0.9495009831006247,
+        "height_mae_m": 0.15827138061300575,
+        "height_p95_m": 0.2870659828186035,
+        "skyline_p95_m": 1.2411890029907227,
+        "triangles": 3670,
+        "screen_pass": true
+      },
+      {
+        "step_m": 4,
+        "threshold": 0.5,
+        "cells": 1222,
+        "iou": 0.7426175639884387,
+        "area_ratio": 0.9732447298339929,
+        "height_mae_m": 0.15015767245627817,
+        "height_p95_m": 0.2442619800567627,
+        "skyline_p95_m": 0.7411890029907227,
+        "triangles": 5034,
+        "screen_pass": true
+      },
+      {
+        "step_m": 2,
+        "threshold": 0.5,
+        "cells": 5051,
+        "iou": 0.859156554237992,
+        "area_ratio": 1.0056994947609448,
+        "height_mae_m": 0.13009020910891406,
+        "height_p95_m": 0.24193382263183594,
+        "skyline_p95_m": 0.28484895229339374,
+        "triangles": 12290,
+        "screen_pass": false
+      }
+    ],
+    "selected": {
+      "step_m": 5,
+      "threshold": 0.5,
+      "cells": 763,
+      "iou": 0.6922827636866439,
+      "area_ratio": 0.9495009831006247,
+      "height_mae_m": 0.15827138061300575,
+      "height_p95_m": 0.2870659828186035,
+      "skyline_p95_m": 1.2411890029907227,
+      "triangles": 3670,
+      "screen_pass": true
+    },
+    "source_candidates": 478,
+    "built_reference": 476,
+    "skipped": [
+      {
+        "id": "G0394.1b9091f94b704a6b915b45c38bcaca33",
+        "reason": "relative_height_outside_candidate_range",
+        "clipped_area_m2": 13.46660649999103
+      },
+      {
+        "id": "G0394.87946c99706b4fa4a239b9a0eaae40fb",
+        "reason": "insufficient_valid_roof_samples",
+        "clipped_area_m2": 0.1369531210839341
+      }
+    ],
+    "native_webgpu": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "performance": "INCONCLUSIVE",
+    "scripts": {
+      "tools/build_e_background_r09f.py": "71551b6b4ed00e315b1f1103a122ae0febec06247cb92c7976df056243e2a606",
+      "tools/validate_e_background_r09f.py": "45027a44fcd0fec98c9e08822e8fa1a8f7e494adffdd81a9bbec4069f1c622ba",
+      "config/background_e_r09f.json": "04cdd2c52933ae7945ab3b24544ddcc2da5ed06ff4b96349f4fd7888e75405ab"
+    }
+  },
+  "de_ab_runner_r09f": {
+    "revision": "R09F_DE_AB_R01",
+    "parent_git": "bc2fa96c2b2ef70129a1c0d0177658cb30d6b8bd",
+    "scope": "Isolated one-session D/E four variants, no production or C repetition",
+    "entry": "labs/background_de_r09f/serve.py",
+    "quality": {
+      "preset": "HOOG",
+      "width": 960,
+      "height": 720,
+      "msaa_samples": 4,
+      "fxaa": true,
+      "bloom": true,
+      "shadow_map": 2048,
+      "shadow_filter": "PCF",
+      "fog": true
+    },
+    "checks": {
+      "actual_archive_hashes_glb_and_triangles": "PASS",
+      "loopback_assets_and_origin": "PASS",
+      "bad_report_rejected": "PASS",
+      "JS_Python_syntax": "PASS",
+      "native_webgpu": "NOT_RUN",
+      "quality_actual": "NOT_RUN",
+      "visual": "NOT_RUN",
+      "performance": "NOT_RUN"
+    },
+    "sources": [
+      "SOURCES.d_hlod_r09f",
+      "SOURCES.e_heightfield_r09f"
+    ],
+    "files": {
+      "labs/background_de_r09f/app.js": "e47c89ac206c3213062b36d1b7ccc39ce6f6ac59a5b9df69ad0bcd53bbe3690d",
+      "labs/background_de_r09f/index.html": "015ea118faa4724e0d154fc22824eb026f4e46fb9e5b9948c887118caf3f20b8",
+      "labs/background_de_r09f/terrain.json": "7cbbd7afb769b74ba1f4174f9ca2dc4b4652f10a538ffd51eed212486cfacbe0",
+      "labs/background_de_r09f/serve.py": "05910b892e8b121bdf70b256ad6000826eeae3ccccb81742180429a168aa09c1",
+      "labs/background_de_r09f/test_runner.py": "5495e9b3f5baefbb5f27eaedfcc3839ce2087d98e59a0aa25be48a1d28eea907",
+      "labs/c_material_r09f/app.js": "d8f1b837671cee93ff4d9c94e58950c2833149994b43c00592cd4bfcb5ef579c",
+      "labs/c_material_r09f/style.css": "c61957659a6367f1a2bde192baed8426eb0017bcc17a0c70e060ff5d07ff30d2",
+      "labs/c_material_r09f/serve.py": "84cb81f25cc5e14ad4d281b12ae30dc721cca5636776f0a29d1ba416d367d377"
+    },
+    "limits": "Provisional directional/ambient lighting, fog and sparse 10m DTM, fixed high/oblique diagnostic and approximate RADION low view, no actual full route or seam. No GPU runtime executed on host."
   }
 }

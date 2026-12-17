@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "epsg": 28992,
+  "origin_rd": [
+    116736.927,
+    484336.787
+  ],
+  "revision": "R09F E 2.5D R01",
+  "zone": "E",
+  "bbox_rd": [
+    113000,
+    484250,
+    113200,
+    484750
+  ],
+  "tile": "113000_484000",
+  "required_inputs": [
+    {
+      "tile": "113000_484000",
+      "kind": "DTM",
+      "id": "1-hlQmW56ZhAPyzSmMdsDpvrKPyq3CM9V",
+      "file": "DTM.tif",
+      "size": 3692366,
+      "sha256": "323d2c97ff3dbf5c58616ddcc14fb51d0210668efb98e3a91677fa2a5928b7a9",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/113000_484000/DTM/DTM.tif"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "RGB",
+      "id": "1PUtBTRn8QrkC8J962hIJZzzL4weo4_bT",
+      "file": "RGB.tif",
+      "size": 2567055,
+      "sha256": "3fdb2cbb75e87cd9f9aa553a60da3fc6cddb66a7c2cb4b3c9a1d256980a343ee",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/113000_484000/RGB/RGB.tif"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "waterdeel",
+      "id": "1AOwQvx7aGytnWVkMt6QTEQA9gzVqy-ZG",
+      "file": "waterdeel.json.gz",
+      "size": 1828753,
+      "sha256": "fd19b6c7d9d50332f5d599fa4442168404066c2a2d4da3528e1f17d48205cd20",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/113000_484000/waterdeel/waterdeel.json.gz"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "DSM",
+      "id": "1qTayTpvXbY-8i6_lrUuU_529kpfcpVRE",
+      "file": "DSM.tif",
+      "size": 4940121,
+      "sha256": "8651a3f0f873a7a47d1051484d4f58923a244145db2021cb8054def937969966",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/113000_484000/DSM/DSM.tif"
+    },
+    {
+      "tile": "113000_484000",
+      "kind": "pand",
+      "id": "137rnDeWbTC4s3-URnRz3roxI3_oAoNzi",
+      "file": "pand.json.gz",
+      "size": 725938,
+      "sha256": "13f7c62e674c40e3a5face116320901ee5e3345622f80372dd89e7be3f2d68f3",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/113000_484000/pand/pand.json.gz"
+    }
+  ],
+  "scope": "Existing covered west E strip only; no source acquisition, exact reference vs coarse single-height cells and shared roof/wall material. No production."
+}
