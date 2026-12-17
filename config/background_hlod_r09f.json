@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "epsg": 28992,
+  "origin_rd": [
+    116736.927,
+    484336.787
+  ],
+  "revision": "R09F D HLOD R01",
+  "zone": "D",
+  "bbox_rd": [
+    114250,
+    484250,
+    114750,
+    484750
+  ],
+  "tile": "114000_484000",
+  "required_inputs": [
+    {
+      "tile": "114000_484000",
+      "kind": "DTM",
+      "id": "1DDDjkwevSbacFXQutfqcSSRVl7SJVE63",
+      "file": "DTM.tif",
+      "size": 3890619,
+      "sha256": "a78eb322918bfcc5a1c38fe8da894b32cca98f28cacd464fac6044805430c0f4",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/114000_484000/DTM/DTM.tif"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "RGB",
+      "id": "1JDhmivQrki3JrXuyZtxst5b-JX9hlMa9",
+      "file": "RGB.tif",
+      "size": 2542635,
+      "sha256": "120c57635b6ff6c601f832004a2dd059ae46a4634fd6c7ba8ba3a5d32a72092d",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R04_BASE/114000_484000/RGB/RGB.tif"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "waterdeel",
+      "id": "1XwfPkZE2jpvbL2Zf4_JI2tLYBZBgSXqc",
+      "file": "waterdeel.json.gz",
+      "size": 2327508,
+      "sha256": "9ae0a8b542cdcbacf49c6c9bd538240dd9367fed94d83a77cad17d4f0d7c4da8",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/114000_484000/waterdeel/waterdeel.json.gz"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "DSM",
+      "id": "1SQ1SwsiAoIH2QedRQiaJKUT7iWcpgga7",
+      "file": "DSM.tif",
+      "size": 5006523,
+      "sha256": "b75c8eb2d1af5e44e742c96249a5bb4d48aa9666ca149a39fad5a726576cd097",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/114000_484000/DSM/DSM.tif"
+    },
+    {
+      "tile": "114000_484000",
+      "kind": "pand",
+      "id": "1lCkYMOf8DwN3OlZNPL_ylfKAT6BSlemX",
+      "file": "pand.json.gz",
+      "size": 602799,
+      "sha256": "f7e240d5e17d27fbe2bc6776e690f2fdf8b23c087384457543b86021efb3ab5c",
+      "report_sha_match": true,
+      "report_bytes_match": true,
+      "report_status": "PASS",
+      "local_path": "derived/geodata/R06_SOURCES/114000_484000/pand/pand.json.gz"
+    }
+  ],
+  "scope": "Private isolated D sector; no production modification; 500m exact material-group batching, no geometry change in A/B."
+}

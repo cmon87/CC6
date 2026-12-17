@@ -4025,5 +4025,63 @@
     },
     "limits": "Isolated A/B, provisional diagnostic lighting and sparse DTM, no final world or physical ground acceptance. Accu temperature only; CPU submit and frame intervals not GPU render time.",
     "next": "B preferred for C; isolated D HLOD by material, no repeat of same test, no production change"
+  },
+  "d_hlod_r09f": {
+    "revision": "R09F_D_HLOD_R01",
+    "parent_git": "4a563266eb2f65efe8acceb57401693294fb648d",
+    "scope": "Private isolated 500m D candidate, baseline and exact material grouped indexed GLB; no production",
+    "source_manifest": "config/background_hlod_r09f.json",
+    "input_material": "SOURCES.c_fixture_material_r09f",
+    "archive": {
+      "drive_id": "1XygKZxOQXtzsyD8HtbJugjklxqwdcwj_",
+      "name": "CC6_R09F_D_HLOD_R01.zip",
+      "sha256": "bdff09fbdc5544a7ef037448b86880c76da5c97109aaebf2cabb3ac174d2e770",
+      "bytes": 4860104,
+      "readback": "PASS byte-identical CRC"
+    },
+    "metrics": {
+      "status": "PASS",
+      "baseline": {
+        "nodes": 824,
+        "primitives": 2472,
+        "triangles": 28376,
+        "vertex_records": 85128,
+        "bytes": 5431932,
+        "sha256": "e4192f65133e35ede6bf1069c8043c79280a837fa55f389b8481adeed26d01bc"
+      },
+      "hlod": {
+        "nodes": 1,
+        "primitives": 4,
+        "triangles": 28376,
+        "vertex_records": 47564,
+        "bytes": 2546140,
+        "sha256": "3fa511550e5251da00492dc635bed3aa2b5c10428b0f79d78ea0ae915ae5ead2"
+      },
+      "same_ordered_material_triangles": "PASS exact reconstructed attributes",
+      "source_geometry_max_error_m": 7.583614205941558e-06,
+      "max_roof_area_error_m2": 0.0001503095215440453,
+      "textures": 5,
+      "source_candidates": 869,
+      "skipped": 45,
+      "skipped_reasons": {
+        "relative_height_outside_candidate_range": 43,
+        "bbox_only_no_area": 1,
+        "insufficient_valid_roof_samples": 1
+      },
+      "skipped_clipped_area_m2": 186.0920799102314,
+      "cut_boundary_edges": 48,
+      "limits": "No C/D seam, absolute NAP, ground truth, native visual, GPU performance or production acceptance. No geometry simplification beyond indexing."
+    },
+    "negative_tests": "PASS bad index and altered UV independently rejected",
+    "native_webgpu": "NOT_RUN",
+    "production_visual": "NOT_RUN",
+    "performance": "INCONCLUSIVE",
+    "next": "Prepare isolated D/E combined high-quality WebGPU review, reuse C fixture precedent; no release promotion.",
+    "scripts": {
+      "tools/build_c_fixture_r09f.py": "933b6cb5a3023c7106a593833eb53ab6dca75056385e80e9d4c67e5f4e3a7f20",
+      "tools/build_d_hlod_r09f.py": "f20f1bf40c0c3dda908e5f366649591035c8fc50904e30fdfbfeac0333fd8f48",
+      "tools/validate_d_hlod_r09f.py": "e13578ce348f3489f561d799767c8d35befd62363d33ef40d9b9acdc94894c00",
+      "config/background_hlod_r09f.json": "40cdc315b5e59a36b3d06c27da8c2d046fb09c63acd7b2cf76068ab2feeac229"
+    }
   }
 }
