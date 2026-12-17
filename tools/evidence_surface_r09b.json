@@ -1,0 +1,452 @@
+{
+  "anchor_metrics": {
+    "base_poles": {
+      "A": {
+        "land_supported": 31,
+        "max_abs_offset_m": 0.00049,
+        "median_abs_offset_m": 0.00023,
+        "total": 31
+      },
+      "B": {
+        "land_supported": 80,
+        "max_abs_offset_m": 0.00054,
+        "median_abs_offset_m": 0.00028,
+        "total": 80
+      }
+    },
+    "base_signals": {
+      "A": {
+        "land_supported": 10,
+        "max_abs_offset_m": 0.00049,
+        "median_abs_offset_m": 0.00027,
+        "total": 10
+      },
+      "B": {
+        "land_supported": 20,
+        "max_abs_offset_m": 0.00045,
+        "median_abs_offset_m": 0.00029,
+        "total": 20
+      }
+    },
+    "base_trees": {
+      "A": {
+        "land_supported": 599,
+        "max_abs_offset_m": 0.00064,
+        "median_abs_offset_m": 0.00026,
+        "total": 599
+      },
+      "B": {
+        "land_supported": 4340,
+        "max_abs_offset_m": 0.00077,
+        "median_abs_offset_m": 0.00025,
+        "total": 4340
+      }
+    },
+    "overlay_items": {
+      "A": {
+        "land_supported": 11,
+        "max_abs_offset_m": 0.00049,
+        "median_abs_offset_m": 0.0003,
+        "total": 11
+      },
+      "B": {
+        "land_supported": 25,
+        "max_abs_offset_m": 0.29231,
+        "median_abs_offset_m": 0.00017,
+        "offset_gt_25cm": 1,
+        "offset_gt_5cm": 1,
+        "total": 25
+      }
+    },
+    "overlay_lights": {
+      "A": {
+        "land_supported": 284,
+        "max_abs_offset_m": 0.0005,
+        "median_abs_offset_m": 0.00025,
+        "total": 284
+      },
+      "B": {
+        "land_supported": 1917,
+        "max_abs_offset_m": 0.40494,
+        "median_abs_offset_m": 0.00025,
+        "offset_gt_25cm": 2,
+        "offset_gt_5cm": 4,
+        "total": 1917
+      }
+    },
+    "rail_vertices": {
+      "A": {
+        "land_supported": 3496,
+        "max_abs_offset_m": 0.00054,
+        "median_abs_offset_m": 0.00025,
+        "total": 3507,
+        "water_only": 11
+      },
+      "B": {
+        "land_supported": 2966,
+        "max_abs_offset_m": 0.02887,
+        "median_abs_offset_m": 0.00025,
+        "total": 2993,
+        "water_only": 27
+      }
+    }
+  },
+  "grid_10m_centres": {
+    "A": {
+      "land": 2355,
+      "water": 145
+    },
+    "B": {
+      "land": 18942,
+      "water": 1058
+    }
+  },
+  "grid_no_support_examples_rd": {},
+  "historical_seam": [
+    [
+      [
+        461.072998046875,
+        -0.339908242225647,
+        -63.2130012512207
+      ],
+      [
+        463.072998046875,
+        -0.34766173362731934,
+        -63.2130012512207
+      ]
+    ]
+  ],
+  "historical_seam_delta_m": 0.00010854005813598633,
+  "inputs": [
+    "ac63d6bba4179215ff3b67a93defaf96c922b358425463049df95cb92daf250b",
+    "ccb1e41b3770c6555d29900a24914f0b0a5dd8530a2c188f076300784e969d57",
+    "9d4b851b394d24b696f801f46e6a1022a8dee46b86a0ec268ebca1a7f349f13a"
+  ],
+  "largest_25cm_offsets": [
+    {
+      "dy_m": 0.4049,
+      "id": "G0363.a376b37d172240ea9ff814a60d2a0ba5",
+      "layer": "overlay_lights",
+      "rd": [
+        116394.135,
+        484410.566
+      ],
+      "zone": "B"
+    },
+    {
+      "dy_m": 0.3094,
+      "id": "G0363.6524ae5a559a41a7aaea7fb52ffa6396",
+      "layer": "overlay_lights",
+      "rd": [
+        116404.98,
+        484410.764
+      ],
+      "zone": "B"
+    },
+    {
+      "dy_m": 0.2923,
+      "id": "G0363.2e54596028c4495d91f6a217b736c6a1",
+      "layer": "overlay_items",
+      "rd": [
+        117101.417,
+        485002.135
+      ],
+      "zone": "B"
+    }
+  ],
+  "max_missing_centroid_source_triangle_area_m2": {
+    "A": 0.0,
+    "B": 6.741868757548751e-07
+  },
+  "missing_centroid_source_triangle_area_m2": {
+    "A": 0.0,
+    "B": 5.634265596523132e-06
+  },
+  "native": "NOT_RUN",
+  "schema": "cc6.surface.audit.r09b/1",
+  "scope": "CPU readback only, A/B centre samples not exhaustive topology; 5/25cm thresholds are diagnostic not acceptance. Missing-centroid source triangle area is not measured hole area. Anchor offsets do not imply incorrect bridges or poles; water checks stored estimated levels not official water levels. Road polygons not independently available in K vectors; mask provenance remains partial.",
+  "status": "INCONCLUSIVE",
+  "water_errors_examples": [
+    {
+      "expected_estimate_m": -1.887,
+      "id": "G0363.0540e08351994cf4b420fe54987cb477",
+      "mesh_heights": [],
+      "rd": [
+        117397.877,
+        484298.581
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.887,
+      "id": "G0363.0540e08351994cf4b420fe54987cb477",
+      "mesh_heights": [],
+      "rd": [
+        117397.491,
+        484298.987
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.887,
+      "id": "G0363.0540e08351994cf4b420fe54987cb477",
+      "mesh_heights": [],
+      "rd": [
+        117397.361,
+        484299.197
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.134,
+        483880.494
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.14,
+        483880.483
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.143,
+        483880.478
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.147,
+        483880.469
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.209,
+        483880.345
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.213,
+        483880.336
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.249,
+        483880.258
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.253,
+        483880.249
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.256,
+        483880.244
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.949,
+      "id": "G0363.4f4b316a85984668aaa3c1197c1966f7",
+      "mesh_heights": [],
+      "rd": [
+        117220.252,
+        483880.251
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117219.28,
+        483930.615
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117219.471,
+        483930.789
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117219.514,
+        483930.827
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117219.633,
+        483930.931
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117219.666,
+        483930.959
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117219.978,
+        483931.212
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117217.621,
+        483889.904
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -2.078,
+      "id": "G0363.9104651e61674a87836617d0a0c0138e",
+      "mesh_heights": [],
+      "rd": [
+        117217.501,
+        483889.902
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.965,
+      "id": "G0363.b91f92f28dc34f5cb7c69685df688e3f",
+      "mesh_heights": [],
+      "rd": [
+        116355.083,
+        483801.984
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.965,
+      "id": "G0363.b91f92f28dc34f5cb7c69685df688e3f",
+      "mesh_heights": [],
+      "rd": [
+        116355.478,
+        483801.922
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.965,
+      "id": "G0363.b91f92f28dc34f5cb7c69685df688e3f",
+      "mesh_heights": [],
+      "rd": [
+        116355.615,
+        483801.895
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.965,
+      "id": "G0363.b91f92f28dc34f5cb7c69685df688e3f",
+      "mesh_heights": [],
+      "rd": [
+        116356.098,
+        483801.769
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.965,
+      "id": "G0363.b91f92f28dc34f5cb7c69685df688e3f",
+      "mesh_heights": [],
+      "rd": [
+        116356.514,
+        483801.625
+      ],
+      "zone": "B"
+    },
+    {
+      "expected_estimate_m": -1.965,
+      "id": "G0363.c02c2a2f39e144798e5ca163b84ffe54",
+      "mesh_heights": [],
+      "rd": [
+        116226.885,
+        483864.573
+      ],
+      "zone": "B"
+    }
+  ],
+  "water_source_triangle_centroids": {
+    "A": {
+      "expected_estimate_found": 7117,
+      "samples": 7117
+    },
+    "B": {
+      "expected_estimate_found": 41015,
+      "missing": 27,
+      "samples": 41042
+    }
+  }
+}

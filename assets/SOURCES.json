@@ -3523,5 +3523,36 @@
       "actual_lod": "NOT_RUN"
     },
     "release": "R08B unchanged; R07E preserved"
+  },
+  "world_surface_r09b": {
+    "parent_git": "c42a590f95bb076117b733c03d510ade568ebb53",
+    "contract": "docs/WORLD_SURFACE_R09B.md",
+    "inputs": [
+      "r08_integrated_world.asset",
+      "r08a_world.asset",
+      "r07k_geographic_layers.evidence"
+    ],
+    "input_readback": "PASS SHA256 bytes and ZIP CRC",
+    "audit": {
+      "path": "tools/evidence_surface_r09b.json",
+      "sha256": "7b3b3c6560077e8d7cebba8b1d75e30716ef027cb414edb068864a7d2ea35a77",
+      "script": "tools/audit_surface_r09b.py",
+      "script_sha256": "1382eb69fdf5443bf0b5fb80b944ab27013d549e7b899d5439b997147609bdda"
+    },
+    "seam": {
+      "path": "tools/evidence_seam_r09b.json",
+      "sha256": "876540f9570dd0a61537cfc23e11527307f2e92c453d0755652c52cc209b4f74",
+      "script": "tools/repair_seam_r09b.py",
+      "script_sha256": "920fb5d723e53961675c3fd53cb0e4521e1f5afa0eb8f12ab014bc363169f4b0",
+      "candidate_glb_sha256": "83bb55585c30f7df1f7d8bb45a8e15390359dd03e3c3fd748ffbd35916e3756a",
+      "storage": "Reproducible candidate, local Windows only, source Git/Drive retained; not staged or published as runtime"
+    },
+    "criteria": {
+      "cpu": "PASS 3 regression tests and candidate local edge/hash readback",
+      "sample_coverage": "PASS 22500 sampled centres only",
+      "water_and_geo": "INCONCLUSIVE",
+      "native": "NOT_RUN"
+    },
+    "release": "R08B unchanged; R07E preserved"
   }
 }

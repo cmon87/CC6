@@ -4,9 +4,9 @@
 
 Deze sectie operationaliseert de bestaande besluiten en vervangt eerdere volgordeadviezen waar nodig; historische gegevens/acceptatiecriteria blijven behouden. De geografische pilot is gepasseerd binnen bewezen scope. R07L/R08 input en R08A lagen blijven herstelbasis; R07E blijft rollback. Geen herstart; nieuwe productie en tests volgen het WebGPU-only besluit in DECISIONS.
 
-### R09A — Wereldzonering en integratie (kritiek pad)
+### R09B — Terrein, water en infrastructuur (kritiek pad)
 
-Simon geeft wereldontwikkeling prioriteit boven de CRT-proef. De [zonering](WORLD_ZONES_R09A.md) van bestaande R08/R08A geometrie en objectlagen is offline aangemaakt en gecontroleerd; nog geen runtime-LOD. Vervolg: gecontroleerde aansluiting van terrein, water en infrastructuur, eerst zone A en direct aangrenzende B; gebruik de index en bestaande bron/gates, geen nieuwe losse demonstratie. Daarna gebouwen en plaatsing (R09C), vegetatie en sneeuw (R09D), verlichting en reflecties (R09E), wolken/atmosfeer/horizon (R09F) en integrale WebGPU-validatie (R09G). R09B is terrein/water/infrastructuur. Houd R08B/R07E intact; WebGPU-only, geen VR/WebGL2 of CRT-proef in deze fase. B1/B2/B5 blijven onbevestigd.
+Simon geeft wereldontwikkeling prioriteit boven de CRT-proef. [R09A zonering](WORLD_ZONES_R09A.md) is offline PASS; geen runtime-LOD. [R09B oppervlaktecontrole](WORLD_SURFACE_R09B.md) toont steekproefdekking en grotendeels goed landcontact; een exacte kleine naadreparatie is als aparte kandidaat gemaakt. Geen volledige herbouw. Vervolg: gericht lokale weg-/dekondersteuning en vijf >5 cm objectafwijkingen verifiëren, wegmateriaal op bestaande lagen verbeteren, daarna integrale WebGPU-validatie. Geen nieuwe algemene bronwerving of losse demonstratie. Houd R08B/R07E intact; WebGPU-only, geen VR/WebGL2 of CRT-proef in deze fase. B1/B2/B5 blijven onbevestigd.
 
 ### R08 — behouden werk en open technische punten (geen opdracht tot herhaling)
 
@@ -23,7 +23,7 @@ De basis R08 is op beide backends functioneel beoordeeld. [R08A](WORLD_R08A.md) 
 - Vroege route- en zichtlijnanalyse op tijdelijke geometrie; timing/soundtrack/near misses en vrije camera los van hero. Geen nieuwe D2-selectie. CRT-filmproef uitgesteld tot filmproductie, geen blokkerende wereldgate.
 - Gebouwfabriek en Facade Lab leveren waar onafhankelijk nodig versiegebonden gedeelde catalogus en materiaalresultaten. Simon levert de gebouwmodellen later; geen nieuwe modelproductie in de audit. Geen nieuwe modelviewer tenzij bestaande tooling een bewezen blokkade heeft. Review noodzakelijke nieuwe beelden in gebundelde native sessie.
 
-### R09B–G — wereldintegratie en cinematografische winternacht
+### R09C–G — gebouwen, vegetatie, verlichting, atmosfeer en integrale validatie
 Gedeelde wereldmaterialen, sneeuwverdeling, glas/ramen, stadslicht, waterreflectie, wolken, nevel, horizon en atmosferisch perspectief gezamenlijk op vaste beelden beoordelen. Visuele samenhang vóór extra driehoeken. Houd dag/diagnoseprofiel en filmprofiel gescheiden, behoud WebGPU-compatibiliteit en eerdere acceptatie.
 
 ### R10 — choreografie

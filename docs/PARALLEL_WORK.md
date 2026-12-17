@@ -4,7 +4,7 @@ Lees AGENTS, DECISIONS, STATUS en EXECUTION_PLAN. Dit document verdeelt eigenaar
 
 | Werkstroom | Eigenaarschap | Eerstvolgend resultaat |
 |---|---|---|
-| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | R09A wereldzonering en R09B terrein/water/infrastructuur volgens WORLD_ZONES_R09A.md. Behoud bronbasis, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
+| Centrale REGIE / GEO / WATER / integratie | cmon87/CC6, candidate/migration-r00 | R09B gerichte terrein/water/infrastructuur volgens WORLD_SURFACE_R09B.md; R09A zonering offline PASS. Behoud bronbasis, runtime, releasepointer en bewijs. Geen nieuwe losse water-/terreindemo. |
 | Architectural Building Factory | Afzonderlijke afgebakende modelproductie; Drive CC6/Architectural_Building_Factory | Simon levert gebouwmodellen later. Alleen onafhankelijke benodigde modellevering, geverifieerde schaal/footprint/pivot, versie en rechten, gekoppeld via de bestaande CC6/BAG/BGT sleutels. Geen centrale plaatsing of runtimewijziging. |
 | Facade & Lighting Lab | cmon87/CC6-Facade-Lab, candidate/lab | Gevels, glas, ramen, interieur, verlichting, gedeelde materialen en catalogus; compatibele assetlevering. Geen parallelle centrale runtimewijziging. |
 | CHOREO | labs/choreography_r01 of expliciet afgebakende opvolger | Onafhankelijke route-, zichtlijn-, camera- en soundtrackanalyse. Behoud 8/8 numerieke fixture als beperkt bewijs. |

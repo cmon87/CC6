@@ -2,7 +2,7 @@
 
 ## Actuele regiepositie — 17 december 2026
 
-- Volgende mijlpaal: R09A
+- Volgende mijlpaal: R09B
 - Browserrelease: R08B
 - Babylon.js: 9.40.0
 - Opslagreserve: 30000000000 bytes
@@ -29,7 +29,9 @@
 
 **R09.0 strategische audit uitgevoerd:** [STRATEGIC_AUDIT_RESULT_R09.md](STRATEGIC_AUDIT_RESULT_R09.md) op geverifieerde oudercommit 0c40638d91d52398d664f3ab803ecfd73ca5c3e6. Repo/branch, raw releasehashes, drie Drive manager-JSONs en oorspronkelijke R08A native ZIP inclusief native.json en beelden teruggelezen (SOURCES.strategic_audit_r09). R08A beeld PROJECT_FAIL voor vegetatie; Grondspots INCONCLUSIVE. R08B serverinstallatie PASS, native GPU/beeld/contextverlies NOT_RUN. De eerste Windows checkout had CRLF-hashafwijkingen; schone LF-checkout documentatiecontrole PASS. Geen productie- of releasewijziging, nieuwe render, telefoonactie, acquisitie, opruiming of promotie.
 
-**R09A actief:** wereldontwikkeling vóór CRT-proef, uitsluitend WebGPU. [WORLD_ZONES_R09A.md](WORLD_ZONES_R09A.md) en SOURCES.world_zones_r09a: beide oorspronkelijke archieven teruggelezen (SHA256/CRC PASS), 1.245.465 driehoeken, 1.554 gebouwproxies en objectlagen offline voorzien van zonecodes. A bevat 194 gebouwproxies en 599 boomrecords; 18 gebouw-bounds kruisen een zonegrens. A/B/C liggen volledig in bronbbox; D-ring overlapt 37,238631 van 40 km², 2,761369 km² bronrand valt in E. F ontbreekt. Geen bewezen fysieke bronvolledigheid. 3 grens-/fouttests en archiefvalidatie PASS. B1/B2/B5 onbevestigd; R08B/R07E en bestaande geo-gates ongewijzigd. Runtime-zonering, native WebGPU, nieuwe geometrie en export NOT_RUN. Eerste volgende stap R09B: maaiveld/water/infrastructuur A/B integraal herstellen. VR vervallen; CRT-proef uitgesteld, niet uitgevoerd.
+**R09A:** [WORLD_ZONES_R09A.md](WORLD_ZONES_R09A.md) / SOURCES.world_zones_r09a: offline zonering van 1.245.465 driehoeken en 1.554 gebouwproxies PASS, echte bronarchieven hash/CRC PASS. A bevat 194 gebouwproxies en 599 boomrecords. D-ring overlapt 37,238631 van 40 km², 2,761369 km² bronrand valt in E; F ontbreekt. Geen runtime-LOD.
+
+**R09B actief:** [WORLD_SURFACE_R09B.md](WORLD_SURFACE_R09B.md) / SOURCES.world_surface_r09b. Drie echte bronarchieven hash/CRC PASS. Alle 22.500 rastercentra A/B land of water; 48.132 van 48.159 waterzwaartepunten op geschat peil, 27 B-centra zonder steun (som brontriangles 0,0000056343 m², niet gatoppervlak). Vijf B-licht/straatankers >5 cm offset, 38 railpunten water-only; brug-/dekondersteuning open. Eén Y-float kandidaatcorrectie 0,108540 mm sluit bekende 2 m rand exact, lokale ongepaarde randen 3 naar 1, kandidaat-hash PASS, geen staging of volledige globale naadtoets. Geen algemene herbouw; gerichte weg-/dekondersteuning/offsets eerst. B1/B2/B5 onbevestigd, bestaande geo-gates en R08B/R07E ongewijzigd. Native WebGPU en filmexport NOT_RUN; VR vervallen, CRT-proef uitgesteld.
 
 ## Lokale herstelcontrole R01 (16 december 2026)
 

@@ -1,0 +1,25 @@
+{
+  "candidate_glb_sha256": "83bb55585c30f7df1f7d8bb45a8e15390359dd03e3c3fd748ffbd35916e3756a",
+  "changed_float_offset": 13164744,
+  "delta_m": 0.00010854005813598633,
+  "local_unpaired_after": 1,
+  "local_unpaired_before": 3,
+  "new_xyz": [
+    463.072998046875,
+    -0.34755319356918335,
+    -63.2130012512207
+  ],
+  "old_xyz": [
+    463.072998046875,
+    -0.34766173362731934,
+    -63.2130012512207
+  ],
+  "scope": "local exact 3D edge check only; xz/indices/materials unchanged; no claim about absolute height or native render",
+  "source_glb_sha256": "62e35e3165e4e08ab4fbce523a178fe1123c1efe093fbd8a10f9ea1c0f199427",
+  "target_edge_count_after": 2,
+  "target_edge_count_before": [
+    1,
+    1
+  ],
+  "vertex": 218935
+}
