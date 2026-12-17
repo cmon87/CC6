@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CC6 R09G · Wereldvlucht</title><link rel="stylesheet" href="style.css"></head>
+<body><header><strong>CC6 R09G · Wereldvlucht</strong><small>WebGPU · HOOG · 4:3</small></header>
+<main><div id="view"><div id="loading">Wereld wordt voorbereid…</div></div><div class="status"><span id="phase">Laden</span><span id="height">—</span><span id="fps">—</span></div>
+<input id="timeline" type="range" min="0" max="117.526" step="0.05" value="0" disabled aria-label="Vluchttijd">
+<div class="controls"><button id="restart" disabled>Opnieuw</button><button id="play" disabled>Afspelen</button><output id="time">0.0 / 117.5 s</output><button id="full" disabled>Volledig scherm</button></div>
+<p id="status" role="status" aria-live="polite">GPU controle</p><p id="proof">Bewijs volgt automatisch.</p><button id="retry" hidden>Upload opnieuw</button>
+<details><summary>Teststatus</summary><pre id="log"></pre></details><div hidden><input id="buildings" type="checkbox" checked><span id="identity" hidden></span></div></main>
+<script src="vendor/babylon.js"></script><script src="vendor/babylonjs.loaders.min.js"></script><script src="route.js"></script><script src="world_geometry.js"></script><script src="app.js"></script></body></html>

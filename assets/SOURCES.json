@@ -4414,5 +4414,151 @@
       "world_seams": "INCONCLUSIVE"
     },
     "next": "single combined integrated world review, no individual F rerender"
+  },
+  "flight_assembled_r09g": {
+    "scope": "isolated assembled world flight candidate, no release promotion",
+    "parent_commit": "a040027efcfb37a7df05fbca25268c6d1434814d",
+    "archive": {
+      "name": "CC6_R09G_FLIGHT_ASSETS_R02.zip",
+      "drive_id": "1p8Vwyc3U54sDBxqKtneS3NiCm1gQtf9l",
+      "path": "CC6/evidence/CC6_R09G_FLIGHT_ASSETS_R02.zip",
+      "sha256": "a0a655073d24683e3fdc229776f78c14fcaabaa56fc354694a80398385f3f973",
+      "bytes": 30052930,
+      "readback": "PASS"
+    },
+    "superseded_diagnostic_r01": {
+      "drive_id": "1yosXPIkZv1iTbaJpKb30EGRQU-VyJFKT",
+      "sha256": "b3733a778a15c99c633e2ed3a1cc74b6d3a07fed1331485e8bcb7557c97872a7",
+      "reason": "315 near-collinear float triangles removed in R02; R01 never active"
+    },
+    "source_receipts": {
+      "drive_id": "1j4xR_zaHa3Gy9zrlNixEDDB4NkPXpyho",
+      "sha256": "4fdc9bade1d02b5aa33fce828301e9957d2316fa4c57802f9c3764f799eab2c4",
+      "BGT_tiles_sha256": {
+        "113000_481000": "85c5f7c3dbfb83893baa52e84206acd0b12872a01bdbf1d06dd72af7103e753e",
+        "113000_482000": "b9b7a4142fb84367f54d6cea8805ab5f97d04df6bac01a8a5f0a1864408a10fe",
+        "113000_483000": "93abbc9c387dc2ae2ee669b69bc272a22d59bfc47da536a75b5de42c1826028c",
+        "113000_484000": "13f7c62e674c40e3a5face116320901ee5e3345622f80372dd89e7be3f2d68f3",
+        "113000_485000": "12753af2cfde8ff0bc08da9b6910ac20f6b35ab42b9f2614b6537e17d798b981",
+        "113000_486000": "6ff7397eca0d8546cae255baa7d2941e55c8ff57ec0ab2cee7cc079bd6fcfd2c",
+        "113000_487000": "7d78b7a98c5dd86f075d7fdd29895d35cca7045a1536e0110d31c3a8a8e34130",
+        "114000_481000": "4f2792fd4e6038100d890d1ff0bb32ebb052300021ec5d3aafbb121ec44bc16f",
+        "114000_482000": "e1f472ab0ba248b25c08f60636a782675f5fa0361ec7f1ba667b6b6c03ff5f09",
+        "114000_483000": "8975d60ec39f4120130a9c475f5598997fb3533b03348c4ffcfda578c656cedb",
+        "114000_484000": "f7e240d5e17d27fbe2bc6776e690f2fdf8b23c087384457543b86021efb3ab5c",
+        "114000_485000": "0eb8cbeeac93e748b9275d820743217882f94f890d4c1392e8b4e0f5751e3d9a",
+        "114000_486000": "c8242ec999037b5b138a8a7443f0ebf604641f83db15bb734e2e0b1a7298e02b",
+        "114000_487000": "3eb242e8046f7f9d56bace1411849fe6ba80e83932d8e5efac30c96d2a85325f",
+        "115000_481000": "eac632d465ad8cdd3452f6d90dc2f6049456262b7bf74072368bd6965c61fae3",
+        "115000_482000": "1dfb77c39d17d1b0e0aa56e10c2c89275a93d524c70d9e6204abd8b9bf931f9d",
+        "115000_483000": "4f290c7c783b46b372a5f807a6988d2d25a9594c0aba1db68d9c4fbccd49fc63",
+        "115000_484000": "0862d17c59abfa0e85e9510f3350591ed3141c370e4140c5ebfe46ea27f0b2cf",
+        "115000_485000": "b014fce0b150b98f37d1190a4cf3709b73a64f050ee5f9a179946f2e3987983d",
+        "115000_486000": "a2e852cf2c7c8c397a049bd4b4f708b2656cd435b5360cfd4cb6956f33dc56ba",
+        "115000_487000": "6cf2064087d04f5a8ad0f7b9105c5feb155583ed0d9a9bbb3250df4d91f98c18",
+        "116000_481000": "0bcb2083e76e255ad0b41db6273f5cf86f56ea94ff94372ab1187842e2e6bc6e",
+        "116000_482000": "70723e07aad65c668fd581c0f62eef95b5c2055e84c236c1b648987c77d9c595",
+        "116000_483000": "92176f523e3bf3c321d54bd1b6b8442876370f36f57e1db0192e1eec47dddc00",
+        "116000_484000": "fcda6ab6335e9683caeebee339c718d8f11a554cfc0cd71059c8ebc1ddd5fa37",
+        "116000_485000": "7f60732ee4058a838b53483b8e709d088c68cb7c1f967921c585f37e51b17f7a",
+        "116000_486000": "e9c1457c3e996ddb2a8fd99604c857e415fc36b603ca6ca8ab48a8800d6c94ca",
+        "116000_487000": "828ad033b9fa5c583f0fa0a3e53af25ff1ac38c2b6a834045058e9696b704202",
+        "117000_481000": "8cb327e87e87d08b901e4eedff8c80e4fd02896daec2e5822a800bce23229f05",
+        "117000_482000": "14aceba0fcfd93d8bcef911c883b0d27b294605ea31940e3d1c2c41c2712375c",
+        "117000_483000": "bd8a4a655501c370f9a03752856ac4ddba8bd666bf1c558f26a6d7f45399bf92",
+        "117000_484000": "95f6b06f871e17f6be91a17f59e1ce3e9eb776fc0c9a852ff1cf8da38d2443b4",
+        "117000_485000": "598dae2ecdf4e57a878fd4d6fcfae167a07df11b071e6c9c9a849d4a971205cc",
+        "117000_486000": "0f5a641aec486c14607e1dfac0d4c00cab9120a7a76ae2febbd4eddf7ee33160",
+        "117000_487000": "2ac159a0a5b2b3e063c81218334bb82386e99734f8f60b7f8e01cd7c05d9445a",
+        "118000_481000": "50193b35d43c998adbcd168980dd6ebb787b50a1ebb1574162931ab952e30e7f",
+        "118000_482000": "65c8a35e6589def106d83c46b6b96c7a2d2278033fa8b94ab4919d288c7a8ec3",
+        "118000_483000": "cbfebdc1a708345acced2feae6da02d399569f3be09ef845bbf618df688c5de9",
+        "118000_484000": "c495bd9a9551559100d3ac7bbd8006a91ef2eafb73b77259344e9ab1bcde6beb",
+        "118000_485000": "d2dc8699a29ace5fa1ac8427c4f0c4ea5265d11674493fcca5d22604d006238e",
+        "118000_486000": "cf9d90d4956b96dd111e4c7b112b7e48b7196fb8a8f0c445f3a661e5d8fa0de9",
+        "118000_487000": "a68f9eaaa299b0f829268b1d6235aafd8cbe6085194a4b2b188945b19725f3fa",
+        "119000_481000": "cacbb7aa1a986e06baab01663e7323b3e580e8c35a1ab3669163a419a9745817",
+        "119000_482000": "3338ee8e96eff20aa44f4f034e0a86570a2f762759ebfd3ea7c8dc07ae4835bd",
+        "119000_483000": "fb31c4adfb527227c0db15d83deef951c0f3d2bcd124d4beb1ffcc16df2db244",
+        "119000_484000": "2552f34fb6feb370c3dccb9796c80f868c94f979d63a986bfade39734a87c2a4",
+        "119000_485000": "0dc195c69388d4c81f173d6830939a0297be07352e9c04c16e4722fc577896ed",
+        "119000_486000": "42d5b9326e1ff526949dd060e047c60e4008941548b5049aa1b86c8fb99ab06c",
+        "119000_487000": "6f6b7f00f3e7ea7154bda055e21660afcdd276c0a1dc18b583c821ef1b3c244c"
+      }
+    },
+    "sources": [
+      "world_r08",
+      "world_r08a",
+      "world_infrastructure_r09e",
+      "c_fixture_material_r09f",
+      "d_hlod_r09f",
+      "e_heightfield_r09f",
+      "f_regional_r09f"
+    ],
+    "legacy_cc3_city_sha256": "50bc7e9a50b1e3e7a454e615eb0d2608cf69a2c9aadcb1212814a3370636efc2",
+    "counts": {
+      "D": 48127,
+      "E": 2321,
+      "tiny": 2639,
+      "boundary_or_owned": 3552,
+      "C": 7582,
+      "B_provisional": 1217,
+      "legacy_E": 9001
+    },
+    "files": {
+      "C.glb": {
+        "sha256": "fb4fe3fa665eaf4af3c388321025d04c68dfaa17f03c6f6f240172d1b41e32d6",
+        "bytes": 2954060,
+        "triangles": 22556,
+        "nodes": 118
+      },
+      "D.glb": {
+        "sha256": "3fa511550e5251da00492dc635bed3aa2b5c10428b0f79d78ea0ae915ae5ead2",
+        "bytes": 2546140,
+        "triangles": 28376,
+        "nodes": 1
+      },
+      "E.glb": {
+        "sha256": "15ae965145c1bd18189792f7e556ddc48174483ba4553e955ed81ea69a3893bb",
+        "bytes": 566680,
+        "triangles": 3670,
+        "nodes": 1
+      },
+      "F.glb": {
+        "sha256": "d4f241210eaead72fa2a9a777f69570e193db8d3460568d870759cbcf36b1ec6",
+        "bytes": 10708800,
+        "triangles": 40392,
+        "nodes": 1
+      },
+      "city.glb": {
+        "sha256": "5bd0318b5f00328bee46ad5a3b144d3ce22c66e9ba1a975324666d11fcf3c79d",
+        "bytes": 65522392,
+        "triangles": 879541,
+        "nodes": 366
+      },
+      "gap.glb": {
+        "sha256": "cb98339e34d23979378777fd262f8e780e2db48d1765f504178825ead8d21e1b",
+        "bytes": 71796,
+        "triangles": 1592,
+        "nodes": 1
+      }
+    },
+    "removed_float_degenerate_triangles": 315,
+    "evidence": "tools/evidence_flight_r09g.json",
+    "limits": [
+      "BGT convex hulls generalized; holes removed, bbox exclusions may leave border voids",
+      "all expansion BGT heights provisional, terrain base sampled from 20m grid; no measured roof height outside fixtures",
+      "legacy E cluster alignment approximate",
+      "weather, cloud formations, final models, hero assets and final route pending",
+      "native and visual NOT_RUN"
+    ],
+    "candidate": "labs/flight_r09g",
+    "checks": {
+      "CPU_serialized_seams_geometry_route": "PASS",
+      "HTTP": "PASS",
+      "drive_readback": "PASS",
+      "native": "NOT_RUN",
+      "visual": "NOT_RUN"
+    }
   }
 }

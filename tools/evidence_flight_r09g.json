@@ -1,0 +1,54 @@
+{
+  "revision": "R09G",
+  "checks": {
+    "archive_readback": "PASS",
+    "BGT_49_hashes": "PASS",
+    "serialized_gap_both_edges": "PASS",
+    "city_winding_indices": "PASS",
+    "route_cpu": "PASS",
+    "app_js_syntax": "PASS",
+    "http_bundle_and_html": "PASS",
+    "http_foreign_host_rejected": "PASS",
+    "native": "NOT_RUN",
+    "visual": "NOT_RUN"
+  },
+  "route": {
+    "samples": 11752,
+    "max_speed_mps": 190.31408095295552,
+    "start": {
+      "t": 0,
+      "pos": [
+        -3015.038490139706,
+        5000,
+        -1072.1750804988962
+      ],
+      "target": [
+        -2141.425148459599,
+        4625.393406584088,
+        -761.5794762031463
+      ],
+      "radius": 3200,
+      "altitude": 5000,
+      "phase": "Nadering"
+    },
+    "end": {
+      "t": 117.526,
+      "pos": [
+        240.073,
+        125,
+        -0.21300000000005878
+      ],
+      "target": [
+        -658.803404494382,
+        -313.2022471910112,
+        -0.21299999999983862
+      ],
+      "radius": 240,
+      "altitude": 125,
+      "phase": "Cirkelvlucht"
+    }
+  },
+  "bundle": "a0a655073d24683e3fdc229776f78c14fcaabaa56fc354694a80398385f3f973",
+  "triangles_city": 879541,
+  "scope": "host CPU and HTTP only, not S25 GPU"
+}
