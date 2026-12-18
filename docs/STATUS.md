@@ -2,11 +2,11 @@
 
 ## Actuele regiepositie — 17 december 2026
 
-**R09G samengestelde wereldvlucht:** [WORLD_FLIGHT_R09G.md](WORLD_FLIGHT_R09G.md), SOURCES.flight_assembled_r09g. R08/R09E basis, 49 eerder verworven BGT tegels naar 59247 voorlopige polygonen, 9001 legacy E clusters, bewezen C/D/E proefsectoren en F horizon. 117,526 s route vanaf 5000 m, cirkel op 125 m. R02 archiveert 315 float-degeneraatcorrecties; CPU/HTTP en Drive readback PASS. Native/beeld NOT_RUN. Eén HOOG WebGPU vluchttoets, automatisch bewijs in Download en Drive. Gebouwen/hoogtes en route voorlopig; definitieve modellen en wolken elders. R08B release intact.
+**R09G samengestelde wereldvlucht:** [WORLD_FLIGHT_R09G.md](WORLD_FLIGHT_R09G.md), SOURCES.flight_assembled_r09g. R08/R09E basis, 49 eerder verworven BGT tegels naar 59247 voorlopige polygonen, 9001 legacy E clusters, bewezen C/D/E proefsectoren en F horizon. 117,526 s route vanaf 5000 m, cirkel op 125 m. R02 archiveert 315 float-degeneraatcorrecties; CPU/HTTP en Drive readback PASS. Native screenshot 18 dec: vlucht op 0 s, controle onbeslist Winteratlas na wereldload; rode vorm primitieve GPU-proef. Exacte oorzaak INCONCLUSIVE, geen native PASS. Eerst [inventaris en atlasdiagnose](WORLD_FLIGHT_R09G.md#atlasdiagnose), dan integrale toets. Gebouwen/hoogtes en route voorlopig; definitieve modellen en wolken elders. R08B release intact.
 
 **R09F techniekselectie:** [WORLD_BACKGROUND_R09F.md](WORLD_BACKGROUND_R09F.md), C materiaal B voorkeur, D HLOD en E 5 m binnen fixture native PASS (SOURCES.c_fixture_ab_native_r09f, SOURCES.de_ab_native_r09f), F CPU PASS (SOURCES.f_regional_r09f). Blender Android gereedschappen en synthetische EEVEE proef PASS binnen scope; 4K benchmark bewust gestopt. Zie [BLENDER_ASSET_PIPELINE_R01.md](BLENDER_ASSET_PIPELINE_R01.md) en SOURCES. Woningcatalogus voorlopig; HOOG verplicht.
 
-- Volgende mijlpaal: R09G gecombineerde native en beeldreview
+- Volgende mijlpaal: R09G
 - Browserrelease: R08B
 - Babylon.js: 9.40.0
 - Opslagreserve: 30000000000 bytes

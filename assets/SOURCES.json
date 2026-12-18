@@ -4560,5 +4560,27 @@
       "native": "NOT_RUN",
       "visual": "NOT_RUN"
     }
+  },
+  "inventory_atlas_r01": {
+    "scope": "read-only phone inventory and isolated atlas diagnostic; no production/release change",
+    "runtime_parent": "0328dd5ffc11035b284e31e7c0b35976324610d5",
+    "script": "tools/diagnostics/CC6_Inventory_Atlas_R01.py",
+    "drive": {
+      "name": "CC6_Inventory_Atlas_R01.py",
+      "id": "1klINMt3tfeIABtAgVYaweANkjzegvQx5",
+      "path": "CC6/source/CC6_Inventory_Atlas_R01.py",
+      "sha256": "09eec9b278302a5afdfc9d75052c37de76b8e5ea2d06209b4cab204a696b8367",
+      "bytes": 30599,
+      "readback": "PASS"
+    },
+    "checks": {
+      "cpu_synthetic": "PASS",
+      "http_synthetic": "PASS",
+      "js_syntax": "PASS",
+      "native": "NOT_RUN",
+      "root_cause": "INCONCLUSIVE"
+    },
+    "evidence": "tools/diagnostics/evidence_inventory_atlas_r01.json",
+    "next": "run on phone; read zip from Drive; decide targeted fix based on actual atlas probe and inventory"
   }
 }

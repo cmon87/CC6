@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "png_crc_and_truncation": "PASS",
+    "inventory_and_exact_duplicates": "PASS",
+    "zip_read_and_hash_mismatch": "PASS",
+    "evidence_zip_crc": "PASS",
+    "classification": "PASS",
+    "loopback_http_synthetic_receipt": "PASS"
+  },
+  "scope": "host synthetic CPU and HTTP; Android GPU NOT_RUN"
+}
